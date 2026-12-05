@@ -1,0 +1,1313 @@
+{
+  "version": 4,
+  "generatedAt": "2026-12-06T00:20:00+01:00",
+  "marketDate": "2026-12-04",
+  "marketDateLabel": "Freitag, 4. Dezember 2026",
+  "summary": {
+    "headline": "DAX hält sich, US-Tech und Bitcoin unter Druck",
+    "bullets": [
+      "DAX +0,40 % auf 25.917 Punkte, zweite Gewinnwoche in Folge (knapp +2 %).",
+      "Nasdaq −2,37 %: KI-Sorgen nach WSJ-Bericht zu OpenAI-Umsätzen, Nvidia −7,8 %.",
+      "US-Arbeitsmarkt: −6.000 Jobs im November statt erwarteter Zuwächse.",
+      "Bitcoin rund 52.000 $, Wochenminus etwa 13,5 % nach Quanten-Warnung der US-Behörden."
+    ]
+  },
+  "indices": [
+    {
+      "name": "DAX",
+      "region": "DE",
+      "value": 25917.05,
+      "changePct": 0.4,
+      "source": {
+        "name": "dpa-AFX / ARIVA",
+        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+      }
+    },
+    {
+      "name": "MDAX",
+      "region": "DE",
+      "value": 30545.04,
+      "changePct": 0.36,
+      "source": {
+        "name": "dpa-AFX / ARIVA",
+        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+      }
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "region": "EU",
+      "value": 6201.54,
+      "changePct": -0.31,
+      "source": {
+        "name": "ms-aktuell",
+        "url": "https://ms-aktuell.de/welt/dax-wochenschluss-04-12-2026/"
+      }
+    },
+    {
+      "name": "FTSE 100",
+      "region": "UK",
+      "value": null,
+      "changePct": 0.46,
+      "source": {
+        "name": "Severint Börsenmorgen",
+        "url": "https://www.severint.net/2026/12/05/boersenmorgen-5-dezember-2026-ipos-wochenvorschau-quartalszahlen/"
+      }
+    },
+    {
+      "name": "S&P 500",
+      "region": "US",
+      "value": 7297.07,
+      "changePct": -1.47,
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    {
+      "name": "Nasdaq Composite",
+      "region": "US",
+      "value": 24186.78,
+      "changePct": -2.37,
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    {
+      "name": "Dow Jones",
+      "region": "US",
+      "value": 50760.79,
+      "changePct": -0.77,
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    {
+      "name": "Nikkei 225",
+      "region": "JP",
+      "value": null,
+      "changePct": -2.7,
+      "source": {
+        "name": "Severint Börsenmorgen",
+        "url": "https://www.severint.net/2026/12/05/boersenmorgen-5-dezember-2026-ipos-wochenvorschau-quartalszahlen/"
+      }
+    }
+  ],
+  "movers": {
+    "gainers": [
+      {
+        "name": "Rheinmetall",
+        "ticker": "RHM",
+        "region": "DE",
+        "changePct": 4.6,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Spitze im DAX nach einem neuen Auftrag.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / ARIVA",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+        }
+      }
+    ],
+    "losers": [
+      {
+        "name": "IonQ",
+        "ticker": "IONQ",
+        "region": "US",
+        "changePct": -10.54,
+        "price": 30.99,
+        "currency": "USD",
+        "reason": "Gewinnmitnahmen nach +20 % am Donnerstag (Quanten-Rally auf NSA-Warnung).",
+        "tradeRepublic": null,
+        "source": {
+          "name": "JournalArta",
+          "url": "https://journalarta.com/en/2026/12/05/ionqs-10-54-drop-puts-the-quantum-security-rally-to-the-test/"
+        }
+      },
+      {
+        "name": "Nvidia",
+        "ticker": "NVDA",
+        "region": "US",
+        "changePct": -7.81,
+        "price": 138.81,
+        "currency": "USD",
+        "reason": "KI-Ausverkauf, Umschichtung aus Tech; Bericht über erneut verzögerten 10-Q-Quartalsbericht.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        }
+      },
+      {
+        "name": "AMD",
+        "ticker": "AMD",
+        "region": "US",
+        "changePct": -7.0,
+        "price": null,
+        "currency": "USD",
+        "reason": "Mit dem KI- und Chip-Sektor über 7 % im Minus.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        }
+      },
+      {
+        "name": "Hochtief",
+        "ticker": "HOT",
+        "region": "DE",
+        "changePct": -3.3,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Schlusslicht im DAX.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / ARIVA",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+        }
+      }
+    ]
+  },
+  "etfs": [
+    {
+      "name": "iShares Core MSCI World",
+      "ticker": "IWDA / EUNL",
+      "category": "MSCI",
+      "color": "#2DD4BF",
+      "price": 129.65,
+      "currency": "EUR",
+      "changePct": -0.98,
+      "note": "Rund 1.300 Unternehmen aus 23 Industrieländern. Schlusskurs 4.12. in Amsterdam.",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/IWDA.AS/"
+      }
+    },
+    {
+      "name": "Vanguard FTSE All-World (thesaurierend)",
+      "ticker": "VWCE",
+      "category": "FTSE",
+      "color": "#F472B6",
+      "price": 168.96,
+      "currency": "EUR",
+      "changePct": -1.07,
+      "note": "Über 3.500 Aktien aus Industrie- und Schwellenländern. Marktpreis 4.12.",
+      "source": {
+        "name": "Vanguard",
+        "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
+      }
+    }
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price": 51915,
+      "currency": "USD",
+      "changePct": -13.5,
+      "period": "Woche",
+      "note": "Tief am 4.12. bei etwa 50.100 $ (laut Yahoo kurz bis 48.000 $). Durchschnittlicher Halter erstmals seit März 2023 im Minus.",
+      "source": {
+        "name": "Ted Pillows Market Report",
+        "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-466"
+      }
+    },
+    {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price": 1528,
+      "currency": "USD",
+      "changePct": null,
+      "period": "Stand 3.12.",
+      "note": "Fiel am 3.12. auf 1.528 $; rund 330 Mio. $ ETH-Positionen liquidiert.",
+      "source": {
+        "name": "Blockonomi",
+        "url": "https://blockonomi.com/bitcoin-price-falls-below-53000-as-crypto-liquidations-exceed-1-7-billion/"
+      }
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "price": 62.94,
+      "currency": "USD",
+      "changePct": -13.5,
+      "period": "24 h, Stand 3.12.",
+      "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
+      "source": {
+        "name": "The Crypto Times",
+        "url": "https://www.cryptotimes.io/2026/12/03/why-solana-crashed-13-today-sell-off-liquidations-and-the-nsas-quantum-warning/"
+      }
+    },
+    {
+      "name": "XRP",
+      "symbol": "XRP",
+      "price": 0.86,
+      "currency": "USD",
+      "changePct": -8.5,
+      "period": "24 h, Stand 3.12.",
+      "note": "Tiefster Stand seit November 2024. Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor; ein geplanter Lending-Start wurde abgesagt.",
+      "source": {
+        "name": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/xrp-falls-below-085-first-time-since-2024/"
+      }
+    }
+  ],
+  "experts": [
+    {
+      "name": "Joe Brusuelas",
+      "firm": "RSM (Chefökonom)",
+      "topic": "US-Zinsen",
+      "stance": "neutral",
+      "view": "Eine Zinserhöhung der Fed ist eingepreist; der schwache Jobbericht ändert daran nichts.",
+      "date": "2026-12-04",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    {
+      "name": "Gus Galá",
+      "firm": "Monness, Crespi & Hardt",
+      "topic": "Bitcoin",
+      "stance": "bearish",
+      "view": "Vergleicht den Ausverkauf mit FTX 2022 – diesmal betreffe der Zweifel die Basis-Technologie selbst, nicht einen Handelspartner.",
+      "date": "2026-12-04",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    {
+      "name": "Jim Ferraioli",
+      "firm": "Charles Schwab",
+      "topic": "Bitcoin",
+      "stance": "bullish",
+      "view": "Widerspricht Galá und verweist auf starke Käufe großer Bitcoin-Halter.",
+      "date": "2026-12-04",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    {
+      "name": "TD Cowen",
+      "firm": "Research",
+      "topic": "Bitcoin / Quanten",
+      "stance": "neutral",
+      "view": "Das Quantenrisiko sei real, Bitcoin sei aber nicht gebrochen.",
+      "date": "2026-12-04",
+      "source": {
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report"
+      }
+    },
+    {
+      "name": "Glassnode",
+      "firm": "On-Chain-Analyse",
+      "topic": "Bitcoin",
+      "stance": "bearish",
+      "view": "Ein Wochenschluss unter 54.000 $ rückt den Realized Price um 53.000 $ in den Fokus.",
+      "date": "2026-12-03",
+      "source": {
+        "name": "Babypips",
+        "url": "https://www.babypips.com/news/headline-bitcoin-price-drop-december-2026-quantum-encryption-liquidations"
+      }
+    }
+  ],
+  "news": [
+    {
+      "topic": "Quanten",
+      "title": "US-Behörden drängen auf Post-Quanten-Verschlüsselung",
+      "summary": "NSA, CISA und das Büro des Nationalen Cyber-Direktors empfehlen am 2.12. den schnellen Umstieg; acht Tech-Konzerne unterstützen das. Laut Behörden keine unmittelbare Bedrohung.",
+      "impact": "Belastet Bitcoin und Krypto-Aktien, stützt Quanten- und Cybersecurity-Werte (IonQ, D-Wave, Rigetti, CrowdStrike, Palo Alto).",
+      "date": "2026-12-02",
+      "source": {
+        "name": "Babypips",
+        "url": "https://www.babypips.com/news/headline-bitcoin-price-drop-december-2026-quantum-encryption-liquidations"
+      }
+    },
+    {
+      "topic": "Quanten",
+      "title": "Quantenaktien springen, dann Gewinnmitnahmen",
+      "summary": "IonQ +20 %, Rigetti +16 %, D-Wave +13 % am 3.12.; IonQ gibt am 4.12. wieder 10,5 % ab.",
+      "impact": "Stimmungsgetriebene Rally ohne neue technische Meilensteine – hohe Schwankungen.",
+      "date": "2026-12-03",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-222937651.html"
+      }
+    },
+    {
+      "topic": "KI",
+      "title": "Zweifel an OpenAI-Umsätzen belasten KI-Werte",
+      "summary": "Laut WSJ lag OpenAI Ende November bei rund 50 Mrd. $ Jahresumsatz – etwa 20 % unter dem internen Q4-Ziel.",
+      "impact": "Druck auf Nvidia, AMD und KI-Infrastruktur; Umschichtung aus Tech.",
+      "date": "2026-12-04",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    {
+      "topic": "Halbleiter",
+      "title": "Lieferengpässe: Gartner-Index im kritischen Bereich",
+      "summary": "Gartners Halbleiter-Engpass-Index steht bei 8,6 von 10 – getrieben von KI-Nachfrage, Speicherpreisen und geopolitischer Zersplitterung.",
+      "impact": "Steigende Chip- und Speicherpreise; Vorteil für Speicher- und Ausrüsterhersteller, Kostendruck für Gerätehersteller.",
+      "date": "2026-10-28",
+      "source": {
+        "name": "Gartner",
+        "url": "https://www.gartner.com/en/documents/8564173"
+      }
+    },
+    {
+      "topic": "Halbleiter",
+      "title": "AMD/Xilinx erhöht FPGA-Preise um rund 20 %",
+      "summary": "Preiserhöhung zum 27.12.2026 für Bestand und Neuaufträge; Eilaufträge bis Q1 2027 nicht verfügbar. TSMC verlagert 28-nm-Kapazität zur CoWoS-Packaging-Fertigung.",
+      "impact": "Zeigt, wie KI-Nachfrage ältere Chipklassen verknappt.",
+      "date": "2026-10-01",
+      "source": {
+        "name": "Fusion Worldwide Greensheet",
+        "url": "https://info.fusionww.com/blog/the-greensheet-october-2026"
+      }
+    },
+    {
+      "topic": "Halbleiter",
+      "title": "onsemi-Lieferzeiten bis zu zwei Jahre",
+      "summary": "Vishay-Präzisionsbauteile bleiben knapp, einige onsemi-Produkte haben Lieferzeiten von bis zu zwei Jahren.",
+      "impact": "Risiko für Auto- und Industriekunden, u. a. in Europa.",
+      "date": "2026-11-15",
+      "source": {
+        "name": "Fusion Worldwide Greensheet",
+        "url": "https://info.fusionww.com/blog/the-greensheet-november-2026"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "US-Arbeitsmarkt schrumpft im November",
+      "summary": "−6.000 Stellen statt erwarteter rund +86.000; Arbeitslosenquote sinkt auf 4,0 %.",
+      "impact": "Dämpft Zinsängste etwas; laut RSM bleibt eine Fed-Erhöhung dennoch eingepreist.",
+      "date": "2026-12-04",
+      "source": {
+        "name": "FinanceFeeds",
+        "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "event": "Fed-Zinsentscheid",
+      "detail": "Letzte Sitzung der US-Notenbank 2026, anschließend Pressekonferenz.",
+      "why": "Laut RSM ist eine Zinserhöhung eingepreist. Entscheidend ist der Ausblick für 2027 – betrifft Tech, Krypto und den Dollar."
+    },
+    {
+      "date": "2026-12-10",
+      "time": "14:30",
+      "event": "US-Inflation (CPI) November",
+      "detail": "Verbraucherpreise der USA.",
+      "why": "Höhere Inflation stützt weitere Zinserhöhungen und belastet zinssensible Werte wie Tech und Bitcoin."
+    },
+    {
+      "date": "2026-12-17",
+      "time": "14:15",
+      "event": "EZB-Zinsentscheid",
+      "detail": "Ratssitzung der Europäischen Zentralbank.",
+      "why": "Markt preist eine Erhöhung um 0,25 Prozentpunkte fast sicher ein (99 %). Wichtig für DAX, Euro und Anleihen."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "14:30",
+      "event": "US-PCE-Inflation",
+      "detail": "Bevorzugtes Inflationsmaß der Fed.",
+      "why": "Bestätigt oder widerlegt den Inflationstrend vor dem Jahreswechsel."
+    },
+    {
+      "date": "2026-12-25",
+      "time": null,
+      "event": "Quartalsverfall Krypto-Optionen (Deribit)",
+      "detail": "Großer Verfallstermin für Bitcoin- und Ether-Optionen.",
+      "why": "Kann rund um den Termin für stärkere Kursschwankungen sorgen."
+    }
+  ],
+  "notes": [
+    "Startdatensatz, von Hand recherchiert – Kurse und Verläufe werden mit dem täglichen Agenten vollständiger.",
+    "Trade-Republic-Handelbarkeit ist noch nicht geprüft.",
+    "Uhrzeiten der Termine in MEZ, Richtwerte."
+  ],
+  "tiles": [
+    {
+      "label": "DAX",
+      "kind": "index",
+      "region": "DE",
+      "value": 25917.05,
+      "unit": "Pkt.",
+      "changePct": 0.4,
+      "period": "Tag"
+    },
+    {
+      "label": "Euro Stoxx 50",
+      "kind": "index",
+      "region": "EU",
+      "value": 6201.54,
+      "unit": "Pkt.",
+      "changePct": -0.31,
+      "period": "Tag"
+    },
+    {
+      "label": "S&P 500",
+      "kind": "index",
+      "region": "US",
+      "value": 7297.07,
+      "unit": "Pkt.",
+      "changePct": -1.47,
+      "period": "Tag"
+    },
+    {
+      "label": "Nasdaq",
+      "kind": "index",
+      "region": "US",
+      "value": 24186.78,
+      "unit": "Pkt.",
+      "changePct": -2.37,
+      "period": "Tag"
+    },
+    {
+      "label": "MSCI World",
+      "kind": "msci",
+      "value": 129.65,
+      "currency": "EUR",
+      "changePct": -0.98,
+      "period": "ETF IWDA, Tag"
+    },
+    {
+      "label": "FTSE All-World",
+      "kind": "ftse",
+      "value": 168.96,
+      "currency": "EUR",
+      "changePct": -1.07,
+      "period": "ETF VWCE, Tag"
+    },
+    {
+      "label": "Bitcoin",
+      "kind": "crypto",
+      "value": 51915,
+      "currency": "USD",
+      "changePct": -13.5,
+      "period": "Woche"
+    },
+    {
+      "label": "Solana",
+      "kind": "crypto",
+      "value": 62.94,
+      "currency": "USD",
+      "changePct": -13.5,
+      "period": "24 h, Stand 3.12."
+    },
+    {
+      "label": "XRP",
+      "kind": "crypto",
+      "value": 0.86,
+      "currency": "USD",
+      "changePct": -8.5,
+      "period": "24 h, Stand 3.12."
+    }
+  ],
+  "charts": [
+    {
+      "name": "DAX",
+      "kind": "index",
+      "unit": "Pkt.",
+      "source": {
+        "name": "dpa-AFX / ms-aktuell",
+        "url": "https://ms-aktuell.de/welt/dax-wochenschluss-04-12-2026/"
+      },
+      "points": [
+        [
+          "2026-11-27",
+          25441.24
+        ],
+        [
+          "2026-12-01",
+          25558.8
+        ],
+        [
+          "2026-12-02",
+          25801.24
+        ],
+        [
+          "2026-12-03",
+          25812.68
+        ],
+        [
+          "2026-12-04",
+          25917.05
+        ]
+      ]
+    },
+    {
+      "name": "Nasdaq Composite",
+      "kind": "index",
+      "unit": "Pkt.",
+      "source": {
+        "name": "investinglive / Yahoo",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      },
+      "points": [
+        [
+          "2026-12-01",
+          24800.05
+        ],
+        [
+          "2026-12-02",
+          24689.01
+        ],
+        [
+          "2026-12-03",
+          24773.02
+        ],
+        [
+          "2026-12-04",
+          24186.78
+        ]
+      ]
+    },
+    {
+      "name": "S&P 500",
+      "kind": "index",
+      "unit": "Pkt.",
+      "source": {
+        "name": "investinglive / Yahoo",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      },
+      "points": [
+        [
+          "2026-12-01",
+          7404.2
+        ],
+        [
+          "2026-12-02",
+          7401.26
+        ],
+        [
+          "2026-12-03",
+          7405.98
+        ],
+        [
+          "2026-12-04",
+          7297.07
+        ]
+      ]
+    },
+    {
+      "name": "Bitcoin",
+      "kind": "crypto",
+      "unit": "$",
+      "source": {
+        "name": "Tokenpost / Ted Pillows",
+        "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-466"
+      },
+      "points": [
+        [
+          "2026-11-30",
+          59610
+        ],
+        [
+          "2026-12-02",
+          58900
+        ],
+        [
+          "2026-12-03",
+          52373
+        ],
+        [
+          "2026-12-04",
+          51915
+        ]
+      ]
+    },
+    {
+      "name": "Nvidia",
+      "kind": "stock",
+      "unit": "$",
+      "source": {
+        "name": "StockAnalysis / Yahoo",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      },
+      "points": [
+        [
+          "2026-12-03",
+          150.57
+        ],
+        [
+          "2026-12-04",
+          138.81
+        ]
+      ]
+    },
+    {
+      "name": "IonQ",
+      "kind": "stock",
+      "unit": "$",
+      "source": {
+        "name": "Motley Fool / JournalArta",
+        "url": "https://journalarta.com/en/2026/12/05/ionqs-10-54-drop-puts-the-quantum-security-rally-to-the-test/"
+      },
+      "points": [
+        [
+          "2026-12-02",
+          28.79
+        ],
+        [
+          "2026-12-03",
+          34.65
+        ],
+        [
+          "2026-12-04",
+          30.99
+        ]
+      ]
+    }
+  ],
+  "forecasts": [
+    {
+      "name": "Nvidia",
+      "ticker": "NVDA",
+      "currency": "USD",
+      "price": 138.81,
+      "priceDate": "2026-12-04",
+      "rating": "Kaufen (Konsens)",
+      "analysts": 63,
+      "target": {
+        "low": 130,
+        "avg": 239.11,
+        "high": 369
+      },
+      "chances": [
+        "Umsatz soll laut Analysten von 216 auf 424 Mrd. $ steigen, im Folgejahr auf 725 Mrd. $.",
+        "Weiterhin führend bei KI-Rechenzentren."
+      ],
+      "risks": [
+        "KI-Sorgen nach WSJ-Bericht zu OpenAI-Umsätzen.",
+        "Bericht über erneut verzögerten 10-Q-Quartalsbericht.",
+        "Niedrigstes Kursziel (130 $) liegt nur rund 6 % unter dem Kurs."
+      ],
+      "voices": [
+        {
+          "firm": "Bank of America",
+          "analyst": null,
+          "rating": "Buy",
+          "target": 280,
+          "date": "2026-11-24"
+        },
+        {
+          "firm": "Wedbush",
+          "analyst": "Dan Ives",
+          "rating": "Outperform",
+          "target": 250,
+          "date": "2026-12-01"
+        }
+      ],
+      "source": {
+        "name": "StockAnalysis (S&P Global)",
+        "url": "https://stockanalysis.com/stocks/nvda/forecast/?date=2026-12-02"
+      }
+    },
+    {
+      "name": "Meta Platforms",
+      "ticker": "META",
+      "currency": "USD",
+      "price": 633.47,
+      "priceDate": "2026-12-01",
+      "rating": "überwiegend Kaufen",
+      "analysts": 63,
+      "target": {
+        "low": null,
+        "avg": 842.54,
+        "high": 1000
+      },
+      "chances": [
+        "Rund 33 % Abstand zum durchschnittlichen Kursziel.",
+        "Höchstes Ziel 1.000 $; Citizens (Ken Gawrelski) sieht 995 $."
+      ],
+      "risks": [
+        "Sehr hohe KI-Investitionen: 135–145 Mrd. $ Capex für 2026.",
+        "Rechtliche Risiken werden als Unsicherheit genannt."
+      ],
+      "voices": [
+        {
+          "firm": "Citizens",
+          "analyst": "Ken Gawrelski",
+          "rating": null,
+          "target": 995,
+          "date": "2026-12-01"
+        }
+      ],
+      "source": {
+        "name": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/01/meta-has-shed-4-year-to-date-multiple-analysts-predict-50-gains-within-12-months/"
+      }
+    },
+    {
+      "name": "Rheinmetall",
+      "ticker": "RHM",
+      "currency": "EUR",
+      "price": 766.2,
+      "priceDate": "2026-12-01",
+      "rating": "6 von 8 Häusern Kaufen",
+      "analysts": 8,
+      "target": {
+        "low": 1300,
+        "avg": 1635,
+        "high": 2000
+      },
+      "chances": [
+        "Volle Auftragsbücher, europäischer Aufrüstungszyklus.",
+        "Goldman Sachs führt die Aktie mit 2.300 € auf der European Conviction List."
+      ],
+      "risks": [
+        "Charttechnik eingetrübt: Schulter-Kopf-Schulter-Formation und Death Cross.",
+        "KGV von 43,7 für 2026, deutlich über dem Branchenschnitt.",
+        "Mehrere Häuser haben Ziele nach gekappten Mittelfristzielen gesenkt (JPMorgan 930 €, Neutral)."
+      ],
+      "voices": [
+        {
+          "firm": "Goldman Sachs",
+          "analyst": null,
+          "rating": "Buy",
+          "target": 2300,
+          "date": null
+        },
+        {
+          "firm": "Deutsche Bank",
+          "analyst": "Christoph Laskawi",
+          "rating": "Buy",
+          "target": 1350,
+          "date": null
+        },
+        {
+          "firm": "UBS",
+          "analyst": null,
+          "rating": "Buy",
+          "target": 1050,
+          "date": null
+        },
+        {
+          "firm": "JPMorgan",
+          "analyst": "David Perry",
+          "rating": "Neutral",
+          "target": 930,
+          "date": null
+        }
+      ],
+      "note": "Zeitpunkt der einzelnen Zieländerungen in den Quellen nicht genau datiert; Kurs folgt mit dem Agenten.",
+      "source": {
+        "name": "Börse Express",
+        "url": "https://www.boerse-express.com/analyse/rheinmetall-aktie-kaufen-oder-verkaufen"
+      }
+    }
+  ],
+  "earnings": [
+    {
+      "name": "Nvidia",
+      "ticker": "NVDA",
+      "logo": {
+        "text": "NV",
+        "color": "#76B900"
+      },
+      "exchange": "Nasdaq",
+      "sector": "Halbleiter / KI-Chips",
+      "about": "Weltweit führender Hersteller von KI-Beschleunigern für Rechenzentren (Blackwell, Vera Rubin), dazu Grafikkarten und Netzwerktechnik.",
+      "quarter": "Q3 Geschäftsjahr 2027",
+      "reportDate": "2026-11-17",
+      "chips": [
+        {
+          "label": "Übertroffen",
+          "tone": "up"
+        },
+        {
+          "label": "Ausblick über Konsens",
+          "tone": "neutral"
+        }
+      ],
+      "last": {
+        "revenue": {
+          "label": "Umsatz",
+          "value": "115,8 Mrd. $",
+          "compare": "Konsens ca. 109,0 Mrd. $",
+          "verdict": "beat"
+        },
+        "eps": {
+          "label": "Gewinn je Aktie (bereinigt)",
+          "value": "2,68 $",
+          "compare": "Konsens ca. 2,49 $",
+          "verdict": "beat"
+        }
+      },
+      "reaction": {
+        "pct": 3.6,
+        "label": "nachbörslich am Berichtstag (bis 161,06 $)"
+      },
+      "outlook": {
+        "revenue": {
+          "label": "Umsatz Q4",
+          "value": "130 Mrd. $ ± 3 %",
+          "consensus": "inkl. einer Extra-Woche, ohne China"
+        },
+        "eps": {
+          "label": "Bruttomarge Q4",
+          "value": "71–72 %",
+          "consensus": "zuvor 74,9 %"
+        }
+      },
+      "nextReport": "voraussichtlich Ende Februar 2027 (noch nicht bestätigt)",
+      "history": [
+        {
+          "q": "Q3 GJ26",
+          "revenue": 57.0,
+          "eps": 1.27
+        },
+        {
+          "q": "Q2 GJ27",
+          "revenue": 96.2,
+          "eps": 2.22
+        },
+        {
+          "q": "Q3 GJ27",
+          "revenue": 115.8,
+          "eps": 2.68
+        }
+      ],
+      "historyUnit": "Mrd. $",
+      "historyNote": "Bereinigter Gewinn je Aktie. Q1 GJ27 fehlt noch.",
+      "performance": {
+        "ytd": -25.6,
+        "ytdNote": "31.12.2025: 186,50 $ → 4.12.2026: 138,81 $ (selbst berechnet)",
+        "consensus": "Ø-Kursziel 239 $ (63 Analysten)"
+      },
+      "pros": [
+        "Sechstes Quartal in Folge über den Erwartungen bei Umsatz und Gewinn.",
+        "Umsatz +103 % zum Vorjahr, Rechenzentren +110 %.",
+        "Vera Rubin läuft laut Firma so schnell an wie kein Produkt zuvor."
+      ],
+      "cons": [
+        "Führungsfrage: Interims-CEO Colette Kress, Untersuchung des Aufsichtsrats läuft noch.",
+        "Bruttomarge soll im Q4 auf 71–72 % sinken.",
+        "Lieferverpflichtungen auf 390 Mrd. $ gestiegen, vor allem teurer Speicher."
+      ],
+      "sources": [
+        {
+          "name": "NVIDIA Investor Relations",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/cards/nvidia-q3-2027-earnings-nvda-01m7nph36m2fmpwcfatxg16f2z"
+        },
+        {
+          "name": "Shacknews",
+          "url": "https://www.shacknews.com/article/151384/nvidia-nvda-q3-2027-earnings-results"
+        }
+      ]
+    },
+    {
+      "name": "Meta Platforms",
+      "ticker": "META",
+      "logo": {
+        "text": "M",
+        "color": "#0866FF"
+      },
+      "exchange": "Nasdaq",
+      "sector": "Internet / Werbung / KI",
+      "about": "Betreibt Facebook, Instagram, WhatsApp und Messenger (3,64 Mrd. tägliche Nutzer) und investiert massiv in KI, u. a. den Assistenten Muse.",
+      "quarter": "Q3 2026",
+      "reportDate": "2026-10-21",
+      "chips": [
+        {
+          "label": "Übertroffen",
+          "tone": "up"
+        },
+        {
+          "label": "Ausblick im Rahmen",
+          "tone": "neutral"
+        }
+      ],
+      "last": {
+        "revenue": {
+          "label": "Umsatz",
+          "value": "64,60 Mrd. $",
+          "compare": "Konsens ca. 63,38 Mrd. $",
+          "verdict": "beat"
+        },
+        "eps": {
+          "label": "Gewinn je Aktie (ohne Sondereffekt)",
+          "value": "7,40 $",
+          "compare": "Konsens ca. 6,52 $ · inkl. Vergleich: 3,83 $",
+          "verdict": "beat"
+        }
+      },
+      "reaction": null,
+      "outlook": {
+        "revenue": {
+          "label": "Umsatz Q4",
+          "value": "73–76 Mrd. $",
+          "consensus": "Konsens ca. 73,7 Mrd. $"
+        },
+        "eps": {
+          "label": "Capex 2026",
+          "value": "135–145 Mrd. $",
+          "consensus": "zuvor 130–145 Mrd. $"
+        }
+      },
+      "nextReport": "voraussichtlich Ende Januar 2027 (noch nicht bestätigt)",
+      "history": [
+        {
+          "q": "Q3 2025",
+          "revenue": 51.24,
+          "eps": 1.05
+        },
+        {
+          "q": "Q3 2026",
+          "revenue": 64.6,
+          "eps": 3.83
+        }
+      ],
+      "historyUnit": "Mrd. $",
+      "historyNote": "Gewinn je Aktie laut Bilanz (GAAP). Q1/Q2 2026 folgen mit dem Agenten.",
+      "performance": {
+        "ytd": -4.0,
+        "ytdNote": "Stand 1.12.2026 bei 633,47 $",
+        "consensus": "Ø-Kursziel 842,54 $ (63 Analysten)"
+      },
+      "pros": [
+        "Umsatz +26 % zum Vorjahr, Werbepreise +14 %.",
+        "Gewinn ohne Sondereffekt deutlich über den Erwartungen.",
+        "Neue stimmrechtslose Class-C-Aktie ab Januar 2027 als Dividende je Aktie."
+      ],
+      "cons": [
+        "Belastung von 9,89 Mrd. $ durch Vergleich mit 52 US-Generalstaatsanwälten.",
+        "Gericht verurteilte Meta zu 25 Mrd. $ an New Mexico.",
+        "Freier Cashflow im Quartal negativ (−2,12 Mrd. $) wegen hoher KI-Investitionen."
+      ],
+      "sources": [
+        {
+          "name": "Meta Investor Relations",
+          "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+        },
+        {
+          "name": "Earnings Whispers",
+          "url": "https://www.earningswhispers.com/epsdetails/META/202609"
+        },
+        {
+          "name": "AP / KSAT",
+          "url": "https://www.ksat.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
+        }
+      ]
+    },
+    {
+      "name": "Rheinmetall",
+      "ticker": "RHM",
+      "logo": {
+        "text": "Rh",
+        "color": "#C8102E"
+      },
+      "exchange": "Xetra",
+      "sector": "Rüstung / Verteidigung",
+      "about": "Größter deutscher Rüstungskonzern: Munition, Rad- und Kettenfahrzeuge (Boxer, Lynx, Schakal), Flugabwehr und Elektronik.",
+      "quarter": "Q3 2026",
+      "reportDate": "2026-11-05",
+      "chips": [
+        {
+          "label": "Prognose gesenkt",
+          "tone": "down"
+        },
+        {
+          "label": "Rekord-Auftragsbestand",
+          "tone": "neutral"
+        }
+      ],
+      "last": {
+        "revenue": {
+          "label": "Umsatz Q3",
+          "value": "3,15 Mrd. €",
+          "compare": "Vorjahr 2,31 Mrd. €",
+          "verdict": "growth"
+        },
+        "eps": {
+          "label": "Operatives Ergebnis Q3",
+          "value": "553 Mio. €",
+          "compare": "+62 % · Marge 17,5 %",
+          "verdict": "growth"
+        }
+      },
+      "reaction": {
+        "pct": -5.7,
+        "label": "nach der gesenkten Jahresprognose"
+      },
+      "outlook": {
+        "revenue": {
+          "label": "Umsatz 2026",
+          "value": "ca. 13,2 Mrd. €",
+          "consensus": "zuvor 13,7–14,2 Mrd. €"
+        },
+        "eps": {
+          "label": "Auftragsbestand",
+          "value": "78,0 Mrd. €",
+          "consensus": "Vorjahr 56,7 Mrd. €"
+        }
+      },
+      "nextReport": "Geschäftsbericht 2026 voraussichtlich im März 2027",
+      "history": [
+        {
+          "q": "Q3 2025",
+          "revenue": 2.31,
+          "eps": null
+        },
+        {
+          "q": "Q2 2026",
+          "revenue": 3.0,
+          "eps": 2.66
+        },
+        {
+          "q": "Q3 2026",
+          "revenue": 3.15,
+          "eps": null
+        }
+      ],
+      "historyUnit": "Mrd. €",
+      "historyNote": "Q2 2026 gerundet (rund 3 Mrd. €). Gewinn je Aktie nur für Q2 verfügbar.",
+      "performance": {
+        "ytd": -49.0,
+        "ytdNote": "Xetra-Schluss 1.12.2026: 766,20 € · 52-Wochen-Hoch 1.925,50 €",
+        "consensus": "Median-Kursziel 1.635 € (8 Häuser)"
+      },
+      "pros": [
+        "Umsatz nach neun Monaten +38 %, operatives Ergebnis +69 %.",
+        "Auftragsbestand mit 78 Mrd. € auf Rekordniveau.",
+        "Europäischer Aufrüstungszyklus bleibt intakt."
+      ],
+      "cons": [
+        "Schwächster DAX-Wert 2026, Kurs etwa halbiert.",
+        "Zwei Prognosesenkungen und gekappte Ziele für 2030.",
+        "Boxer-Großauftrag (rund 12,4 Mrd. € für Rheinmetall) erst 2027 erwartet."
+      ],
+      "sources": [
+        {
+          "name": "Rheinmetall Pressemitteilung",
+          "url": "https://www.rheinmetall.com/de/media/news-watch/news/2026/2026-11-05-rheinmetall-pressemitteilung-quartalsmitteilung-q3"
+        },
+        {
+          "name": "Börsen-Zeitung",
+          "url": "https://www.boersen-zeitung.de/unternehmen-branchen/rheinmetall-senkt-erneut-die-prognose"
+        },
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-halbiert-in-2026-kommt-jetzt-die-wende"
+        }
+      ]
+    },
+    {
+      "name": "IonQ",
+      "ticker": "IONQ",
+      "logo": {
+        "text": "Q",
+        "color": "#7C3AED"
+      },
+      "exchange": "NYSE",
+      "sector": "Quantencomputing",
+      "about": "Baut Quantencomputer mit gefangenen Ionen (Tempo, Superion 256) und betreibt seit der Übernahme von SkyWater eine eigene Chip-Fertigung.",
+      "quarter": "Q3 2026",
+      "reportDate": "2026-11-05",
+      "chips": [
+        {
+          "label": "Übertroffen",
+          "tone": "up"
+        },
+        {
+          "label": "Prognose angehoben",
+          "tone": "up"
+        }
+      ],
+      "last": {
+        "revenue": {
+          "label": "Umsatz",
+          "value": "173,8 Mio. $",
+          "compare": "Konsens ca. 141,6 Mio. $",
+          "verdict": "beat"
+        },
+        "eps": {
+          "label": "Verlust je Aktie (bereinigt)",
+          "value": "−0,29 $",
+          "compare": "Konsens ca. −0,38 $",
+          "verdict": "beat"
+        }
+      },
+      "reaction": {
+        "pct": -10.0,
+        "label": "etwa, trotz Rekordquartal"
+      },
+      "outlook": {
+        "revenue": {
+          "label": "Umsatz 2026",
+          "value": "505–515 Mio. $",
+          "consensus": "zuvor 450–460 Mio. $"
+        },
+        "eps": {
+          "label": "Umsatz Q4 (Konsens)",
+          "value": "ca. 191,9 Mio. $",
+          "consensus": "Verlust je Aktie ca. −0,83 $"
+        }
+      },
+      "nextReport": "24. Februar 2027 (geschätzt)",
+      "history": [
+        {
+          "q": "Q3 2025",
+          "revenue": 39.87,
+          "eps": null
+        },
+        {
+          "q": "Q2 2026",
+          "revenue": 80.1,
+          "eps": null
+        },
+        {
+          "q": "Q3 2026",
+          "revenue": 173.8,
+          "eps": -0.29
+        }
+      ],
+      "historyUnit": "Mio. $",
+      "historyNote": "Q3 2026 inklusive SkyWater-Fertigung (83,5 Mio. $).",
+      "performance": {
+        "ytd": -30.9,
+        "ytdNote": "31.12.2025: 44,87 $ → 4.12.2026: 30,99 $ (selbst berechnet)",
+        "consensus": null
+      },
+      "pros": [
+        "Sechstes Rekordquartal in Folge, Umsatz +336 %.",
+        "Auftragsbestand (RPO) auf 1,2 Mrd. $ verdoppelt.",
+        "Nvidia nutzt Superion 256 als ersten Quantencomputer in seinem Forschungszentrum."
+      ],
+      "cons": [
+        "Operativer Verlust von 433 Mio. $ im Quartal.",
+        "Kapitalerhöhung über 2 Mrd. $ im Oktober verwässert bestehende Aktionäre.",
+        "Sehr hohe Kursschwankungen, stark stimmungsgetrieben."
+      ],
+      "sources": [
+        {
+          "name": "IonQ Investor Relations",
+          "url": "https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1-2-Billion/"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/node/62952831"
+        },
+        {
+          "name": "Quantum Computing Report",
+          "url": "https://quantumcomputingreport.com/ionq-announces-record-q3-2026-revenues-of-173-8m-and-raises-fy-2026-guidance-to-over-505m-as-backlog-reaches-1-2b/"
+        }
+      ]
+    }
+  ],
+  "quotes": {
+    "MSCIWORLD": {
+      "price": 129.65,
+      "currency": "EUR",
+      "changePct": -0.98,
+      "period": "4.12.",
+      "note": "iShares Core MSCI World (IWDA/EUNL), Schlusskurs Amsterdam vom 4.12.",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/IWDA.AS/"
+      }
+    },
+    "FTSEAW": {
+      "price": 168.96,
+      "currency": "EUR",
+      "changePct": -1.07,
+      "period": "4.12.",
+      "note": "Vanguard FTSE All-World (VWCE), Marktpreis vom 4.12.",
+      "source": {
+        "name": "Vanguard",
+        "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
+      }
+    },
+    "SP500": {
+      "price": null,
+      "changePct": -1.47,
+      "period": "Index 4.12.",
+      "note": "S&P 500 schloss bei 7.297 Punkten.",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    "NDX": {
+      "price": null,
+      "changePct": null,
+      "period": null,
+      "note": "Nasdaq Composite −2,37 % am 4.12. (KI-Ausverkauf); Nasdaq-100-Wert folgt mit dem Agenten.",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    "NVDA": {
+      "price": 138.81,
+      "currency": "USD",
+      "changePct": -7.81,
+      "period": "4.12.",
+      "note": "KI-Ausverkauf nach Bericht zu OpenAI-Umsätzen; Quartalszahlen im Reiter Zahlen.",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    "RHM": {
+      "price": 766.2,
+      "currency": "EUR",
+      "changePct": 4.6,
+      "period": "Kurs 1.12., Plus am 4.12.",
+      "note": "DAX-Spitze am Freitag nach einem Auftrag; seit Jahresbeginn etwa −49 %.",
+      "source": {
+        "name": "dpa-AFX / ARIVA",
+        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+      }
+    },
+    "BTC": {
+      "price": 51915,
+      "currency": "USD",
+      "changePct": -13.5,
+      "period": "Woche",
+      "note": "Quanten-Warnung der US-Behörden und Liquidationen drückten den Kurs auf ein Zwei-Jahres-Tief.",
+      "source": {
+        "name": "Ted Pillows Market Report",
+        "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-466"
+      }
+    },
+    "XRP": {
+      "price": 0.86,
+      "currency": "USD",
+      "changePct": -8.5,
+      "period": "24 h, 3.12.",
+      "note": "Tiefster Stand seit November 2024; Ripple will XRP bis 2027 quantensicher machen.",
+      "source": {
+        "name": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/xrp-falls-below-085-first-time-since-2024/"
+      }
+    },
+    "SOL": {
+      "price": 62.94,
+      "currency": "USD",
+      "changePct": -13.5,
+      "period": "24 h, 3.12.",
+      "note": "Post-Quanten-Upgrade für März 2027 geplant.",
+      "source": {
+        "name": "The Crypto Times",
+        "url": "https://www.cryptotimes.io/2026/12/03/why-solana-crashed-13-today-sell-off-liquidations-and-the-nsas-quantum-warning/"
+      }
+    }
+  }
+}
