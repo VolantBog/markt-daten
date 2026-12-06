@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-06T00:20:00+01:00",
+  "generatedAt": "2026-12-06T18:40:00+01:00",
   "marketDate": "2026-12-04",
   "marketDateLabel": "Freitag, 4. Dezember 2026",
   "summary": {
@@ -318,14 +318,36 @@
   ],
   "news": [
     {
-      "topic": "Quanten",
-      "title": "US-Behörden drängen auf Post-Quanten-Verschlüsselung",
-      "summary": "NSA, CISA und das Büro des Nationalen Cyber-Direktors empfehlen am 2.12. den schnellen Umstieg; acht Tech-Konzerne unterstützen das. Laut Behörden keine unmittelbare Bedrohung.",
-      "impact": "Belastet Bitcoin und Krypto-Aktien, stützt Quanten- und Cybersecurity-Werte (IonQ, D-Wave, Rigetti, CrowdStrike, Palo Alto).",
-      "date": "2026-12-02",
+      "topic": "Cybersecurity",
+      "title": "Europa rüstet digital auf: Portugal und Bulgarien",
+      "summary": "Portugal schützt seit 4.12. gutgläubige Sicherheitsforschung gesetzlich, Bulgarien baut seit 5.12. ein zentrales nationales Cybersicherheitssystem auf.",
+      "impact": "Mehr staatliche Ausgaben und Regeln für Cybersicherheit in der EU.",
+      "date": "2026-12-05",
       "source": {
-        "name": "Babypips",
-        "url": "https://www.babypips.com/news/headline-bitcoin-price-drop-december-2026-quantum-encryption-liquidations"
+        "name": "CERT-EU",
+        "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-01/"
+      }
+    },
+    {
+      "topic": "KI",
+      "title": "Zweifel an OpenAI-Umsätzen belasten KI-Werte",
+      "summary": "Laut WSJ lag OpenAI Ende November bei rund 50 Mrd. $ Jahresumsatz – etwa 20 % unter dem internen Q4-Ziel.",
+      "impact": "Druck auf Nvidia, AMD und KI-Infrastruktur; Umschichtung aus Tech.",
+      "date": "2026-12-04",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "US-Arbeitsmarkt schrumpft im November",
+      "summary": "−6.000 Stellen statt erwarteter rund +86.000; Arbeitslosenquote sinkt auf 4,0 %.",
+      "impact": "Dämpft Zinsängste etwas; laut RSM bleibt eine Fed-Erhöhung dennoch eingepreist.",
+      "date": "2026-12-04",
+      "source": {
+        "name": "FinanceFeeds",
+        "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
       }
     },
     {
@@ -340,14 +362,102 @@
       }
     },
     {
-      "topic": "KI",
-      "title": "Zweifel an OpenAI-Umsätzen belasten KI-Werte",
-      "summary": "Laut WSJ lag OpenAI Ende November bei rund 50 Mrd. $ Jahresumsatz – etwa 20 % unter dem internen Q4-Ziel.",
-      "impact": "Druck auf Nvidia, AMD und KI-Infrastruktur; Umschichtung aus Tech.",
-      "date": "2026-12-04",
+      "topic": "Quanten",
+      "title": "US-Behörden drängen auf Post-Quanten-Verschlüsselung",
+      "summary": "NSA, CISA und das Büro des Nationalen Cyber-Direktors empfehlen am 2.12. den schnellen Umstieg; acht Tech-Konzerne unterstützen das. Laut Behörden keine unmittelbare Bedrohung.",
+      "impact": "Belastet Bitcoin und Krypto-Aktien, stützt Quanten- und Cybersecurity-Werte (IonQ, D-Wave, Rigetti, CrowdStrike, Palo Alto).",
+      "date": "2026-12-02",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        "name": "Babypips",
+        "url": "https://www.babypips.com/news/headline-bitcoin-price-drop-december-2026-quantum-encryption-liquidations"
+      }
+    },
+    {
+      "topic": "Cybersecurity",
+      "title": "Amadeus-Vorfall: Kundendaten von Malaysia Airlines betroffen",
+      "summary": "Daten, die zwischen August 2023 und September 2026 über den Reservierungsdienstleister Amadeus liefen, könnten abgeflossen sein.",
+      "impact": "Zeigt Risiken in der Lieferkette von IT-Dienstleistern; betrifft Reise- und Airline-Branche.",
+      "date": "2026-12-01",
+      "source": {
+        "name": "Cyber Management Alliance",
+        "url": "https://www.cm-alliance.com/cybersecurity-blog/cyber-attacks-breaches-ransomware-november-2026?hs_amp=true"
+      }
+    },
+    {
+      "topic": "Rüstung",
+      "title": "Boxer-Großauftrag für Rheinmetall verschiebt sich auf 2027",
+      "summary": "Rund 12,4 Mrd. € sollten Anfang Dezember den Haushaltsausschuss passieren; jetzt wird der Auftrag erst 2027 erwartet.",
+      "impact": "Belastet kurzfristig Auftragseingang und Stimmung bei Rheinmetall.",
+      "date": "2026-12-01",
+      "source": {
+        "name": "aktiencheck.de",
+        "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-halbiert-in-2026-kommt-jetzt-die-wende"
+      }
+    },
+    {
+      "topic": "Cybersecurity",
+      "title": "Palo Alto hebt Jahresprognose kräftig an",
+      "summary": "Umsatz +39 % auf 3,44 Mrd. $, Jahresumsatz jetzt 14,52–14,57 Mrd. $ erwartet; Übernahme von Applied Compute geplant.",
+      "impact": "Starkes Signal für die ganze Branche und Cybersecurity-ETFs.",
+      "date": "2026-11-18",
+      "source": {
+        "name": "Grafa",
+        "url": "https://grafa.com/en/news/united-states/palo-alto-networks-q1-2027-revenue-rises-39-percent-to-3-44-billion"
+      }
+    },
+    {
+      "topic": "KI",
+      "title": "Nvidia ohne Jensen Huang: Interims-CEO und laufende Untersuchung",
+      "summary": "Colette Kress führt Nvidia übergangsweise, der Aufsichtsrat untersucht weiter; die Q4-Prognose von 130 Mrd. $ wurde bestätigt.",
+      "impact": "Führungsunsicherheit kann trotz starker Zahlen auf dem Kurs lasten.",
+      "date": "2026-11-17",
+      "source": {
+        "name": "24/7 Wall St.",
+        "url": "https://247wallst.com/cards/nvidia-q3-2027-earnings-nvda-01m7nph36m2fmpwcfatxg16f2z"
+      }
+    },
+    {
+      "topic": "Halbleiter",
+      "title": "onsemi-Lieferzeiten bis zu zwei Jahre",
+      "summary": "Vishay-Präzisionsbauteile bleiben knapp, einige onsemi-Produkte haben Lieferzeiten von bis zu zwei Jahren.",
+      "impact": "Risiko für Auto- und Industriekunden, u. a. in Europa.",
+      "date": "2026-11-15",
+      "source": {
+        "name": "Fusion Worldwide Greensheet",
+        "url": "https://info.fusionww.com/blog/the-greensheet-november-2026"
+      }
+    },
+    {
+      "topic": "Cybersecurity",
+      "title": "Cyberangriff auf Drohnen-Software von Quantum Systems",
+      "summary": "Der deutsche Rüstungs-Tech-Konzern entdeckte am 13.11. einen Angriff über ein manipuliertes Update seiner QBase-Software; Bundeswehr-Drohneneinsätze wurden gestört.",
+      "impact": "Unterstreicht Cyberrisiken in der Rüstungsbranche – Rückenwind für Sicherheitsanbieter, Thema auch für Rheinmetall und DroneShield.",
+      "date": "2026-11-13",
+      "source": {
+        "name": "CERT-EU Cyber Brief",
+        "url": "https://www.defconlevel.com/alert/2026-12-01-cyber-brief-26-12-november-2026"
+      }
+    },
+    {
+      "topic": "Quanten",
+      "title": "IonQ: Nvidia nutzt Superion 256 im Forschungszentrum",
+      "summary": "IonQ meldete ein Rekordquartal (173,8 Mio. $ Umsatz) und einen auf 1,2 Mrd. $ verdoppelten Auftragsbestand.",
+      "impact": "Stützt die These, dass Quantencomputer kommerziell werden – Kurs bleibt aber sehr schwankungsanfällig.",
+      "date": "2026-11-05",
+      "source": {
+        "name": "Quantum Computing Report",
+        "url": "https://quantumcomputingreport.com/ionq-announces-record-q3-2026-revenues-of-173-8m-and-raises-fy-2026-guidance-to-over-505m-as-backlog-reaches-1-2b/"
+      }
+    },
+    {
+      "topic": "Cybersecurity",
+      "title": "Bank-Hack: Betrügerische Überweisungen bei Crédit Mutuel Arkéa",
+      "summary": "Angreifer nutzten am 4.11. das Konto der Bank selbst, um Überweisungen an andere Banken auszulösen.",
+      "impact": "Steigender Druck auf Banken, in Sicherheit zu investieren – Nachfrage für Plattformen wie Palo Alto, CrowdStrike und Zscaler.",
+      "date": "2026-11-04",
+      "source": {
+        "name": "CERT-EU Cyber Brief",
+        "url": "https://www.defconlevel.com/alert/2026-12-01-cyber-brief-26-12-november-2026"
       }
     },
     {
@@ -370,28 +480,6 @@
       "source": {
         "name": "Fusion Worldwide Greensheet",
         "url": "https://info.fusionww.com/blog/the-greensheet-october-2026"
-      }
-    },
-    {
-      "topic": "Halbleiter",
-      "title": "onsemi-Lieferzeiten bis zu zwei Jahre",
-      "summary": "Vishay-Präzisionsbauteile bleiben knapp, einige onsemi-Produkte haben Lieferzeiten von bis zu zwei Jahren.",
-      "impact": "Risiko für Auto- und Industriekunden, u. a. in Europa.",
-      "date": "2026-11-15",
-      "source": {
-        "name": "Fusion Worldwide Greensheet",
-        "url": "https://info.fusionww.com/blog/the-greensheet-november-2026"
-      }
-    },
-    {
-      "topic": "Makro",
-      "title": "US-Arbeitsmarkt schrumpft im November",
-      "summary": "−6.000 Stellen statt erwarteter rund +86.000; Arbeitslosenquote sinkt auf 4,0 %.",
-      "impact": "Dämpft Zinsängste etwas; laut RSM bleibt eine Fed-Erhöhung dennoch eingepreist.",
-      "date": "2026-12-04",
-      "source": {
-        "name": "FinanceFeeds",
-        "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
       }
     }
   ],
@@ -1207,6 +1295,216 @@
         {
           "name": "Quantum Computing Report",
           "url": "https://quantumcomputingreport.com/ionq-announces-record-q3-2026-revenues-of-173-8m-and-raises-fy-2026-guidance-to-over-505m-as-backlog-reaches-1-2b/"
+        }
+      ]
+    },
+    {
+      "name": "Palo Alto Networks",
+      "ticker": "PANW",
+      "logo": {
+        "text": "PA",
+        "color": "#FA582D"
+      },
+      "exchange": "Nasdaq",
+      "sector": "Cybersecurity",
+      "about": "Einer der größten Anbieter für Cybersicherheit: Firewalls, Cloud-Sicherheit (Prisma), Sicherheitsplattform Cortex und Schutz für KI-Agenten.",
+      "quarter": "Q1 Geschäftsjahr 2027",
+      "reportDate": "2026-11-18",
+      "chips": [
+        {
+          "label": "Übertroffen",
+          "tone": "up"
+        },
+        {
+          "label": "Prognose angehoben",
+          "tone": "up"
+        }
+      ],
+      "last": {
+        "revenue": {
+          "label": "Umsatz",
+          "value": "3,44 Mrd. $",
+          "compare": "Konsens ca. 3,31 Mrd. $ · eigene Prognose 3,30–3,31 Mrd.",
+          "verdict": "beat"
+        },
+        "eps": {
+          "label": "Gewinn je Aktie (bereinigt)",
+          "value": "1,05 $",
+          "compare": "Konsens ca. 0,97 $",
+          "verdict": "beat"
+        }
+      },
+      "reaction": null,
+      "outlook": {
+        "revenue": {
+          "label": "Umsatz Q2",
+          "value": "3,53–3,55 Mrd. $",
+          "consensus": "+36 bis 37 % zum Vorjahr"
+        },
+        "eps": {
+          "label": "Gewinn je Aktie Q2",
+          "value": "1,01–1,03 $",
+          "consensus": "Gesamtjahr 4,26–4,30 $"
+        }
+      },
+      "nextReport": "voraussichtlich Mitte bis Ende Februar 2027 (noch nicht bestätigt)",
+      "history": [
+        {
+          "q": "Q1 GJ26",
+          "revenue": 2.47,
+          "eps": 0.93
+        },
+        {
+          "q": "Q1 GJ27",
+          "revenue": 3.44,
+          "eps": 1.05
+        }
+      ],
+      "historyUnit": "Mrd. $",
+      "historyNote": "Q1 GJ26 aus dem Wachstum von 39 % zurückgerechnet. Weitere Quartale folgen mit dem Agenten.",
+      "performance": {
+        "ytd": null,
+        "ytdNote": "Kurs folgt mit dem Agenten",
+        "consensus": null
+      },
+      "pros": [
+        "Wiederkehrende Umsätze mit Next-Generation Security +66 % auf 9,73 Mrd. $.",
+        "Vertraglich gesicherte Umsätze (RPO) +35 % auf 21,0 Mrd. $.",
+        "Jahresprognose deutlich angehoben; profitiert von der Debatte um Post-Quanten-Verschlüsselung."
+      ],
+      "cons": [
+        "Operatives Ergebnis laut Bilanz nur 96 Mio. $ statt 309 Mio. $ im Vorjahr.",
+        "Weitere Übernahme (Applied Compute) bringt Integrationsrisiken.",
+        "Hohe Bewertung, Kurs reagiert stark auf Wachstumsdellen."
+      ],
+      "sources": [
+        {
+          "name": "Palo Alto Networks / PR Newswire",
+          "url": "https://finviz.com/news/424847/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/node/63414200"
+        },
+        {
+          "name": "Zacks",
+          "url": "https://www.zacks.com/stock/news/3032539/"
+        }
+      ]
+    },
+    {
+      "type": "etf",
+      "name": "WisdomTree Cybersecurity",
+      "ticker": "WCBR",
+      "logo": {
+        "text": "WT",
+        "color": "#0EA5E9"
+      },
+      "exchange": "Xetra W1TB / LSE WCBR",
+      "sector": "ETF · Cybersecurity",
+      "isin": "IE00BLPK3577",
+      "about": "Bildet den WisdomTree Team8 Cybersecurity Index ab: rund 25 Firmen, die hauptsächlich Produkte für Cybersicherheit anbieten. Die Auswahl erfolgt mit Experten von Team8; Unternehmen, die die ESG-Kriterien nicht erfüllen, sind ausgeschlossen.",
+      "quarter": "Fondsdaten",
+      "reportDate": "2026-11-27",
+      "chips": [
+        {
+          "label": "ETF",
+          "tone": "neutral"
+        },
+        {
+          "label": "Thesaurierend",
+          "tone": "neutral"
+        },
+        {
+          "label": "Physisch",
+          "tone": "neutral"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Laufende Kosten (TER)",
+          "value": "0,45 % p. a."
+        },
+        {
+          "label": "Fondsvolumen",
+          "value": "757 Mio. $",
+          "note": "Stand 27.11.2026"
+        },
+        {
+          "label": "Positionen",
+          "value": "25"
+        },
+        {
+          "label": "Aufgelegt",
+          "value": "25.01.2021"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "Zscaler",
+          "weight": 7.2
+        },
+        {
+          "name": "SentinelOne",
+          "weight": 5.81
+        },
+        {
+          "name": "Netskope",
+          "weight": 5.67
+        },
+        {
+          "name": "CrowdStrike",
+          "weight": 5.67
+        },
+        {
+          "name": "Tenable",
+          "weight": 5.11
+        },
+        {
+          "name": "Rubrik",
+          "weight": 5.1
+        },
+        {
+          "name": "Trend Micro",
+          "weight": 4.43
+        },
+        {
+          "name": "Okta",
+          "weight": 4.37
+        },
+        {
+          "name": "Rapid7",
+          "weight": 4.34
+        },
+        {
+          "name": "Datadog",
+          "weight": 4.29
+        }
+      ],
+      "holdingsNote": "Top 10 = 52 % des Fonds · USA 90,9 %, Japan 4,4 %. Gewichte laut justETF, Stand nicht genau datiert.",
+      "performance": {
+        "ytd": null,
+        "ytdNote": "Kurs folgt mit dem Agenten",
+        "consensus": null
+      },
+      "pros": [
+        "Breite Streuung über die wichtigsten Cybersecurity-Spezialisten statt Einzelwettbewerb.",
+        "Strukturelles Wachstum: Digitalisierung, KI-Agenten und Post-Quanten-Umstellung erhöhen den Sicherheitsbedarf.",
+        "Fondsvolumen seit Juli 2026 stark gewachsen (von rund 440 auf 757 Mio. $)."
+      ],
+      "cons": [
+        "Konzentriert auf eine Branche und fast nur US-Technologiewerte.",
+        "Laut Anbieter keine Garantie, dass der Index wirklich die Firmen mit dem höchsten Cyber-Anteil erfasst.",
+        "Höhere Kosten als breite Welt-ETFs und starke Schwankungen."
+      ],
+      "sources": [
+        {
+          "name": "WisdomTree",
+          "url": "https://www.wisdomtree.com/ch/fr/products/equities/wisdomtree-cybersecurity-ucits-etf---usd-acc"
+        },
+        {
+          "name": "justETF",
+          "url": "https://www.justetf.com/en/etf-comparison.html?isin=IE00BLPK3577"
         }
       ]
     }

@@ -20,10 +20,10 @@ Die Datei wird von einer privaten Expo-App gelesen. Format genau beibehalten (si
 - `etfs`: wichtige Welt-ETFs mit Kurs und Tagesveränderung
 - `charts`: an jede Serie den neuen Schlusskurs `[Datum, Wert]` anhängen, höchstens 30 Punkte behalten (älteste zuerst entfernen)
 - `quotes`: Kurs, Währung, Veränderung, Zeitraum, Notiz und Quelle für jede Kennung, die im Auftrag genannt wird (gleiche Schlüssel wie bisher)
-- `news`: 5–8 marktrelevante Meldungen; Themen u. a. Halbleiter/Lieferketten, Quantentechnik, KI, Makro, Krypto, Rüstung. Je Meldung `impact` („Mögliche Auswirkung“)
+- `news`: 12–15 marktrelevante Meldungen der letzten Tage, neueste zuerst; `topic` genau einer von: Quanten, Halbleiter, KI, Cybersecurity, Rüstung, Makro, Krypto, Energie, Geopolitik. Jedes Thema möglichst mit mindestens einer Meldung, Quanten und Cybersecurity immer. Je Meldung `impact` („Mögliche Auswirkung“), gern mit Bezug auf betroffene Aktien/ETFs. Ältere Meldungen (über 10 Tage) entfernen
 - `experts`: 3–6 aktuelle Analystenstimmen
 - `forecasts`: bestehende Einträge aktualisieren (Kurs, Konsens-Kursziel, neue Stimmen)
-- `earnings`: Einträge aktualisieren, wenn neue Quartalszahlen erschienen sind; Werte mit Zahlen in den nächsten 2 Wochen ergänzen
+- `earnings`: Einträge aktualisieren, wenn neue Quartalszahlen erschienen sind; Werte mit Zahlen in den nächsten 2 Wochen ergänzen. Palo Alto (PANW) und den WisdomTree Cybersecurity ETF (WCBR, IE00BLPK3577) immer behalten. ETF-Einträge haben `type: "etf"` mit `facts`, `holdings`, `holdingsNote` statt Quartalszahlen; diese höchstens monatlich prüfen. `performance.ytd` für alle Einträge aktuell halten
 - `calendar`: Termine der nächsten 3 Wochen mit `time`, `detail`, `why`; vergangene entfernen
 - `notes`: kurze Hinweise auf Datenlücken
 
