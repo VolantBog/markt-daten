@@ -79,7 +79,9 @@ function render(d){
  nav.onclick=e=>{const b=e.target.closest("button");if(b)show(b.dataset.k)};
  show(TABS.some(t=>t[0]===cur0)?cur0:"start");
 }
-fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(render)
+const RAW="https://raw.githubusercontent.com/VolantBog/markt-daten/main/data.json";
+const get=u=>fetch(u+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+get("data.json").catch(()=>get(RAW)).then(render)
  .catch(e=>{document.getElementById("main").innerHTML=`<div class="card err">Daten konnten nicht geladen werden (${esc(e.message)}). Bitte später neu laden.</div>`});
 </script>
 </body>
