@@ -1,241 +1,241 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-07T07:30:00+01:00",
-  "marketDate": "2026-12-04",
-  "marketDateLabel": "Freitag, 4. Dezember 2026",
+  "generatedAt": "2026-12-07T23:15:00+01:00",
+  "marketDate": "2026-12-07",
+  "marketDateLabel": "Montag, 7. Dezember 2026",
   "summary": {
-    "headline": "Fed-Woche nach KI-Ausverkauf: Zinserhöhung am Mittwoch erwartet",
+    "headline": "Tech-Ausverkauf geht weiter: Nvidia und Tesla belasten vor der Fed",
     "bullets": [
-      "Fed entscheidet am 9.12.; Markt rechnet laut CMC mit +0,25 Prozentpunkten auf 4,00–4,25 %, US-Inflation folgt am 10.12.",
-      "Freitag: Nasdaq −2,37 %, Chipwerte brechen ein (Nvidia −7,8 %, Broadcom −7,8 %, AMD −8,0 %); DAX dagegen +0,40 % auf 25.917 Punkte.",
-      "Bitcoin am 4.12. bei rund 51.156 $, Silber −6 % auf 43,42 $ je Unze.",
-      "SpaceX −4,85 % auf 132,01 $ vor dem Ende der Haltefrist für Altaktionäre am 8.12."
+      "Nasdaq −1,49 % auf 23.826 Punkte, S&P 500 −1,02 %; zehn von elf Sektoren im Minus.",
+      "Nvidia rund −6 % nach verschobenem Quartalsbericht und „wesentlichen Schwächen“ in internen Kontrollen; Tesla rund −10 %, weil die Fusionsgespräche mit SpaceX beendet sind.",
+      "DAX −0,45 % auf 25.799 Punkte; Rüstungswerte mit Gewinnmitnahmen (Rheinmetall −2,8 %, Renk −6,3 %).",
+      "Bitcoin erholt sich um 2,4 % auf rund 47.600 $, nach einem Tief um 40.900 $ am Samstag. Fed entscheidet am Mittwoch."
     ]
   },
   "indices": [
     {
       "name": "DAX",
       "region": "DE",
-      "value": 25917.05,
-      "changePct": 0.4,
+      "value": 25799.36,
+      "changePct": -0.45,
       "source": {
-        "name": "dpa-AFX / ARIVA",
-        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+        "name": "Reuters / MarketScreener",
+        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
       }
     },
     {
       "name": "MDAX",
       "region": "DE",
-      "value": 30545.04,
-      "changePct": 0.36,
+      "value": 30393.63,
+      "changePct": -0.5,
       "source": {
-        "name": "dpa-AFX / ARIVA",
-        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+        "name": "dpa-AFX / onvista",
+        "url": "https://www.onvista.de/news/2026/12-07-roundup-aktien-frankfurt-schluss-dax-kann-starken-lauf-nicht-fortsetzen-0-10-26588261"
       }
     },
     {
       "name": "Euro Stoxx 50",
       "region": "EU",
-      "value": 6201.54,
-      "changePct": -0.31,
+      "value": 6188,
+      "changePct": -0.2,
       "source": {
-        "name": "ms-aktuell",
-        "url": "https://ms-aktuell.de/welt/dax-wochenschluss-04-12-2026/"
+        "name": "Reuters / MarketScreener",
+        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
       }
     },
     {
       "name": "FTSE 100",
       "region": "UK",
       "value": null,
-      "changePct": 0.46,
+      "changePct": null,
       "source": {
-        "name": "Severint Börsenmorgen",
-        "url": "https://www.severint.net/2026/12/05/boersenmorgen-5-dezember-2026-ipos-wochenvorschau-quartalszahlen/"
+        "name": "dpa-AFX / onvista",
+        "url": "https://www.onvista.de/news/2026/12-07-roundup-aktien-frankfurt-schluss-dax-kann-starken-lauf-nicht-fortsetzen-0-10-26588261"
       }
     },
     {
       "name": "S&P 500",
       "region": "US",
-      "value": 7297.07,
-      "changePct": -1.47,
+      "value": 7222.54,
+      "changePct": -1.02,
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     {
       "name": "Nasdaq Composite",
       "region": "US",
-      "value": 24186.78,
-      "changePct": -2.37,
+      "value": 23826.04,
+      "changePct": -1.49,
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     {
       "name": "Dow Jones",
       "region": "US",
-      "value": 50760.79,
-      "changePct": -0.77,
+      "value": 50420.61,
+      "changePct": -0.67,
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     {
       "name": "Nikkei 225",
       "region": "JP",
       "value": null,
-      "changePct": -2.7,
+      "changePct": null,
       "source": {
-        "name": "Severint Börsenmorgen",
-        "url": "https://www.severint.net/2026/12/05/boersenmorgen-5-dezember-2026-ipos-wochenvorschau-quartalszahlen/"
+        "name": "Reuters / MarketScreener",
+        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
       }
     }
   ],
   "movers": {
     "gainers": [
       {
-        "name": "Rheinmetall",
-        "ticker": "RHM",
+        "name": "Stabilus",
+        "ticker": "STM",
         "region": "DE",
-        "changePct": 4.6,
-        "price": null,
+        "changePct": 14.06,
+        "price": 14.28,
         "currency": "EUR",
-        "reason": "DAX-Spitze nach Bundeswehr-Auftrag für Übungsmunition im hohen zweistelligen Millionenbereich.",
+        "reason": "Ziele für 2026/27 überzeugen.",
         "tradeRepublic": null,
         "source": {
-          "name": "aktiencheck.de",
-          "url": "https://aktiencheck.de/artikel/renk-aktie-mdax-gewinner-des-tages-2026-12-04"
+          "name": "Reuters / MarketScreener",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
+        }
+      },
+      {
+        "name": "Meta Platforms",
+        "ticker": "META",
+        "region": "US",
+        "changePct": 4.0,
+        "price": null,
+        "currency": "USD",
+        "reason": "Über 4 % im Plus; Morgan Stanley bestätigt Overweight (Ziel 720 $).",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Vista Partners (Tagesschluss 7.12.)",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+        }
+      },
+      {
+        "name": "Munich Re",
+        "ticker": "MUV2",
+        "region": "DE",
+        "changePct": 1.96,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Versicherer gefragt, Spitze im DAX.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Reuters / MarketScreener",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
+        }
+      }
+    ],
+    "losers": [
+      {
+        "name": "Tesla",
+        "ticker": "TSLA",
+        "region": "US",
+        "changePct": -10.0,
+        "price": null,
+        "currency": "USD",
+        "reason": "Fusionsgespräche mit SpaceX beendet.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Vista Partners (Tagesschluss 7.12.)",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+        }
+      },
+      {
+        "name": "Micron",
+        "ticker": "MU",
+        "region": "US",
+        "changePct": -8.0,
+        "price": null,
+        "currency": "USD",
+        "reason": "Bernstein stuft ab und halbiert fast das Kursziel.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Vista Partners (Tagesschluss 7.12.)",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
         }
       },
       {
         "name": "Renk",
         "ticker": "R3NK",
         "region": "DE",
-        "changePct": 2.49,
-        "price": 37.435,
+        "changePct": -6.3,
+        "price": null,
         "currency": "EUR",
-        "reason": "MDAX-Gewinner im Sog von Rheinmetall; Strategietag am 8.12.",
+        "reason": "J.P. Morgan senkt auf Neutral, sieht schwächere Nachfrage nach Panzerfahrzeugen.",
         "tradeRepublic": null,
         "source": {
-          "name": "aktiencheck.de",
-          "url": "https://aktiencheck.de/artikel/renk-aktie-mdax-gewinner-des-tages-2026-12-04"
-        }
-      },
-      {
-        "name": "Eli Lilly",
-        "ticker": "LLY",
-        "region": "US",
-        "changePct": 2.38,
-        "price": null,
-        "currency": "USD",
-        "reason": "Größter Stützpfeiler im S&P 500 bei Umschichtung in Pharma.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "Portfolio Terminal",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
-        }
-      }
-    ],
-    "losers": [
-      {
-        "name": "AMD",
-        "ticker": "AMD",
-        "region": "US",
-        "changePct": -8.01,
-        "price": null,
-        "currency": "USD",
-        "reason": "Chip-Ausverkauf nach WSJ-Bericht zu OpenAI-Umsätzen.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "Portfolio Terminal",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
-        }
-      },
-      {
-        "name": "Broadcom",
-        "ticker": "AVGO",
-        "region": "US",
-        "changePct": -7.82,
-        "price": null,
-        "currency": "USD",
-        "reason": "KI-Chipwerte unter Druck, Quartalszahlen am 9.12.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "Portfolio Terminal",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+          "name": "Reuters / MarketScreener",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
         }
       },
       {
         "name": "Nvidia",
         "ticker": "NVDA",
         "region": "US",
-        "changePct": -7.81,
-        "price": 138.81,
-        "currency": "USD",
-        "reason": "KI-Ausverkauf, Umschichtung aus Tech; Bericht über erneut verzögerten 10-Q-Quartalsbericht.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-        }
-      },
-      {
-        "name": "IonQ",
-        "ticker": "IONQ",
-        "region": "US",
-        "changePct": -10.54,
-        "price": 30.99,
-        "currency": "USD",
-        "reason": "Gewinnmitnahmen nach +20 % am Donnerstag (Quanten-Rally auf NSA-Warnung).",
-        "tradeRepublic": null,
-        "source": {
-          "name": "JournalArta",
-          "url": "https://journalarta.com/en/2026/12/05/ionqs-10-54-drop-puts-the-quantum-security-rally-to-the-test/"
-        }
-      },
-      {
-        "name": "SpaceX",
-        "ticker": "SPCX",
-        "region": "US",
-        "changePct": -4.85,
-        "price": 132.01,
-        "currency": "USD",
-        "reason": "KI-Ausverkauf und bevorstehendes Ende der Haltefrist am 8.12.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "Motley Fool",
-          "url": "https://fool.com/investing/2026/12/04/why-spacex-stock-is-down-today"
-        }
-      },
-      {
-        "name": "Microsoft",
-        "ticker": "MSFT",
-        "region": "US",
-        "changePct": -3.66,
+        "changePct": -6.0,
         "price": null,
         "currency": "USD",
-        "reason": "Mit den KI-Werten schwächer.",
+        "reason": "Quartalsbericht verschoben, Schwächen in internen Kontrollen.",
         "tradeRepublic": null,
         "source": {
-          "name": "Portfolio Terminal",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+          "name": "Vista Partners (Tagesschluss 7.12.)",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
         }
       },
       {
-        "name": "Hochtief",
-        "ticker": "HOT",
+        "name": "TKMS",
+        "ticker": "TKMS",
         "region": "DE",
-        "changePct": -3.3,
+        "changePct": -5.16,
+        "price": 80.9,
+        "currency": "EUR",
+        "reason": "Zahlen gut, aber schwächerer Ausblick.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Reuters / MarketScreener",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
+        }
+      },
+      {
+        "name": "Infineon",
+        "ticker": "IFX",
+        "region": "DE",
+        "changePct": -3.48,
         "price": null,
         "currency": "EUR",
-        "reason": "Schlusslicht im DAX.",
+        "reason": "Schlusslicht im DAX mit dem Chip-Ausverkauf.",
         "tradeRepublic": null,
         "source": {
-          "name": "dpa-AFX / ARIVA",
-          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+          "name": "Reuters / MarketScreener",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
+        }
+      },
+      {
+        "name": "Rheinmetall",
+        "ticker": "RHM",
+        "region": "DE",
+        "changePct": -2.76,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Gewinnmitnahmen nach der Erholung.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Reuters / MarketScreener",
+          "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
         }
       }
     ]
@@ -274,14 +274,14 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 51155.84,
+      "price": 47625.76,
       "currency": "USD",
-      "changePct": -3.25,
-      "period": "24 h bis 4.12. 6 Uhr ET",
-      "note": "Gegenüber Vormonat −33,7 %, gegenüber Vorjahr −44,5 %. Marktwert rund 1,33 Billionen $.",
+      "changePct": 2.44,
+      "period": "Tag 7.12.",
+      "note": "Tief um 40.900 $ am Samstag; zuvor rund 15 % Wochenminus.",
       "source": {
-        "name": "Fortune",
-        "url": "https://fortune.com/article/price-of-bitcoin-12-04-2026/"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     {
@@ -326,6 +326,54 @@
   ],
   "experts": [
     {
+      "name": "Citigroup",
+      "firm": "Research",
+      "topic": "Nvidia",
+      "stance": "bearish",
+      "view": "Senkt das Kursziel für Nvidia von 240 auf 190 $.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      }
+    },
+    {
+      "name": "Bernstein",
+      "firm": "Research",
+      "topic": "Micron",
+      "stance": "bearish",
+      "view": "Stuft Micron auf Market Perform ab, Kursziel 760 statt 1.300 $.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      }
+    },
+    {
+      "name": "Morgan Stanley",
+      "firm": "Research",
+      "topic": "Meta",
+      "stance": "bullish",
+      "view": "Bestätigt Overweight für Meta mit Kursziel 720 $.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      }
+    },
+    {
+      "name": "J.P. Morgan",
+      "firm": "Research",
+      "topic": "Renk",
+      "stance": "neutral",
+      "view": "Senkt Renk auf Neutral wegen schwächerer langfristiger Nachfrage nach Panzerfahrzeugen.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Reuters / MarketScreener",
+        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
+      }
+    },
+    {
       "name": "Sameer Samana",
       "firm": "Wells Fargo Investment Institute",
       "topic": "US-Aktien",
@@ -348,57 +396,97 @@
         "name": "Reuters / Kitco",
         "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
       }
-    },
-    {
-      "name": "Vincenzo Vedda",
-      "firm": "Deutsche Asset Management (CIO)",
-      "topic": "US-Zinsen",
-      "stance": "bearish",
-      "view": "Alle glaubten, die Fed sei mit ihren Zinsschritten zu spät dran.",
-      "date": "2026-12-04",
-      "source": {
-        "name": "Reuters / Kitco",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
-      }
-    },
-    {
-      "name": "MPCM",
-      "firm": "Research",
-      "topic": "Rheinmetall",
-      "stance": "bullish",
-      "view": "Senkt das Kursziel auf 1.100 €, bleibt aber bei Kaufen.",
-      "date": "2026-12-04",
-      "source": {
-        "name": "Börse Express",
-        "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-wie-ein-wunder-969319"
-      }
-    },
-    {
-      "name": "Gus Galá",
-      "firm": "Monness, Crespi & Hardt",
-      "topic": "Bitcoin",
-      "stance": "bearish",
-      "view": "Vergleicht den Ausverkauf mit FTX 2022 – diesmal betreffe der Zweifel die Basis-Technologie selbst, nicht einen Handelspartner.",
-      "date": "2026-12-04",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-      }
-    },
-    {
-      "name": "Jim Ferraioli",
-      "firm": "Charles Schwab",
-      "topic": "Bitcoin",
-      "stance": "bullish",
-      "view": "Widerspricht Galá und verweist auf starke Käufe großer Bitcoin-Halter.",
-      "date": "2026-12-04",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-      }
     }
   ],
   "news": [
+    {
+      "topic": "KI",
+      "title": "Nvidia verschiebt Bericht, meldet Kontrollschwächen",
+      "summary": "Der Quartalsbericht kommt später; Nvidia nennt „wesentliche Schwächen“ in internen Kontrollen im Zusammenhang mit der Untersuchung zu CEO Jensen Huang. Huang soll am 10.12. vor einem Ausschuss des Repräsentantenhauses aussagen.",
+      "impact": "Belastet Nvidia und KI-lastige ETFs wie Nasdaq 100; Citigroup senkt das Kursziel auf 190 $.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      }
+    },
+    {
+      "topic": "KI",
+      "title": "Bloomberg: Neoclouds investieren deutlich weniger",
+      "summary": "Bloomberg Intelligence senkt die Prognose für KI-Rechenzentrumsausgaben sogenannter Neoclouds um rund 40 %.",
+      "impact": "Druck auf Chip- und Rechenzentrumswerte wie Nvidia, Micron, CoreWeave.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Investrade Closing Recap",
+        "url": "https://investrade.com/market-review-december-07-2026/"
+      }
+    },
+    {
+      "topic": "Halbleiter",
+      "title": "Micron fällt nach Abstufung um rund 8 %",
+      "summary": "Bernstein senkt Micron auf Market Perform und das Kursziel von 1.300 auf 760 $; Infineon im DAX −3,5 %.",
+      "impact": "Speicher- und Chipwerte bleiben schwankungsanfällig.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      }
+    },
+    {
+      "topic": "Rüstung",
+      "title": "Renk nach Abstufung −6,3 %",
+      "summary": "J.P. Morgan senkt Renk auf Neutral; auch Rheinmetall (−2,8 %) und Hensoldt mit Gewinnmitnahmen. TKMS −5,2 % trotz guter Zahlen.",
+      "impact": "Kurzfristig Gegenwind für Rüstungswerte; Renk-Strategietag am 8.12.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Reuters / MarketScreener",
+        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "Tesla und SpaceX beenden Fusionsgespräche",
+      "summary": "Die Sonderausschüsse konnten sich nicht auf Bedingungen einigen; Tesla verliert rund 10 %, SpaceX rund 2 %.",
+      "impact": "Belastet Tesla-lastige Indizes und Fonds; Unsicherheit bei SpaceX vor Ende der Haltefrist.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      }
+    },
+    {
+      "topic": "Krypto",
+      "title": "Bitcoin erholt sich auf rund 47.600 $",
+      "summary": "Nach einem Tief um 40.900 $ am Samstag steigt Bitcoin am Montag um 2,4 %. Auslöser der Schwäche bleibt der Aufruf der US-Regierung zur Post-Quanten-Verschlüsselung.",
+      "impact": "Krypto-Aktien und Bitcoin-ETFs bleiben sehr schwankungsanfällig.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      }
+    },
+    {
+      "topic": "Energie",
+      "title": "Ölpreis fällt um rund 2 %",
+      "summary": "US-Öl (WTI) schließt bei 81,59 $, Brent bei 89,89 $.",
+      "impact": "Entlastet Inflationssorgen etwas; Druck auf Ölwerte.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Investrade Closing Recap",
+        "url": "https://investrade.com/market-review-december-07-2026/"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "Eurozone: Wachstum im Rahmen, Stimmung schwach",
+      "summary": "BIP im dritten Quartal +0,4 % zum Vorquartal; der Sentix-Index fällt auf 0,7 Punkte, tiefster Stand seit Juli.",
+      "impact": "Dämpft die Erwartungen an den DAX vor dem EZB-Entscheid am 17.12.",
+      "date": "2026-12-07",
+      "source": {
+        "name": "Reuters / MarketScreener",
+        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
+      }
+    },
     {
       "topic": "Cybersecurity",
       "title": "Europa rüstet digital auf: Portugal und Bulgarien",
@@ -475,72 +563,6 @@
         "name": "FinanceFeeds",
         "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
       }
-    },
-    {
-      "topic": "Quanten",
-      "title": "Quantinuum meldet fehlertolerante Logik-Rechnung",
-      "summary": "Auf dem 98-Qubit-System Helios senkte GPU-Dekodierung mit Nvidia NVQLink die logische Fehlerrate von 10,8 % auf 0,7 %; Riverlane sammelte 140 Mio. $ u. a. von Nvidia, AMD und Rigetti ein.",
-      "impact": "Stützt Quantenwerte wie Quantinuum, IonQ und Rigetti – Kurse bleiben sehr schwankungsanfällig.",
-      "date": "2026-12-03",
-      "source": {
-        "name": "IBTimes",
-        "url": "https://www.ibtimes.com.au/quantinuum-shares-surge-nsa-quantum-encryption-warning-1879757"
-      }
-    },
-    {
-      "topic": "Cybersecurity",
-      "title": "Secunet springt nach NSA-Warnung um 15 %",
-      "summary": "Die Verschlüsselungs-Warnung der NSA rückte Cybersicherheit in den Fokus; der Spezialist Secunet stieg im SDax um 15,4 %.",
-      "impact": "Rückenwind für Sicherheitsanbieter und Cybersecurity-ETFs wie WCBR.",
-      "date": "2026-12-03",
-      "source": {
-        "name": "dpa-AFX / Deutsche Börse",
-        "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-Erholung-stockt---Cybersicherheit-im-Fokus-52e224ae-c038-4362-96ae-2242e303b8ed"
-      }
-    },
-    {
-      "topic": "Quanten",
-      "title": "Quantenaktien springen, dann Gewinnmitnahmen",
-      "summary": "IonQ +20 %, Rigetti +16 %, D-Wave +13 % am 3.12.; IonQ gibt am 4.12. wieder 10,5 % ab.",
-      "impact": "Stimmungsgetriebene Rally ohne neue technische Meilensteine – hohe Schwankungen.",
-      "date": "2026-12-03",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-222937651.html"
-      }
-    },
-    {
-      "topic": "Quanten",
-      "title": "US-Behörden drängen auf Post-Quanten-Verschlüsselung",
-      "summary": "NSA, CISA und das Büro des Nationalen Cyber-Direktors empfehlen am 2.12. den schnellen Umstieg; acht Tech-Konzerne unterstützen das. Laut Behörden keine unmittelbare Bedrohung.",
-      "impact": "Belastet Bitcoin und Krypto-Aktien, stützt Quanten- und Cybersecurity-Werte (IonQ, D-Wave, Rigetti, CrowdStrike, Palo Alto).",
-      "date": "2026-12-02",
-      "source": {
-        "name": "Babypips",
-        "url": "https://www.babypips.com/news/headline-bitcoin-price-drop-december-2026-quantum-encryption-liquidations"
-      }
-    },
-    {
-      "topic": "Cybersecurity",
-      "title": "Amadeus-Vorfall: Kundendaten von Malaysia Airlines betroffen",
-      "summary": "Daten, die zwischen August 2023 und September 2026 über den Reservierungsdienstleister Amadeus liefen, könnten abgeflossen sein.",
-      "impact": "Zeigt Risiken in der Lieferkette von IT-Dienstleistern; betrifft Reise- und Airline-Branche.",
-      "date": "2026-12-01",
-      "source": {
-        "name": "Cyber Management Alliance",
-        "url": "https://www.cm-alliance.com/cybersecurity-blog/cyber-attacks-breaches-ransomware-november-2026?hs_amp=true"
-      }
-    },
-    {
-      "topic": "Rüstung",
-      "title": "Boxer-Großauftrag für Rheinmetall verschiebt sich auf 2027",
-      "summary": "Rund 12,4 Mrd. € sollten Anfang Dezember den Haushaltsausschuss passieren; jetzt wird der Auftrag erst 2027 erwartet.",
-      "impact": "Belastet kurzfristig Auftragseingang und Stimmung bei Rheinmetall.",
-      "date": "2026-12-01",
-      "source": {
-        "name": "aktiencheck.de",
-        "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-halbiert-in-2026-kommt-jetzt-die-wende"
-      }
     }
   ],
   "calendar": [
@@ -594,6 +616,13 @@
       "why": "Signal für den US-Konsum."
     },
     {
+      "date": "2026-12-10",
+      "time": null,
+      "event": "Jensen Huang vor US-Ausschuss",
+      "detail": "Nvidia-Chef sagt vor dem Geheimdienstausschuss des Repräsentantenhauses aus.",
+      "why": "Kann den Kurs von Nvidia und KI-Werten bewegen."
+    },
+    {
       "date": "2026-12-17",
       "time": "14:15",
       "event": "EZB-Zinsentscheid",
@@ -623,46 +652,46 @@
     }
   ],
   "notes": [
-    "Letzter Handelstag ist Freitag, 4.12.; Wochenend-Lauf ohne neue Schlusskurse, daher keine neuen Chartpunkte.",
-    "Kein belegter Kurs gefunden für: Apple, Palantir, Super Micro, SAP, Siemens, Vanguard Global All Cap, iShares S&P 500 und Nasdaq 100 (ETF-Kurse), WisdomTree Silber (ETC). Solana noch Stand 3.12.",
-    "Microsoft, Alphabet, Tesla, Broadcom, AMD nur mit Tagesveränderung ohne Schlusskurs.",
-    "Trade-Republic-Handelbarkeit ist noch nicht geprüft. Uhrzeiten der Termine in MEZ, Richtwerte."
+    "Stand Montag, 7.12., nach US-Börsenschluss. Viele US-Veränderungen nur gerundet („rund −6 %“), weil die Quellen keine genauen Schlusskurse nennen.",
+    "Apple und Super Micro: nur Kurse vom Freitag gefunden. Microsoft, Amazon, Alphabet ebenfalls noch Freitag.",
+    "Kein belegter Kurs für SAP, Siemens, Nikkei, FTSE 100 und die ETFs S&P 500, Nasdaq 100, Global All Cap sowie den Silber-ETC. Welt-ETFs (VWCE, IWDA) noch Stand Freitag.",
+    "Uhrzeiten der Termine in MEZ, Richtwerte."
   ],
   "tiles": [
     {
       "label": "DAX",
       "kind": "index",
       "region": "DE",
-      "value": 25917.05,
+      "value": 25799.36,
       "unit": "Pkt.",
-      "changePct": 0.4,
+      "changePct": -0.45,
       "period": "Tag"
     },
     {
       "label": "Euro Stoxx 50",
       "kind": "index",
       "region": "EU",
-      "value": 6201.54,
+      "value": 6188,
       "unit": "Pkt.",
-      "changePct": -0.31,
+      "changePct": -0.2,
       "period": "Tag"
     },
     {
       "label": "S&P 500",
       "kind": "index",
       "region": "US",
-      "value": 7297.07,
+      "value": 7222.54,
       "unit": "Pkt.",
-      "changePct": -1.47,
+      "changePct": -1.02,
       "period": "Tag"
     },
     {
       "label": "Nasdaq",
       "kind": "index",
       "region": "US",
-      "value": 24186.78,
+      "value": 23826.04,
       "unit": "Pkt.",
-      "changePct": -2.37,
+      "changePct": -1.49,
       "period": "Tag"
     },
     {
@@ -671,7 +700,7 @@
       "value": 129.65,
       "currency": "EUR",
       "changePct": -0.98,
-      "period": "ETF IWDA, Tag"
+      "period": "ETF IWDA, 4.12."
     },
     {
       "label": "FTSE All-World",
@@ -679,15 +708,15 @@
       "value": 168.96,
       "currency": "EUR",
       "changePct": -1.07,
-      "period": "ETF VWCE, Tag"
+      "period": "ETF VWCE, 4.12."
     },
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 51155.84,
+      "value": 47625.76,
       "currency": "USD",
-      "changePct": -3.25,
-      "period": "24 h, 4.12."
+      "changePct": 2.44,
+      "period": "Tag, 7.12."
     },
     {
       "label": "Solana",
@@ -735,6 +764,10 @@
         [
           "2026-12-04",
           25917.05
+        ],
+        [
+          "2026-12-07",
+          25799.36
         ]
       ]
     },
@@ -762,6 +795,10 @@
         [
           "2026-12-04",
           24186.78
+        ],
+        [
+          "2026-12-07",
+          23826.04
         ]
       ]
     },
@@ -789,6 +826,10 @@
         [
           "2026-12-04",
           7297.07
+        ],
+        [
+          "2026-12-07",
+          7222.54
         ]
       ]
     },
@@ -816,6 +857,10 @@
         [
           "2026-12-04",
           51915
+        ],
+        [
+          "2026-12-07",
+          47625.76
         ]
       ]
     },
@@ -882,10 +927,17 @@
       ],
       "risks": [
         "KI-Sorgen nach WSJ-Bericht zu OpenAI-Umsätzen.",
-        "Bericht über erneut verzögerten 10-Q-Quartalsbericht.",
+        "Quartalsbericht erneut verschoben; Firma meldet „wesentliche Schwächen“ in internen Kontrollen.",
         "Niedrigstes Kursziel (130 $) liegt nur rund 6 % unter dem Kurs."
       ],
       "voices": [
+        {
+          "firm": "Citigroup",
+          "analyst": null,
+          "rating": null,
+          "target": 190,
+          "date": "2026-12-07"
+        },
         {
           "firm": "Bank of America",
           "analyst": null,
@@ -1676,58 +1728,58 @@
       }
     },
     "NVDA": {
-      "price": 138.81,
+      "price": null,
       "currency": "USD",
-      "changePct": -7.81,
-      "period": "4.12.",
-      "note": "KI-Ausverkauf nach Bericht zu OpenAI-Umsätzen; Quartalszahlen im Reiter Zahlen.",
+      "changePct": -6.0,
+      "period": "7.12., rund",
+      "note": "Vierter Verlusttag: Quartalsbericht verschoben, Firma meldet „wesentliche Schwächen“ in internen Kontrollen; Citigroup senkt Kursziel auf 190 $.",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     "FITGROUP": {
-      "price": 87.6,
+      "price": 87.4,
       "currency": "EUR",
-      "changePct": -5.6,
-      "period": "4.12. (L&S, 21:06)",
-      "note": "Deutlicher Tagesverlust ohne genannten Anlass; NuWays stuft seit 5.10. auf Sell mit Kursziel 16 €.",
+      "changePct": -0.46,
+      "period": "7.12. früh (Stuttgart)",
+      "note": "Nach dem Minus vom Freitag zum Wochenstart kaum verändert.",
       "source": {
-        "name": "onvista (Lang & Schwarz)",
+        "name": "onvista (Stuttgart)",
         "url": "https://www.onvista.de/aktien/Fit-Group-Aktie-DE000A426PD9"
       }
     },
     "RHM": {
       "price": null,
       "currency": "EUR",
-      "changePct": 4.6,
-      "period": "4.12.",
-      "note": "DAX-Spitze nach einem Bundeswehr-Munitionsauftrag im hohen zweistelligen Millionenbereich; Kurs laut Börse Express wieder über 800 €.",
+      "changePct": -2.76,
+      "period": "7.12.",
+      "note": "Gewinnmitnahmen bei Rüstungswerten nach der Erholung; Kurs lag zuvor bei rund 799 €.",
       "source": {
-        "name": "Börse Express",
-        "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-wie-ein-wunder-969319"
+        "name": "Reuters / MarketScreener",
+        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
       }
     },
     "AAPL": {
-      "price": null,
+      "price": 345.87,
       "currency": "USD",
-      "changePct": null,
-      "period": null,
-      "note": "Kein belegter Schlusskurs vom 4.12. gefunden.",
+      "changePct": -0.28,
+      "period": "Schluss 4.12.",
+      "note": "Fünf Handelstage in Folge im Minus, rund 4 % unter dem Rekordhoch von 360,83 $ (13.11.); Montagskurs noch nicht gefunden.",
       "source": {
-        "name": "Portfolio Terminal",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+        "name": "TradingView",
+        "url": "https://www.tradingview.com/symbols/NASDAQ-AAPL"
       }
     },
     "PLTR": {
-      "price": null,
+      "price": 177.56,
       "currency": "USD",
-      "changePct": null,
-      "period": null,
-      "note": "Kein belegter Schlusskurs vom 4.12. gefunden.",
+      "changePct": -0.2,
+      "period": "Schluss 7.12.",
+      "note": "Hielt sich im Tech-Ausverkauf fast stabil; Bernstein sieht laut Yahoo ein Kursziel von 274 $.",
       "source": {
-        "name": "Portfolio Terminal",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/PLTR/@TrackLink"
       }
     },
     "DRO": {
@@ -1742,47 +1794,47 @@
       }
     },
     "SPACEX": {
-      "price": 132.01,
+      "price": null,
       "currency": "USD",
-      "changePct": -4.85,
-      "period": "4.12.",
-      "note": "Belastet vom KI-Ausverkauf und dem Ende der Haltefrist für rund 798 Mio. Aktien am 8.12.; Gespräche über einen Zusammenschluss mit Tesla laufen.",
+      "changePct": -2.0,
+      "period": "7.12., rund",
+      "note": "Fusionsgespräche mit Tesla beendet; am 8.12. endet die Haltefrist für Altaktionäre.",
       "source": {
-        "name": "Motley Fool",
-        "url": "https://fool.com/investing/2026/12/04/why-spacex-stock-is-down-today"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     "SMCI": {
-      "price": null,
+      "price": 24.32,
       "currency": "USD",
-      "changePct": null,
-      "period": null,
-      "note": "Kein belegter Schlusskurs vom 4.12. gefunden; Chip- und KI-Server-Werte standen am Freitag unter Druck.",
+      "changePct": -7.9,
+      "period": "4.12., Vormittag",
+      "note": "Im KI-Ausverkauf nach dem WSJ-Bericht zu OpenAI stark unter Druck; seit Jahresbeginn −21,5 %.",
       "source": {
-        "name": "TheStreet Pro",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-04"
+        "name": "StockStory",
+        "url": "https://stockstory.org/us/stocks/nasdaq/smci/news/why-up-down/super-micro-stock-trades-down-here-is-why"
       }
     },
     "SILVER": {
       "price": null,
       "currency": "USD",
-      "changePct": -5.97,
-      "period": "Silber-Spot, 24 h bis 4.12. 6 Uhr ET",
-      "note": "ETC-Kurs fehlt; Silber fiel auf 43,42 $ je Unze, Gold bei 3.645 $.",
+      "changePct": -2.3,
+      "period": "Silber-Spot 7.12.",
+      "note": "ETC-Kurs fehlt; Silber fiel um 1,06 $ auf 45,06 $ je Unze.",
       "source": {
-        "name": "Fortune",
-        "url": "https://fortune.com/article/current-price-of-silver-12-4-2026/"
+        "name": "Investrade Closing Recap",
+        "url": "https://investrade.com/market-review-december-07-2026/"
       }
     },
     "BTC": {
-      "price": 51155.84,
+      "price": 47625.76,
       "currency": "USD",
-      "changePct": -3.25,
-      "period": "24 h bis 4.12. 6 Uhr ET",
-      "note": "Quanten-Warnung der US-Behörden und Liquidationen drücken den Kurs; rund −34 % in einem Monat.",
+      "changePct": 2.44,
+      "period": "Tag 7.12.",
+      "note": "Leichte Erholung nach einem Tief um 40.900 $ am Samstag; Auslöser der Schwäche ist die Post-Quanten-Debatte.",
       "source": {
-        "name": "Fortune",
-        "url": "https://fortune.com/article/price-of-bitcoin-12-04-2026/"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     "XRP": {
@@ -1812,7 +1864,7 @@
       "currency": "USD",
       "changePct": -3.66,
       "period": "4.12.",
-      "note": "Mit dem KI-Ausverkauf nach dem WSJ-Bericht zu OpenAI-Umsätzen unter Druck.",
+      "note": "Mit dem KI-Ausverkauf nach dem WSJ-Bericht zu OpenAI-Umsätzen unter Druck. Montagswert noch nicht gefunden.",
       "source": {
         "name": "Portfolio Terminal",
         "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
@@ -1823,7 +1875,7 @@
       "currency": "USD",
       "changePct": -1.65,
       "period": "4.12.",
-      "note": "Folgte dem Tech-Markt; schloss am 4.12. eine Wandelanleihe über 13 Mrd. $ ab.",
+      "note": "Folgte dem Tech-Markt; schloss am 4.12. eine Wandelanleihe über 13 Mrd. $ ab. Montagswert noch nicht gefunden.",
       "source": {
         "name": "Gotrade",
         "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-7-2026/"
@@ -1834,7 +1886,7 @@
       "currency": "USD",
       "changePct": -2.17,
       "period": "4.12.",
-      "note": "Mit den KI-Werten schwächer.",
+      "note": "Mit den KI-Werten schwächer. Montagswert noch nicht gefunden.",
       "source": {
         "name": "Portfolio Terminal",
         "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
@@ -1843,34 +1895,34 @@
     "TSLA": {
       "price": null,
       "currency": "USD",
-      "changePct": -3.32,
-      "period": "4.12.",
-      "note": "Gespräche über einen Zusammenschluss mit SpaceX laufen laut Aufsichtsratschefin Denholm, noch ohne Einigung.",
+      "changePct": -10.0,
+      "period": "7.12., rund",
+      "note": "Tesla und SpaceX beenden die Fusionsgespräche, weil sich die Ausschüsse nicht auf Bedingungen einigen konnten.",
       "source": {
-        "name": "Portfolio Terminal",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     "AVGO": {
       "price": null,
       "currency": "USD",
-      "changePct": -7.82,
-      "period": "4.12.",
-      "note": "Starker Verlust vor den Quartalszahlen am 9.12. (Konsens laut CMC: 34,9 Mrd. $ Umsatz).",
+      "changePct": -3.0,
+      "period": "7.12., rund",
+      "note": "Vor den Quartalszahlen am Mittwoch schwächer.",
       "source": {
-        "name": "Portfolio Terminal",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     "AMD": {
       "price": null,
       "currency": "USD",
-      "changePct": -8.01,
-      "period": "4.12.",
-      "note": "Chipwerte im KI-Ausverkauf stark unter Druck.",
+      "changePct": -5.0,
+      "period": "7.12., rund",
+      "note": "Chipwerte weiter schwach.",
       "source": {
-        "name": "Portfolio Terminal",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     },
     "SAP": {
@@ -1878,7 +1930,7 @@
       "currency": "EUR",
       "changePct": null,
       "period": null,
-      "note": "Kein belegter Schlusskurs vom 4.12. gefunden.",
+      "note": "Kein belegter Kurs gefunden.",
       "source": {
         "name": "dpa-AFX / ARIVA",
         "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
@@ -1889,10 +1941,32 @@
       "currency": "EUR",
       "changePct": null,
       "period": null,
-      "note": "Kein belegter Schlusskurs vom 4.12. gefunden.",
+      "note": "Kein belegter Kurs gefunden.",
       "source": {
         "name": "dpa-AFX / ARIVA",
         "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
+      }
+    },
+    "META": {
+      "price": null,
+      "currency": "USD",
+      "changePct": 4.0,
+      "period": "7.12., über",
+      "note": "Morgan Stanley bestätigt Overweight mit Ziel 720 $; KI-Agent Muse startet in der EU.",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+      }
+    },
+    "MU": {
+      "price": null,
+      "currency": "USD",
+      "changePct": -8.0,
+      "period": "7.12., rund",
+      "note": "Bernstein senkt auf Market Perform und das Kursziel von 1.300 auf 760 $.",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 7.12.)",
+        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
     }
   }

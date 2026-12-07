@@ -130,7 +130,7 @@ const KC={index:"var(--etf)",etf:"var(--etf)",msci:"var(--index)",ftse:"var(--pi
 const TC={Quanten:"#22D3EE",Halbleiter:"var(--gold)",KI:"var(--stock)",Makro:"#94A3B8",Krypto:"var(--crypto)",Energie:"#4ADE80",Geopolitik:"var(--pink)",Cybersecurity:"#38BDF8","Rüstung":"#F59E0B"};
 const FLAG={DE:"🇩🇪",EU:"🇪🇺",US:"🇺🇸",UK:"🇬🇧",JP:"🇯🇵",CN:"🇨🇳",FR:"🇫🇷",NL:"🇳🇱"};
 const TABS=[["home","Überblick","◉"],["depot","Depot","◈"],["movers","Mover","⇅"],["markets","Märkte","▤"],["earnings","Zahlen","◧"],["charts","Charts","⟋"],["forecast","Prognose","✦"],["news","News","☰"]];
-const QNAME={MSFT:"Microsoft",AMZN:"Amazon",GOOGL:"Alphabet",TSLA:"Tesla",AVGO:"Broadcom",AMD:"AMD",SAP:"SAP",SIE:"Siemens",META:"Meta"};
+const QNAME={MSFT:"Microsoft",AMZN:"Amazon",GOOGL:"Alphabet",TSLA:"Tesla",AVGO:"Broadcom",AMD:"AMD",SAP:"SAP",SIE:"Siemens",META:"Meta",MU:"Micron"};
 
 const E=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const N=(n,dec=2)=>{if(n==null||isNaN(n))return"–";const neg=n<0,[i,f]=Math.abs(n).toFixed(dec).split(".");return(neg?"−":"")+i.replace(/\B(?=(\d{3})+(?!\d))/g,".")+(f?","+f:"")};
