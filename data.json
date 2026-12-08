@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-07T23:15:00+01:00",
+  "generatedAt": "2026-12-08T07:07:57+01:00",
   "marketDate": "2026-12-07",
   "marketDateLabel": "Montag, 7. Dezember 2026",
   "summary": {
@@ -652,6 +652,7 @@
     }
   ],
   "notes": [
+    "Stand 08.12.2026 07:07 Uhr: Kein neuer Schlusskurs eines Handelstags nach dem 7.12. in den Quellen gefunden; die Marktdaten bleiben auf dem Stand Montag, 7.12. Charts unverändert, da kein neuer Schlusskurs vorliegt.",
     "Stand Montag, 7.12., nach US-Börsenschluss. Viele US-Veränderungen nur gerundet („rund −6 %“), weil die Quellen keine genauen Schlusskurse nennen.",
     "Apple und Super Micro: nur Kurse vom Freitag gefunden. Microsoft, Amazon, Alphabet ebenfalls noch Freitag.",
     "Kein belegter Kurs für SAP, Siemens, Nikkei, FTSE 100 und die ETFs S&P 500, Nasdaq 100, Global All Cap sowie den Silber-ETC. Welt-ETFs (VWCE, IWDA) noch Stand Freitag.",
