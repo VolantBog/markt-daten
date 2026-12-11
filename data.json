@@ -1,23 +1,23 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-08T07:07:57+01:00",
-  "marketDate": "2026-12-07",
-  "marketDateLabel": "Montag, 7. Dezember 2026",
+  "generatedAt": "2026-12-11T09:00:00+01:00",
+  "marketDate": "2026-12-09",
+  "marketDateLabel": "Mittwoch, 9. Dezember 2026",
   "summary": {
-    "headline": "Tech-Ausverkauf geht weiter: Nvidia und Tesla belasten vor der Fed",
+    "headline": "DAX knapp unter 26.000 vor dem Fed-Entscheid",
     "bullets": [
-      "Nasdaq −1,49 % auf 23.826 Punkte, S&P 500 −1,02 %; zehn von elf Sektoren im Minus.",
-      "Nvidia rund −6 % nach verschobenem Quartalsbericht und „wesentlichen Schwächen“ in internen Kontrollen; Tesla rund −10 %, weil die Fusionsgespräche mit SpaceX beendet sind.",
-      "DAX −0,45 % auf 25.799 Punkte; Rüstungswerte mit Gewinnmitnahmen (Rheinmetall −2,8 %, Renk −6,3 %).",
-      "Bitcoin erholt sich um 2,4 % auf rund 47.600 $, nach einem Tief um 40.900 $ am Samstag. Fed entscheidet am Mittwoch."
+      "DAX +0,84 % auf 25.975,26 Punkte (Schluss 9.12.); kurzzeitig über 26.000. Euro Stoxx 50 +0,59 % auf 6.210,30.",
+      "Wall Street am Dienstag 8.12.: S&P 500 +0,5 % auf 7.257,08, Nasdaq Composite +0,8 % auf 24.026,10, Dow +0,6 % auf 50.738,80. Technologie erholte sich nach zwei schwachen Tagen.",
+      "SpaceX-Aktie (Nasdaq) rund 129,40 € (+2,88 %, Stand 10.12. 21:35); Tesla war nach dem Abbruch der Fusionsgespräche am 7.12. vorbörslich über 8 % im Minus.",
+      "Bitcoin rund 48.350 $ (+1,4 %, CoinGecko, 9.12. vormittags). Der Donnerstagsschluss (10.12.) konnte nicht belegt werden."
     ]
   },
   "indices": [
     {
       "name": "DAX",
       "region": "DE",
-      "value": 25799.36,
-      "changePct": -0.45,
+      "value": 25975.26,
+      "changePct": 0.84,
       "source": {
         "name": "Reuters / MarketScreener",
         "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
@@ -36,8 +36,8 @@
     {
       "name": "Euro Stoxx 50",
       "region": "EU",
-      "value": 6188,
-      "changePct": -0.2,
+      "value": 6210.3,
+      "changePct": 0.59,
       "source": {
         "name": "Reuters / MarketScreener",
         "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
@@ -56,8 +56,8 @@
     {
       "name": "S&P 500",
       "region": "US",
-      "value": 7222.54,
-      "changePct": -1.02,
+      "value": 7257.08,
+      "changePct": 0.5,
       "source": {
         "name": "Vista Partners (Tagesschluss 7.12.)",
         "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
@@ -66,8 +66,8 @@
     {
       "name": "Nasdaq Composite",
       "region": "US",
-      "value": 23826.04,
-      "changePct": -1.49,
+      "value": 24026.1,
+      "changePct": 0.8,
       "source": {
         "name": "Vista Partners (Tagesschluss 7.12.)",
         "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
@@ -76,8 +76,8 @@
     {
       "name": "Dow Jones",
       "region": "US",
-      "value": 50420.61,
-      "changePct": -0.67,
+      "value": 50738.8,
+      "changePct": 0.6,
       "source": {
         "name": "Vista Partners (Tagesschluss 7.12.)",
         "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
@@ -274,10 +274,10 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 47625.76,
+      "price": 48350,
       "currency": "USD",
-      "changePct": 2.44,
-      "period": "Tag 7.12.",
+      "changePct": 1.4,
+      "period": "Tag 9.12. (CoinGecko, vormittags)",
       "note": "Tief um 40.900 $ am Samstag; zuvor rund 15 % Wochenminus.",
       "source": {
         "name": "Vista Partners (Tagesschluss 7.12.)",
@@ -287,10 +287,10 @@
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1564.63,
+      "price": 1413.98,
       "currency": "USD",
-      "changePct": null,
-      "period": "4.12. 6 Uhr ET",
+      "changePct": -1.8,
+      "period": "Tag 9.12. (CoinGecko, 04:49 Uhr)",
       "note": "Marktwert rund 233 Mrd. $; am 3.12. kurz bei 1.528 $.",
       "source": {
         "name": "Fortune",
@@ -300,10 +300,10 @@
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 62.94,
+      "price": 59.26,
       "currency": "USD",
-      "changePct": -13.5,
-      "period": "24 h, Stand 3.12.",
+      "changePct": -0.4,
+      "period": "Tag 9.12. (CoinGecko, 04:49 Uhr)",
       "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
       "source": {
         "name": "The Crypto Times",
@@ -313,10 +313,10 @@
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.81,
+      "price": 0.7847,
       "currency": "USD",
-      "changePct": null,
-      "period": "4.12. 6 Uhr ET",
+      "changePct": -0.7,
+      "period": "Tag 9.12. (CoinGecko, 04:49 Uhr)",
       "note": "Tiefster Stand seit November 2024. Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor; ein geplanter Lending-Start wurde abgesagt.",
       "source": {
         "name": "Fortune",
@@ -567,62 +567,6 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-08",
-      "time": null,
-      "event": "Ende der SpaceX-Haltefrist",
-      "detail": "Rund 798 Mio. Aktien von Altaktionären dürfen laut TradingKey verkauft werden.",
-      "why": "Möglicher Verkaufsdruck auf die SpaceX-Aktie."
-    },
-    {
-      "date": "2026-12-08",
-      "time": null,
-      "event": "Renk-Strategietag in London",
-      "detail": "Rüstungszulieferer stellt seine Ziele vor.",
-      "why": "Impuls für Rüstungswerte wie Renk und Rheinmetall."
-    },
-    {
-      "date": "2026-12-08",
-      "time": null,
-      "event": "Quartalszahlen Adobe",
-      "detail": "Viertes Geschäftsquartal.",
-      "why": "Test für Software- und KI-Werte."
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
-      "event": "Fed-Zinsentscheid",
-      "detail": "Letzte Sitzung der US-Notenbank 2026, anschließend Pressekonferenz.",
-      "why": "Laut CMC wird eine Erhöhung um 0,25 Prozentpunkte auf 4,00–4,25 % erwartet; Pressekonferenz von Fed-Chef Kevin Warsh. Entscheidend ist der Zinsausblick für 2027."
-    },
-    {
-      "date": "2026-12-09",
-      "time": null,
-      "event": "Quartalszahlen Broadcom",
-      "detail": "Konsens laut CMC: 34,9 Mrd. $ Umsatz, 3,82 $ Gewinn je Aktie.",
-      "why": "Optionen preisen rund 10 % Kursbewegung ein – wichtig für Chip- und Nasdaq-ETFs."
-    },
-    {
-      "date": "2026-12-10",
-      "time": "14:30",
-      "event": "US-Inflation (CPI) November",
-      "detail": "Verbraucherpreise der USA.",
-      "why": "Konsens laut CMC: 3,7 % zum Vorjahr, Kernrate 2,9 %. Höhere Werte stützen weitere Zinserhöhungen und belasten Tech und Bitcoin."
-    },
-    {
-      "date": "2026-12-10",
-      "time": null,
-      "event": "Quartalszahlen Costco",
-      "detail": "Erstes Geschäftsquartal.",
-      "why": "Signal für den US-Konsum."
-    },
-    {
-      "date": "2026-12-10",
-      "time": null,
-      "event": "Jensen Huang vor US-Ausschuss",
-      "detail": "Nvidia-Chef sagt vor dem Geheimdienstausschuss des Repräsentantenhauses aus.",
-      "why": "Kann den Kurs von Nvidia und KI-Werten bewegen."
-    },
-    {
       "date": "2026-12-17",
       "time": "14:15",
       "event": "EZB-Zinsentscheid",
@@ -652,47 +596,47 @@
     }
   ],
   "notes": [
-    "Stand 08.12.2026 07:07 Uhr: Kein neuer Schlusskurs eines Handelstags nach dem 7.12. in den Quellen gefunden; die Marktdaten bleiben auf dem Stand Montag, 7.12. Charts unverändert, da kein neuer Schlusskurs vorliegt.",
-    "Stand Montag, 7.12., nach US-Börsenschluss. Viele US-Veränderungen nur gerundet („rund −6 %“), weil die Quellen keine genauen Schlusskurse nennen.",
-    "Apple und Super Micro: nur Kurse vom Freitag gefunden. Microsoft, Amazon, Alphabet ebenfalls noch Freitag.",
-    "Kein belegter Kurs für SAP, Siemens, Nikkei, FTSE 100 und die ETFs S&P 500, Nasdaq 100, Global All Cap sowie den Silber-ETC. Welt-ETFs (VWCE, IWDA) noch Stand Freitag.",
-    "Uhrzeiten der Termine in MEZ, Richtwerte."
+    "Stand 11.12.2026: Der Handelsschluss vom Donnerstag, 10.12., konnte in den abgerufenen Quellen nicht belegt werden. Deshalb ist der neueste bestätigte DAX- und Euro-Stoxx-Schluss der 9.12.",
+    "US-Indizes (S&P 500, Nasdaq, Dow) stammen vom Dienstag 8.12. (La Nación); Charts entsprechend. Nasdaq-Veränderung „+0,8 %“ ist gerundet.",
+    "Tesla: nur vorbörslicher Rückgang vom 7.12. (CNBC: −8,3 % um 6:58 Uhr NY); kein belegter Schlusskurs. Die Tesla-Kursangabe in der Tagesübersicht bleibt daher ungeändert.",
+    "Bitcoin: Quelle CoinGecko (9.12.), Preis vom Vormittag; die Altcoin-Zeiten sind 04:49 Uhr. Veraltete Werte aus früheren Läufen wurden nicht übernommen.",
+    "Nicht aktualisiert, weil keine belegten Tageskurse gefunden: Apple, Microsoft, Amazon, Alphabet, Nvidia, Palantir, Rheinmetall, DroneShield, Super Micro, Silber, SAP, Siemens, FTSE 100, Nikkei, MDAX, ETFs. Nachrichten, Analystenstimmen und Prognosen sind ebenfalls noch vom 7.12. und sollten beim nächsten Lauf geprüft werden."
   ],
   "tiles": [
     {
       "label": "DAX",
       "kind": "index",
       "region": "DE",
-      "value": 25799.36,
+      "value": 25975.26,
       "unit": "Pkt.",
-      "changePct": -0.45,
+      "changePct": 0.84,
       "period": "Tag"
     },
     {
       "label": "Euro Stoxx 50",
       "kind": "index",
       "region": "EU",
-      "value": 6188,
+      "value": 6210.3,
       "unit": "Pkt.",
-      "changePct": -0.2,
+      "changePct": 0.59,
       "period": "Tag"
     },
     {
       "label": "S&P 500",
       "kind": "index",
       "region": "US",
-      "value": 7222.54,
+      "value": 7257.08,
       "unit": "Pkt.",
-      "changePct": -1.02,
+      "changePct": 0.5,
       "period": "Tag"
     },
     {
       "label": "Nasdaq",
       "kind": "index",
       "region": "US",
-      "value": 23826.04,
+      "value": 24026.1,
       "unit": "Pkt.",
-      "changePct": -1.49,
+      "changePct": 0.8,
       "period": "Tag"
     },
     {
@@ -714,25 +658,25 @@
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 47625.76,
+      "value": 48350,
       "currency": "USD",
-      "changePct": 2.44,
+      "changePct": 1.4,
       "period": "Tag, 7.12."
     },
     {
       "label": "Solana",
       "kind": "crypto",
-      "value": 62.94,
+      "value": 59.26,
       "currency": "USD",
-      "changePct": -13.5,
+      "changePct": -0.4,
       "period": "24 h, Stand 3.12."
     },
     {
       "label": "XRP",
       "kind": "crypto",
-      "value": 0.81,
+      "value": 0.7847,
       "currency": "USD",
-      "changePct": null,
+      "changePct": -0.7,
       "period": "4.12."
     }
   ],
@@ -769,6 +713,10 @@
         [
           "2026-12-07",
           25799.36
+        ],
+        [
+          "2026-12-09",
+          25975.26
         ]
       ]
     },
@@ -800,6 +748,10 @@
         [
           "2026-12-07",
           23826.04
+        ],
+        [
+          "2026-12-08",
+          24026.1
         ]
       ]
     },
@@ -831,6 +783,10 @@
         [
           "2026-12-07",
           7222.54
+        ],
+        [
+          "2026-12-08",
+          7257.08
         ]
       ]
     },
@@ -862,6 +818,10 @@
         [
           "2026-12-07",
           47625.76
+        ],
+        [
+          "2026-12-09",
+          48350
         ]
       ]
     },
@@ -1795,14 +1755,14 @@
       }
     },
     "SPACEX": {
-      "price": null,
-      "currency": "USD",
-      "changePct": -2.0,
-      "period": "7.12., rund",
-      "note": "Fusionsgespräche mit Tesla beendet; am 8.12. endet die Haltefrist für Altaktionäre.",
+      "price": 129.4,
+      "currency": "EUR",
+      "changePct": 2.88,
+      "period": "10.12., 21:35",
+      "note": "Kurs in Amsterdam/Frankfurt laut Boerse-Express; Vortag 125,78 €. Fusionsgespräche mit Tesla beendet, Haltefrist für Altaktionäre abgelaufen.",
       "source": {
-        "name": "Vista Partners (Tagesschluss 7.12.)",
-        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+        "name": "Börse Express",
+        "url": "https://www.boerse-express.com/news/articles/spacex-aktie-rechenproblem-statt-machtfrage-970168"
       }
     },
     "SMCI": {
