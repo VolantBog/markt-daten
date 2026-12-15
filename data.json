@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-14T07:15:00+01:00",
+  "generatedAt": "2026-12-15T07:08:00+01:00",
   "marketDate": "2026-12-11",
   "marketDateLabel": "Freitag, 11. Dezember 2026",
   "summary": {
@@ -564,7 +564,7 @@
     }
   ],
   "notes": [
-    "Stand 14.12.2026: Letzter Handelstag ist Freitag, 11.12. DAX, MDAX, Euro Stoxx 50 sowie S&P 500, Nasdaq Composite und Dow stammen aus den Schlussberichten dieses Tags (dpa-AFX/onvista, Portfolio Terminal, Investrade).",
+    "Stand 15.12.2026: Für Montag, 14.12. (letzter Handelstag) wurde in den verfügbaren Quellen kein belegter Schlusskurs gefunden. Die Marktzahlen bleiben daher auf dem Stand 11.12.; Charts wurden nicht erweitert.",
     "Nicht belegt, daher ohne neuen Wert: FTSE 100 und Nikkei; ETF-Kurse (MSCI World, FTSE All-World, Global All Cap, Nasdaq 100, S&P 500) sowie Solana, Silber-ETC, Apple, Microsoft, Amazon, Alphabet, Palantir, Super Micro, AMD und SAP ohne Tageskurs.",
     "Rheinmetall: 803,30 € ist ein Zwischenstand vom 11.12. um 16:28 Uhr (finanzen.ch), kein Schlusskurs.",
     "Ethereum und XRP: Kurse vom 11.12. um 8 Uhr ET (Fortune), also vor Handelsbeginn in den USA; Tagesveränderung nicht belegt. Bitcoin: Schlusstabelle Vista (46.632 $).",
