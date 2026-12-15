@@ -1,46 +1,46 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-15T07:08:00+01:00",
-  "marketDate": "2026-12-11",
-  "marketDateLabel": "Freitag, 11. Dezember 2026",
+  "generatedAt": "2026-12-15T08:00:00+01:00",
+  "marketDate": "2026-12-14",
+  "marketDateLabel": "Montag, 14. Dezember 2026",
   "summary": {
-    "headline": "Chipwerte erholen sich am Freitag, DAX verliert in der Woche rund 2,3 %",
+    "headline": "Wall Street gibt nach, der DAX hält sich vor den Zinsentscheidungen",
     "bullets": [
-      "DAX −1,13 % auf 25.315,60 Punkte (Schluss 11.12.). Euro Stoxx 50 −0,74 % auf 6.075,43. Wochenverlust des DAX laut dpa-AFX rund 2,3 %.",
-      "Wall Street am Freitag: S&P 500 +0,28 % auf 7.066,17, Nasdaq Composite +1,09 % auf 23.587,96, Dow −0,31 % auf 48.993,88. Der S&P 500 verlor in der Woche rund 3,2 % nach der Fed-Zinserhöhung und KI-Sorgen.",
-      "Broadcom +8,7 %, Micron +6,6 %, Meta +5,9 %. Der Ölpreis fiel um rund 5 % (WTI 77,20 $). Nvidia verlor laut 24/7 Wall St. rund 16 % in der Woche; am 17.12. wird Jensen Huang im Senat befragt.",
-      "Bitcoin rund 46.630 $ (−1,5 %, Schlusstabelle Vista). Ethereum lag am Morgen bei rund 1.450 $; seine Tagesveränderung ist nicht belegt."
+      "DAX +0,17 % auf 25.358,32 Punkte, MDAX −0,34 % auf 30.225,60 (Schluss 14.12.); der Euro Stoxx 50 endete laut dpa-AFX praktisch unverändert. Puma −14,5 % nach Gewinnwarnung, Bayer +4,8 %, VW +3,1 %, BMW +2,7 %.",
+      "Wall Street am Montag: S&P 500 −1,15 % auf 6.984,58, Nasdaq Composite −1,18 % auf 23.308,75, Dow −1,01 % auf 48.499,55. Finanz- und Technologiewerte belasteten.",
+      "Oracle meldete nach Börsenschluss einen Umsatz von 22,1 Mrd. $ (+38 %); die Aktie schloss +1,46 % und legte nachbörslich leicht zu. Micron berichtet am Donnerstag nach US-Börsenschluss.",
+      "Bitcoin −3,06 % auf rund 46.406 $ (Vista), Ethereum rund 1.450 $ (−1,2 %). Diese Woche: EZB und Bank of England am 17.12., Bank of Japan am 18.12."
     ]
   },
   "indices": [
     {
       "name": "DAX",
       "region": "DE",
-      "value": 25315.6,
-      "changePct": -1.13,
+      "value": 25358.32,
+      "changePct": 0.17,
       "source": {
         "name": "dpa-AFX / onvista",
-        "url": "https://www.onvista.de/news/2026/12-11-roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590940"
+        "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
       }
     },
     {
       "name": "MDAX",
       "region": "DE",
-      "value": 30329.56,
-      "changePct": 0.03,
+      "value": 30225.6,
+      "changePct": -0.34,
       "source": {
         "name": "dpa-AFX / onvista",
-        "url": "https://www.onvista.de/news/2026/12-11-roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590940"
+        "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
       }
     },
     {
       "name": "Euro Stoxx 50",
       "region": "EU",
-      "value": 6075.43,
-      "changePct": -0.74,
+      "value": null,
+      "changePct": null,
       "source": {
         "name": "dpa-AFX / onvista",
-        "url": "https://www.onvista.de/news/2026/12-11-roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590940"
+        "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
       }
     },
     {
@@ -56,158 +56,172 @@
     {
       "name": "S&P 500",
       "region": "US",
-      "value": 7066.17,
-      "changePct": 0.28,
+      "value": 6984.58,
+      "changePct": -1.15,
       "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+        "name": "Portfolio Terminal (Schluss 14.12.)",
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
       }
     },
     {
       "name": "Nasdaq Composite",
       "region": "US",
-      "value": 23587.96,
-      "changePct": 1.09,
+      "value": 23308.75,
+      "changePct": -1.18,
       "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+        "name": "Portfolio Terminal (Schluss 14.12.)",
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
       }
     },
     {
       "name": "Dow Jones",
       "region": "US",
-      "value": 48993.88,
-      "changePct": -0.31,
+      "value": 48499.55,
+      "changePct": -1.01,
       "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+        "name": "Portfolio Terminal (Schluss 14.12.)",
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
       }
     },
     {
       "name": "Nikkei 225",
       "region": "JP",
-      "value": null,
-      "changePct": null,
+      "value": 58683.56,
+      "changePct": 1.9,
       "source": {
-        "name": "Reuters / MarketScreener",
-        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
+        "name": "Ted Pillows (14.12.)",
+        "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-62f"
       }
     }
   ],
   "movers": {
     "gainers": [
       {
-        "name": "Broadcom",
-        "ticker": "AVGO",
-        "region": "US",
-        "changePct": 8.72,
+        "name": "Bayer",
+        "ticker": "BAYN",
+        "region": "DE",
+        "changePct": 4.8,
         "price": null,
-        "currency": "USD",
-        "reason": "Grund in den Quellen nicht genannt; der Quartalsumsatz hat sich laut Vista fast verdoppelt.",
+        "currency": "EUR",
+        "reason": "Bristol Myers Squibb scheiterte mit dem Gerinnungshemmer Milvexian in einer Phase-3-Studie; Bayers Konkurrenzmittel Asundexian profitiert.",
         "tradeRepublic": null,
         "source": {
-          "name": "Portfolio Terminal (Schluss 11.12.)",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+          "name": "dpa-AFX / onvista",
+          "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
+        }
+      },
+      {
+        "name": "Volkswagen Vz.",
+        "ticker": "VOW3",
+        "region": "DE",
+        "changePct": 3.1,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Barclays bestätigt Overweight und nennt VW den Favoriten unter Europas Autowerten.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / onvista",
+          "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
+        }
+      },
+      {
+        "name": "BMW",
+        "ticker": "BMW",
+        "region": "DE",
+        "changePct": 2.7,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Barclays hebt die Aktie von Underweight auf Overweight.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / onvista",
+          "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
+        }
+      },
+      {
+        "name": "Oracle",
+        "ticker": "ORCL",
+        "region": "US",
+        "changePct": 1.46,
+        "price": null,
+        "currency": "USD",
+        "reason": "Schlusskurs vor den Quartalszahlen; Umsatz laut Bericht danach über den Erwartungen, nachbörslich +1,4 %.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "StockTitan (Schluss 14.12.)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        }
+      }
+    ],
+    "losers": [
+      {
+        "name": "Puma",
+        "ticker": "PUM",
+        "region": "DE",
+        "changePct": -14.5,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Gewinnwarnung: Der operative Verlust fällt größer aus; ein Lizenzpartner in den USA und Kanada kann Zahlungen nicht leisten, Abschreibung rund 30 Mio. €.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / onvista",
+          "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
+        }
+      },
+      {
+        "name": "Bristol Myers Squibb",
+        "ticker": "BMY",
+        "region": "US",
+        "changePct": -8.4,
+        "price": null,
+        "currency": "USD",
+        "reason": "Die Phase-3-Studie LIBREXIA Stroke verfehlte das primäre Ziel.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "StockTitan (Schluss 14.12.)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        }
+      },
+      {
+        "name": "RH",
+        "ticker": "RH",
+        "region": "US",
+        "changePct": -9.0,
+        "price": null,
+        "currency": "USD",
+        "reason": "Rund −9 % auf ein 52-Wochen-Tief nach einer Abstufung durch Guggenheim (Wert laut Vista gerundet).",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Vista Partners (Tagesschluss 14.12.)",
+          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+        }
+      },
+      {
+        "name": "JPMorgan Chase",
+        "ticker": "JPM",
+        "region": "US",
+        "changePct": null,
+        "price": null,
+        "currency": "USD",
+        "reason": "Fiel laut Vista um knapp 3 %; Finanzwerte litten auch unter Sorgen vor Cyberangriffen auf das Finanzsystem.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Vista Partners (Tagesschluss 14.12.)",
+          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
         }
       },
       {
         "name": "Micron",
         "ticker": "MU",
         "region": "US",
-        "changePct": 6.62,
+        "changePct": -2.26,
         "price": null,
         "currency": "USD",
-        "reason": "Chipwerte erholen sich am Freitag; einen konkreten Auslöser nennen die Quellen nicht.",
+        "reason": "Vor den Zahlen am Donnerstag nach Börsenschluss im Minus; Grund nicht genannt.",
         "tradeRepublic": null,
         "source": {
-          "name": "Portfolio Terminal (Schluss 11.12.)",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
-        }
-      },
-      {
-        "name": "Meta Platforms",
-        "ticker": "META",
-        "region": "US",
-        "changePct": 5.85,
-        "price": null,
-        "currency": "USD",
-        "reason": "JPMorgan nennt Meta als Top-Internetwert für 2027 (laut Vista).",
-        "tradeRepublic": null,
-        "source": {
-          "name": "Vista Partners (Wochenbericht 11.12.)",
-          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
-        }
-      },
-      {
-        "name": "Lufthansa",
-        "ticker": "LHA",
-        "region": "DE",
-        "changePct": 4.5,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Erholung bei Luftfahrt und Tourismus; der fallende Ölpreis hilft.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / onvista",
-          "url": "https://www.onvista.de/news/2026/12-11-roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590940"
-        }
-      }
-    ],
-    "losers": [
-      {
-        "name": "Chevron",
-        "ticker": "CVX",
-        "region": "US",
-        "changePct": -5.53,
-        "price": null,
-        "currency": "USD",
-        "reason": "Der Ölpreis fiel um mehr als 5 %, nachdem das US-Repräsentantenhaus über den Iran-Krieg abgestimmt hatte.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "Investrade Market Review (11.12.)",
-          "url": "https://investrade.com/market-review-december-11-2026/"
-        }
-      },
-      {
-        "name": "Exxon Mobil",
-        "ticker": "XOM",
-        "region": "US",
-        "changePct": -5.26,
-        "price": null,
-        "currency": "USD",
-        "reason": "Gleicher Grund wie Chevron: Ölpreis unter Druck.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "Investrade Market Review (11.12.)",
-          "url": "https://investrade.com/market-review-december-11-2026/"
-        }
-      },
-      {
-        "name": "Deutsche Börse",
-        "ticker": "DB1",
-        "region": "DE",
-        "changePct": -2.8,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Eine Kaufempfehlung wurde gestrichen; die Aktie rutschte unter die 50-Tage-Linie.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / onvista",
-          "url": "https://www.onvista.de/news/2026/12-11-roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590940"
-        }
-      },
-      {
-        "name": "Siemens Energy",
-        "ticker": "ENR",
-        "region": "DE",
-        "changePct": -1.9,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Unter den schwächsten DAX-Werten; einen konkreten Grund nennt der Bericht nicht.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / onvista",
-          "url": "https://www.onvista.de/news/2026/12-11-roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-0-10-26590940"
+          "name": "StockTitan (Schluss 14.12.)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
         }
       }
     ]
@@ -246,27 +260,27 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 48350,
+      "price": 46406.29,
       "currency": "USD",
-      "changePct": 1.4,
-      "period": "Tag 9.12. (CoinGecko, vormittags)",
-      "note": "Tief um 40.900 $ am Samstag; zuvor rund 15 % Wochenminus.",
+      "changePct": -3.06,
+      "period": "Tag 14.12. (Vista, Schlusstabelle)",
+      "note": "Strategy kaufte 500 BTC (Bestand 853.500 BTC); starker Dollar und Zinserhöhungssorgen belasten. Babypips nennt 46.258 $ (−3,37 %).",
       "source": {
-        "name": "Vista Partners (Tagesschluss 7.12.)",
-        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
       }
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1413.98,
+      "price": 1450,
       "currency": "USD",
-      "changePct": -1.8,
-      "period": "Tag 9.12. (CoinGecko, 04:49 Uhr)",
-      "note": "Marktwert rund 233 Mrd. $; am 3.12. kurz bei 1.528 $.",
+      "changePct": -1.2,
+      "period": "24 h, 14.12., 17:38 Uhr MEZ",
+      "note": "Marktschwäche zusammen mit Bitcoin.",
       "source": {
-        "name": "Fortune",
-        "url": "https://fortune.com/article/price-of-bitcoin-12-04-2026/"
+        "name": "Ted Pillows (14.12.)",
+        "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-62f"
       }
     },
     {
@@ -298,6 +312,54 @@
   ],
   "experts": [
     {
+      "name": "Barclays",
+      "firm": "Research",
+      "topic": "Europäische Autowerte",
+      "stance": "bullish",
+      "view": "Hebt BMW von Underweight auf Overweight; VW bleibt Overweight und gilt als Favorit unter Europas Autowerten.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "dpa-AFX / onvista",
+        "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
+      }
+    },
+    {
+      "name": "Oppenheimer",
+      "firm": "Research",
+      "topic": "S&P 500",
+      "stance": "bullish",
+      "view": "Jahresendziel 2027 für den S&P 500 bei 8.550 Punkten, rund 22 % über dem Schluss vom Montag.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+      }
+    },
+    {
+      "name": "Michael Wilson",
+      "firm": "Morgan Stanley",
+      "topic": "US-Aktien",
+      "stance": "bullish",
+      "view": "Aktien stünden vor einer Erholung.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+      }
+    },
+    {
+      "name": "Jefferies",
+      "firm": "Research",
+      "topic": "Costco",
+      "stance": "neutral",
+      "view": "Stuft Costco auf Hold ab, Kursziel 1.100 $.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+      }
+    },
+    {
       "name": "J.P. Morgan",
       "firm": "Research",
       "topic": "Meta",
@@ -320,57 +382,86 @@
         "name": "Vista Partners (Tagesschluss 7.12.)",
         "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
       }
-    },
-    {
-      "name": "Bernstein",
-      "firm": "Research",
-      "topic": "Micron",
-      "stance": "bearish",
-      "view": "Stuft Micron auf Market Perform ab, Kursziel 760 statt 1.300 $.",
-      "date": "2026-12-07",
-      "source": {
-        "name": "Vista Partners (Tagesschluss 7.12.)",
-        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
-      }
-    },
-    {
-      "name": "Morgan Stanley",
-      "firm": "Research",
-      "topic": "Meta",
-      "stance": "bullish",
-      "view": "Bestätigt Overweight für Meta mit Kursziel 720 $.",
-      "date": "2026-12-07",
-      "source": {
-        "name": "Vista Partners (Tagesschluss 7.12.)",
-        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
-      }
-    },
-    {
-      "name": "Sameer Samana",
-      "firm": "Wells Fargo Investment Institute",
-      "topic": "US-Aktien",
-      "stance": "neutral",
-      "view": "Der Markt sei sehr fragil; der S&P 500 dürfte drei bis sechs Monate zwischen jüngsten Tiefs und Hochs schwanken.",
-      "date": "2026-12-04",
-      "source": {
-        "name": "Reuters / Kitco",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
-      }
-    },
-    {
-      "name": "Eric Winograd",
-      "firm": "AllianceBernstein (Chefökonom)",
-      "topic": "US-Zinsen",
-      "stance": "neutral",
-      "view": "Anleger erwarten im Fed-Ausblick etwa zwei Erhöhungen für 2027; mehr wäre ein restriktives Signal.",
-      "date": "2026-12-04",
-      "source": {
-        "name": "Reuters / Kitco",
-        "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
-      }
     }
   ],
   "news": [
+    {
+      "topic": "KI",
+      "title": "Oracle übertrifft mit Quartalszahlen",
+      "summary": "Umsatz 22,1 Mrd. $ (+38 %), Cloud-Infrastruktur 10,0 Mrd. $ (+146 %), Auftragsbestand 638 Mrd. $; die Aktie lag nachbörslich bei rund +1,4 %.",
+      "impact": "Kann KI-Infrastruktur-Werte stützen; Oracle liegt laut Vista seit Jahresbeginn rund 50 % im Minus.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "StockTitan (Schluss 14.12.)",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "Wall Street schließt klar im Minus",
+      "summary": "S&P 500 −1,15 %, Dow −1,01 %, Nasdaq Composite −1,18 %; Finanz- und Techwerte belasteten. Für Januar sehen die Märkte laut CME FedWatch rund 85 % Chance auf eine weitere Zinserhöhung.",
+      "impact": "Belastet Welt-ETFs und den Nasdaq 100; zinsempfindliche Werte bleiben unter Druck.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "DAX nur wenig erholt vor Zinsentscheidungen",
+      "summary": "DAX +0,17 % auf 25.358,32 Punkte; die EZB entscheidet am 17.12., die Bank of Japan am 18.12.",
+      "impact": "Zinsschritte können DAX und Euro-Anleihen bewegen.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "dpa-AFX / onvista",
+        "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "Puma bricht nach Gewinnwarnung ein",
+      "summary": "Puma −14,5 %: Ein Lizenzpartner in den USA und Kanada kann Zahlungen nicht leisten; Abschreibung rund 30 Mio. €.",
+      "impact": "Belastet Sportartikelwerte; Bayer (+4,8 %) und Autowerte gingen dagegen nach oben.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "onvista-Redaktion",
+        "url": "https://www.onvista.de/news/2026/12-14-dax-schliesst-knapp-im-plus-puma-aktie-stuerzt-ein-41121301-19-26592000"
+      }
+    },
+    {
+      "topic": "Halbleiter",
+      "title": "Micron: Zahlen am Donnerstag",
+      "summary": "Micron berichtet am 17.12. nach US-Börsenschluss; die Speicherchip-Knappheit stützt laut Vista die Preise. Die Aktie schloss am Montag −2,26 %.",
+      "impact": "Kann Halbleiter-ETFs und den Nasdaq 100 bewegen.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+      }
+    },
+    {
+      "topic": "Cybersecurity",
+      "title": "Secunet +12 %, Finanzwerte mit Cyber-Sorgen",
+      "summary": "Secunet stieg auf den höchsten Stand seit Sommer 2022; US-Banken verloren auch wegen Sorgen vor Cyberangriffen auf das Finanzsystem.",
+      "impact": "Stützt Sicherheitswerte, belastet Banken-Aktien kurzfristig.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "dpa-AFX / onvista",
+        "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
+      }
+    },
+    {
+      "topic": "Krypto",
+      "title": "Bitcoin fällt um rund 3 %",
+      "summary": "Bitcoin 46.406 $ (−3,06 %); Strategy kaufte 500 BTC, Bestand 853.500 BTC; starker Dollar und Zinserhöhungssorgen.",
+      "impact": "Belastet Krypto-Werte wie Bitcoin, Ethereum, Solana und XRP.",
+      "date": "2026-12-14",
+      "source": {
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+      }
+    },
     {
       "topic": "Quanten",
       "title": "USA planen Exportkontrollen für Quantentechnik",
@@ -449,50 +540,6 @@
       }
     },
     {
-      "topic": "Cybersecurity",
-      "title": "Europa rüstet digital auf: Portugal und Bulgarien",
-      "summary": "Portugal schützt seit 4.12. gutgläubige Sicherheitsforschung gesetzlich, Bulgarien baut seit 5.12. ein zentrales nationales Cybersicherheitssystem auf.",
-      "impact": "Mehr staatliche Ausgaben und Regeln für Cybersicherheit in der EU.",
-      "date": "2026-12-05",
-      "source": {
-        "name": "CERT-EU",
-        "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-01/"
-      }
-    },
-    {
-      "topic": "KI",
-      "title": "Nvidia verschiebt Bericht, meldet Kontrollschwächen",
-      "summary": "Der Quartalsbericht kommt später; Nvidia nennt „wesentliche Schwächen“ in internen Kontrollen im Zusammenhang mit der Untersuchung zu CEO Jensen Huang. Huang soll am 10.12. vor einem Ausschuss des Repräsentantenhauses aussagen.",
-      "impact": "Belastet Nvidia und KI-lastige ETFs wie Nasdaq 100; Citigroup senkt das Kursziel auf 190 $.",
-      "date": "2026-12-07",
-      "source": {
-        "name": "Vista Partners (Tagesschluss 7.12.)",
-        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
-      }
-    },
-    {
-      "topic": "KI",
-      "title": "Bloomberg: Neoclouds investieren deutlich weniger",
-      "summary": "Bloomberg Intelligence senkt die Prognose für KI-Rechenzentrumsausgaben sogenannter Neoclouds um rund 40 %.",
-      "impact": "Druck auf Chip- und Rechenzentrumswerte wie Nvidia, Micron, CoreWeave.",
-      "date": "2026-12-07",
-      "source": {
-        "name": "Investrade Closing Recap",
-        "url": "https://investrade.com/market-review-december-07-2026/"
-      }
-    },
-    {
-      "topic": "Halbleiter",
-      "title": "Micron fällt nach Abstufung um rund 8 %",
-      "summary": "Bernstein senkt Micron auf Market Perform und das Kursziel von 1.300 auf 760 $; Infineon im DAX −3,5 %.",
-      "impact": "Speicher- und Chipwerte bleiben schwankungsanfällig.",
-      "date": "2026-12-07",
-      "source": {
-        "name": "Vista Partners (Tagesschluss 7.12.)",
-        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
-      }
-    },
-    {
       "topic": "Rüstung",
       "title": "Renk nach Abstufung −6,3 %",
       "summary": "J.P. Morgan senkt Renk auf Neutral; auch Rheinmetall (−2,8 %) und Hensoldt mit Gewinnmitnahmen. TKMS −5,2 % trotz guter Zahlen.",
@@ -502,31 +549,37 @@
         "name": "Reuters / MarketScreener",
         "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
       }
-    },
-    {
-      "topic": "Makro",
-      "title": "Tesla und SpaceX beenden Fusionsgespräche",
-      "summary": "Die Sonderausschüsse konnten sich nicht auf Bedingungen einigen; Tesla verliert rund 10 %, SpaceX rund 2 %.",
-      "impact": "Belastet Tesla-lastige Indizes und Fonds; Unsicherheit bei SpaceX vor Ende der Haltefrist.",
-      "date": "2026-12-07",
-      "source": {
-        "name": "Vista Partners (Tagesschluss 7.12.)",
-        "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
-      }
-    },
-    {
-      "topic": "Makro",
-      "title": "Eurozone: Wachstum im Rahmen, Stimmung schwach",
-      "summary": "BIP im dritten Quartal +0,4 % zum Vorquartal; der Sentix-Index fällt auf 0,7 Punkte, tiefster Stand seit Juli.",
-      "impact": "Dämpft die Erwartungen an den DAX vor dem EZB-Entscheid am 17.12.",
-      "date": "2026-12-07",
-      "source": {
-        "name": "Reuters / MarketScreener",
-        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
-      }
     }
   ],
   "calendar": [
+    {
+      "date": "2026-12-15",
+      "time": "11:00",
+      "event": "ZEW-Konjunkturerwartungen Deutschland",
+      "detail": "Prognose 31 Punkte, zuvor 35,6 (Babypips).",
+      "why": "Frühindikator für DAX und Konjunktur."
+    },
+    {
+      "date": "2026-12-15",
+      "time": "14:30",
+      "event": "US-Erzeugerpreise (PPI) November",
+      "detail": "Prognose −0,1 % zum Vormonat (zuvor +0,3 %), Kern +0,2 % (zuvor +0,3 %).",
+      "why": "Beeinflusst die Zinserwartungen vor den Notenbanksitzungen."
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:30",
+      "event": "US-Einzelhandelsumsatz November",
+      "detail": "Konsumdaten aus den USA.",
+      "why": "Kann Zinserwartungen und Tech-Aktien bewegen."
+    },
+    {
+      "date": "2026-12-17",
+      "time": "13:00",
+      "event": "Bank-of-England-Zinsentscheid",
+      "detail": "Sitzung der britischen Notenbank.",
+      "why": "Kann Pfund und FTSE 100 bewegen."
+    },
     {
       "date": "2026-12-17",
       "time": "14:15",
@@ -542,11 +595,25 @@
       "why": "Kann die Nvidia-Aktie nach dem Wochenverlust von rund 16 % erneut bewegen."
     },
     {
+      "date": "2026-12-17",
+      "time": null,
+      "event": "Micron-Zahlen (nach US-Börsenschluss)",
+      "detail": "Quartalszahlen von Micron.",
+      "why": "Richtungsgeber für Speicherchips und KI-Werte."
+    },
+    {
       "date": "2026-12-18",
       "time": null,
       "event": "Zinsentscheid Bank of Japan",
       "detail": "Sitzung der japanischen Notenbank.",
       "why": "Kann Yen und Nikkei bewegen."
+    },
+    {
+      "date": "2026-12-18",
+      "time": null,
+      "event": "Verfall Quartalsoptionen und -futures",
+      "detail": "Großer Verfallstermin (Hexensabbat).",
+      "why": "Kann zu stärkeren Schwankungen führen."
     },
     {
       "date": "2026-12-23",
@@ -564,25 +631,21 @@
     }
   ],
   "notes": [
-    "Stand 15.12.2026: Für Montag, 14.12. (letzter Handelstag) wurde in den verfügbaren Quellen kein belegter Schlusskurs gefunden. Die Marktzahlen bleiben daher auf dem Stand 11.12.; Charts wurden nicht erweitert.",
-    "Nicht belegt, daher ohne neuen Wert: FTSE 100 und Nikkei; ETF-Kurse (MSCI World, FTSE All-World, Global All Cap, Nasdaq 100, S&P 500) sowie Solana, Silber-ETC, Apple, Microsoft, Amazon, Alphabet, Palantir, Super Micro, AMD und SAP ohne Tageskurs.",
-    "Rheinmetall: 803,30 € ist ein Zwischenstand vom 11.12. um 16:28 Uhr (finanzen.ch), kein Schlusskurs.",
-    "Ethereum und XRP: Kurse vom 11.12. um 8 Uhr ET (Fortune), also vor Handelsbeginn in den USA; Tagesveränderung nicht belegt. Bitcoin: Schlusstabelle Vista (46.632 $).",
-    "Nvidia: das Tagesplus von 1,56 % (Portfolio Terminal) passt nicht zur Quelle „19-Monatstief“ (Investrade); der Kurs selbst ist nicht belegt.",
-    "Meta-Analystenhinweis: Vista nennt JPMorgan, Investrade nennt Piper als Urheber der „Top-Internetwahl“. Hier als JPMorgan geführt.",
-    "Quellenabweichungen: S&P-Punktveränderung +19,60 (Portfolio Terminal) gegen +19,46 (Investrade); Dow-Vorzeichen zwischen Quellen uneinheitlich, hier der Schlussbericht.",
-    "Prognosen und Earnings (Nvidia, Meta, Rheinmetall, IonQ, Palo Alto, WCBR) sind nicht neu bewertet; die dort angegebenen Kurse stammen von Anfang Dezember.",
-    "Tesla: Tagesveränderung +0,37 % am 11.12. (Portfolio Terminal). Die Fusionsabsage vom 7.12. bleibt im Newsteil."
+    "Stand 15.12.2026: Letzter Handelstag ist Montag, 14.12. DAX und MDAX stammen aus dpa-AFX/onvista, S&P 500, Nasdaq Composite und Dow aus Portfolio Terminal und StockTitan (Schlussberichte).",
+    "Nicht belegt, daher ohne neuen Wert: Euro Stoxx 50 (dpa: „praktisch unverändert“, ohne Zahl; Kachel zeigt Stand 11.12.), FTSE 100, ETF-Kurse (MSCI World, FTSE All-World, S&P 500, Global All Cap, Nasdaq 100), Solana, XRP, Silber-ETC sowie Tageswerte von Nvidia, Apple, Microsoft, Amazon, Alphabet, Palantir, Super Micro, Tesla, Meta und Rheinmetall.",
+    "Quellenabweichungen am 14.12.: Bitcoin 46.406 $ (−3,06 %, Vista) gegen 46.258 $ (−3,37 %, Babypips) und 46.874 $ (−1,5 % in 24 h, Ted Pillows); hier Vista. Nikkei 225 (+1,9 %) laut Ted Pillows, nur dort belegt. Alphabet: Vista nennt widersprüchliche Kurse, daher kein Wert.",
+    "Prognosen und Earnings (außer dem neuen Oracle-Eintrag) sind nicht neu bewertet; die dort angegebenen Kurse stammen von Anfang Dezember. Oracle: Konsenswerte in den Quellen nicht belegt.",
+    "SpaceX-Kurs (144,95 $, +1,51 %) stammt aus der Watchlist-Zeile bei Vista; ein genauer Zeitstempel fehlt."
   ],
   "tiles": [
     {
       "label": "DAX",
       "kind": "index",
       "region": "DE",
-      "value": 25315.6,
+      "value": 25358.32,
       "unit": "Pkt.",
-      "changePct": -1.13,
-      "period": "Tag, 11.12."
+      "changePct": 0.17,
+      "period": "Tag, 14.12."
     },
     {
       "label": "Euro Stoxx 50",
@@ -597,19 +660,19 @@
       "label": "S&P 500",
       "kind": "index",
       "region": "US",
-      "value": 7066.17,
+      "value": 6984.58,
       "unit": "Pkt.",
-      "changePct": 0.28,
-      "period": "Tag, 11.12."
+      "changePct": -1.15,
+      "period": "Tag, 14.12."
     },
     {
       "label": "Nasdaq",
       "kind": "index",
       "region": "US",
-      "value": 23587.96,
+      "value": 23308.75,
       "unit": "Pkt.",
-      "changePct": 1.09,
-      "period": "Tag, 11.12."
+      "changePct": -1.18,
+      "period": "Tag, 14.12."
     },
     {
       "label": "MSCI World",
@@ -630,10 +693,10 @@
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 46632.38,
+      "value": 46406.29,
       "currency": "USD",
-      "changePct": -1.47,
-      "period": "Tag, 11.12."
+      "changePct": -3.06,
+      "period": "Tag, 14.12."
     },
     {
       "label": "Solana",
@@ -693,6 +756,10 @@
         [
           "2026-12-11",
           25315.6
+        ],
+        [
+          "2026-12-14",
+          25358.32
         ]
       ]
     },
@@ -732,6 +799,10 @@
         [
           "2026-12-11",
           23587.96
+        ],
+        [
+          "2026-12-14",
+          23308.75
         ]
       ]
     },
@@ -771,6 +842,10 @@
         [
           "2026-12-11",
           7066.17
+        ],
+        [
+          "2026-12-14",
+          6984.58
         ]
       ]
     },
@@ -810,6 +885,10 @@
         [
           "2026-12-11",
           46632.38
+        ],
+        [
+          "2026-12-14",
+          46406.29
         ]
       ]
     },
@@ -1202,6 +1281,72 @@
         {
           "name": "AP / KSAT",
           "url": "https://www.ksat.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
+        }
+      ]
+    },
+    {
+      "name": "Oracle",
+      "ticker": "ORCL",
+      "logo": {
+        "text": "OR",
+        "color": "#C74634"
+      },
+      "exchange": "NYSE",
+      "sector": "Software / Cloud / KI-Infrastruktur",
+      "about": "Anbieter von Datenbanken, Unternehmenssoftware und Cloud-Infrastruktur, die zunehmend für KI-Rechenzentren genutzt wird.",
+      "quarter": "Q2 Geschäftsjahr 2027",
+      "reportDate": "2026-12-14",
+      "chips": [
+        {
+          "label": "Umsatz über Erwartung",
+          "tone": "up"
+        }
+      ],
+      "last": {
+        "revenue": {
+          "label": "Umsatz",
+          "value": "22,1 Mrd. $",
+          "compare": "Konsens nicht belegt; Vista meldet über den Erwartungen",
+          "verdict": null
+        },
+        "eps": {
+          "label": "Gewinn je Aktie (bereinigt)",
+          "value": "2,04 $",
+          "compare": "Konsens nicht belegt; laut Vista über den Erwartungen",
+          "verdict": null
+        }
+      },
+      "reaction": {
+        "pct": 1.37,
+        "label": "nachbörslich am Berichtstag (StockTitan, 19:59 Uhr ET)"
+      },
+      "outlook": null,
+      "nextReport": "nicht belegt",
+      "history": [],
+      "historyUnit": "Mrd. $",
+      "historyNote": "Frühere Quartale nicht neu erhoben.",
+      "performance": {
+        "ytd": null,
+        "ytdNote": "Vista: Aktie liegt seit Jahresbeginn rund 50 % im Minus (ungefähr, nicht selbst berechnet)",
+        "consensus": null
+      },
+      "pros": [
+        "Umsatz +38 % zum Vorjahr.",
+        "Cloud-Infrastruktur 10,0 Mrd. $ (+146 %).",
+        "Auftragsbestand (RPO) 638 Mrd. $."
+      ],
+      "cons": [
+        "Aktie seit Jahresbeginn deutlich im Minus (laut Vista).",
+        "Erwartungen und Ausblick in den Quellen nicht belegt."
+      ],
+      "sources": [
+        {
+          "name": "StockTitan (Schluss 14.12.)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        },
+        {
+          "name": "Vista Partners (Tagesschluss 14.12.)",
+          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
         }
       ]
     },
@@ -1646,12 +1791,12 @@
     "SP500": {
       "price": null,
       "currency": "USD",
-      "changePct": 0.28,
-      "period": "Index 11.12.",
-      "note": "ETF-Kurs nicht gefunden; Wert ist der S&P-500-Index (Schluss 11.12.: 7.066,17 Punkte, +0,28 %).",
+      "changePct": -1.15,
+      "period": "Index 14.12.",
+      "note": "ETF-Kurs nicht gefunden; Wert ist der S&P-500-Index (Schluss 14.12.: 6.984,58 Punkte, −1,15 %).",
       "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+        "name": "Portfolio Terminal (Schluss 14.12.)",
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-14-2026"
       }
     },
     "FTSEGAC": {
@@ -1670,21 +1815,21 @@
       "currency": "USD",
       "changePct": null,
       "period": null,
-      "note": "ETF-Kurs fehlt; der Nasdaq Composite schloss am 11.12. bei +1,09 %.",
+      "note": "ETF-Kurs fehlt; der Nasdaq Composite schloss am 14.12. bei −1,18 %, der QQQ-ETF bei −1,37 % (StockTitan).",
       "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+        "name": "StockTitan (Schluss 14.12.)",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
       }
     },
     "NVDA": {
       "price": null,
       "currency": "USD",
-      "changePct": 1.56,
-      "period": "11.12.",
-      "note": "Freitag +1,56 %, nach einem Wochenverlust von rund 16 %; Jensen Huang wird am 17.12. im Senat befragt.",
+      "changePct": null,
+      "period": "14.12.",
+      "note": "Schwächer im Handel, Zahl nicht belegt; Jensen Huang wird am 17.12. im Senat befragt.",
       "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
       }
     },
     "FITGROUP": {
@@ -1743,14 +1888,14 @@
       }
     },
     "SPACEX": {
-      "price": 129.4,
-      "currency": "EUR",
-      "changePct": 2.88,
-      "period": "10.12., 21:35",
-      "note": "Kurs in Amsterdam/Frankfurt laut Boerse-Express; Vortag 125,78 €. Fusionsgespräche mit Tesla beendet, Haltefrist für Altaktionäre abgelaufen.",
+      "price": 144.95,
+      "currency": "USD",
+      "changePct": 1.51,
+      "period": "14.12. (Vista-Watchlist)",
+      "note": "Tesla und SpaceX haben die Fusionsgespräche laut Vista beendet; Spanne seit Börsengang im Juni 104,83–225,64 $.",
       "source": {
-        "name": "Börse Express",
-        "url": "https://www.boerse-express.com/news/articles/spacex-aktie-rechenproblem-statt-machtfrage-970168"
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
       }
     },
     "SMCI": {
@@ -1776,14 +1921,14 @@
       }
     },
     "BTC": {
-      "price": 46632.38,
+      "price": 46406.29,
       "currency": "USD",
-      "changePct": -1.47,
-      "period": "Tag 11.12.",
-      "note": "Schlusstabelle vom Freitag; Fed-Zinserhöhung und KI-Sorgen belasten.",
+      "changePct": -3.06,
+      "period": "14.12.",
+      "note": "Starker Dollar und Zinssorgen; Strategy kaufte 500 BTC.",
       "source": {
-        "name": "Vista Partners (Wochenbericht 11.12.)",
-        "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
+        "name": "Vista Partners (Tagesschluss 14.12.)",
+        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
       }
     },
     "XRP": {
@@ -1910,12 +2055,23 @@
     "MU": {
       "price": null,
       "currency": "USD",
-      "changePct": 6.62,
-      "period": "11.12.",
-      "note": "Plus von rund 6,6 % am Freitag, nach dem Abstufungsverlust vom 7.12.",
+      "changePct": -2.26,
+      "period": "14.12.",
+      "note": "Vor den Zahlen am 17.12. nach US-Börsenschluss im Minus; Speicherchip-Knappheit stützt die Preise (Vista).",
       "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+        "name": "StockTitan (Schluss 14.12.)",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+      }
+    },
+    "ORCL": {
+      "price": null,
+      "currency": "USD",
+      "changePct": 1.46,
+      "period": "14.12. (Schluss)",
+      "note": "Zahlen nach Börsenschluss: Umsatz 22,1 Mrd. $ (+38 %); nachbörslich rund +1,4 %.",
+      "source": {
+        "name": "StockTitan (Schluss 14.12.)",
+        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
       }
     }
   }
