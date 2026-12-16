@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-16T07:10:00+01:00",
+  "generatedAt": "2026-12-16T22:56:35+01:00",
   "marketDate": "2026-12-15",
   "marketDateLabel": "Dienstag, 15. Dezember 2026",
   "summary": {
@@ -16,82 +16,90 @@
     {
       "name": "DAX",
       "region": "DE",
-      "value": 25141.77,
-      "changePct": -0.85,
+      "value": 24823.37,
+      "changePct": -1.27,
       "source": {
-        "name": "dpa-AFX / onvista (Schluss 15.12.)",
-        "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EGDAXI"
+      },
+      "period": "Schluss 16.12. 18:00 Uhr"
     },
     {
       "name": "MDAX",
       "region": "DE",
-      "value": 30073.19,
-      "changePct": -0.5,
+      "value": 29778.89,
+      "changePct": -0.98,
       "source": {
-        "name": "dpa-AFX / onvista (Schluss 15.12.)",
-        "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EMDAXI"
+      },
+      "period": "Schluss 16.12. 18:00 Uhr"
     },
     {
       "name": "Euro Stoxx 50",
       "region": "EU",
-      "value": 6008.3,
-      "changePct": -1.1,
+      "value": 5948.72,
+      "changePct": -0.99,
       "source": {
-        "name": "dpa-AFX / onvista (Stand 17:10 Uhr, 15.12.)",
-        "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-0-10-26592722"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+      },
+      "period": "Schluss 16.12. 18:00 Uhr"
     },
     {
       "name": "FTSE 100",
       "region": "UK",
-      "value": null,
-      "changePct": -1.4,
+      "value": 10496.61,
+      "changePct": -1.02,
       "source": {
-        "name": "dpa-AFX / onvista (15.12., nur Veränderung)",
-        "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-0-10-26592722"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EFTSE"
+      },
+      "period": "Schluss 16.12. 17:35 Uhr"
     },
     {
       "name": "S&P 500",
       "region": "US",
-      "value": 6893.46,
-      "changePct": -1.3,
+      "value": 6974.08,
+      "changePct": 1.17,
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      },
+      "period": "live 16.12. 22:36 Uhr"
     },
     {
       "name": "Nasdaq Composite",
       "region": "US",
-      "value": 23106.43,
-      "changePct": -0.87,
+      "value": 23448.5,
+      "changePct": 1.48,
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EIXIC"
+      },
+      "period": "live 16.12. 22:56 Uhr"
     },
     {
       "name": "Dow Jones",
       "region": "US",
-      "value": 47713.51,
-      "changePct": -1.62,
+      "value": 47916.42,
+      "changePct": 0.43,
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      },
+      "period": "live 16.12. 22:36 Uhr"
     },
     {
       "name": "Nikkei 225",
       "region": "JP",
-      "value": null,
-      "changePct": null,
+      "value": 58033.11,
+      "changePct": -0.28,
       "source": {
-        "name": "nicht belegt für 15.12.",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EN225"
+      },
+      "period": "Schluss 16.12. 07:45 Uhr"
     }
   ],
   "movers": {
@@ -218,13 +226,13 @@
       "ticker": "IWDA / EUNL",
       "category": "MSCI",
       "color": "#2DD4BF",
-      "price": 129.65,
+      "price": 124.05,
       "currency": "EUR",
-      "changePct": -0.98,
+      "changePct": -0.23,
       "note": "Rund 1.300 Unternehmen aus 23 Industrieländern. Schlusskurs 4.12. in Amsterdam.",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/IWDA.AS/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/EUNL.DE"
       }
     },
     {
@@ -232,13 +240,13 @@
       "ticker": "VWCE",
       "category": "FTSE",
       "color": "#F472B6",
-      "price": 168.96,
+      "price": 161.68,
       "currency": "EUR",
-      "changePct": -1.07,
+      "changePct": -0.15,
       "note": "Über 3.500 Aktien aus Industrie- und Schwellenländern. Marktpreis 4.12.",
       "source": {
-        "name": "Vanguard",
-        "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/VWCE.DE"
       }
     }
   ],
@@ -246,53 +254,53 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 45356.91,
+      "price": 43969.27,
       "currency": "USD",
-      "changePct": -2.14,
-      "period": "Tag 15.12. (Vista, Tagesbericht)",
+      "changePct": -0.6,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Sorgen vor weiteren Zinserhöhungen belasten; Strategy hält laut Vista rund 853.500 BTC.",
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
       }
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1368.53,
+      "price": 1350.04,
       "currency": "USD",
-      "changePct": -7.46,
-      "period": "24 h, Snapshot 15.12. (kein Börsenschluss)",
+      "changePct": -2.14,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
       "note": "Schwächer als der Gesamtmarkt; 24-Stunden-Snapshot, kein Tagesschluss.",
       "source": {
-        "name": "intelligenceoriginal (Investment Digest 15.12.)",
-        "url": "https://intelligenceoriginal.com/2026/12/15/investment-daily-digest-15-december-2026/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/ETH-USD"
       }
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 55.24,
+      "price": 54.12,
       "currency": "USD",
-      "changePct": -4.34,
-      "period": "24 h, Snapshot 15.12. (kein Börsenschluss)",
+      "changePct": -1.36,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
       "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
       "source": {
-        "name": "intelligenceoriginal (Investment Digest 15.12.)",
-        "url": "https://intelligenceoriginal.com/2026/12/15/investment-daily-digest-15-december-2026/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SOL-USD"
       }
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.74,
+      "price": 0.7286,
       "currency": "USD",
-      "changePct": -5.89,
-      "period": "24 h, Snapshot 15.12. (kein Börsenschluss)",
+      "changePct": -1.71,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor.",
       "source": {
-        "name": "intelligenceoriginal (Investment Digest 15.12.)",
-        "url": "https://intelligenceoriginal.com/2026/12/15/investment-daily-digest-15-december-2026/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/XRP-USD"
       }
     }
   ],
@@ -591,6 +599,7 @@
     }
   ],
   "notes": [
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 16.12.2026 22:56 Uhr; 43 Kurse geladen.",
     "Stand 16.12.2026: Letzter Handelstag ist Dienstag, 15.12. DAX, MDAX, Euro Stoxx 50 (Stand 17:10 Uhr) und FTSE-Veränderung aus dpa-AFX/onvista; S&P 500, Nasdaq Composite, Dow sowie Nvidia und Oracle aus dem Tagesbericht von Vista Partners.",
     "Nicht belegt, daher ohne neuen Wert: Nikkei 225, FTSE 100 (nur Veränderung −1,4 %), Nasdaq-100/QQQ, ETF-Kurse (MSCI World, FTSE All-World, S&P 500, Global All Cap, Nasdaq 100; Stand 4.12.), Silber-ETC, Schlusskurse von Apple, Microsoft, Amazon, Palantir, Super Micro, Broadcom, Micron, AMD, Siemens und SAP.",
     "Quellenabweichungen am 15.12.: Alphabet nennt Vista widersprüchliche Kurse, daher kein Wert. Tesla, Meta, Apple, Microsoft und Amazon nur als Zwischenstand gegen 12:30 Uhr ET (Finnhub-Kurse), nicht als Schlusskurse. Nasdaq Composite: Vista −0,87 %, AP −0,9 %. Bitcoin: Vista 45.357 $ (−2,14 %) gegen Horizon-Snapshot 44.221 $ (−6,5 % in 24 h); hier Vista.",
@@ -604,77 +613,77 @@
       "label": "DAX",
       "kind": "index",
       "region": "DE",
-      "value": 25141.77,
+      "value": 24823.37,
       "unit": "Pkt.",
-      "changePct": -0.85,
-      "period": "Tag, 15.12."
+      "changePct": -1.27,
+      "period": "Schluss 16.12. 18:00 Uhr"
     },
     {
       "label": "Euro Stoxx 50",
       "kind": "index",
       "region": "EU",
-      "value": 6008.3,
+      "value": 5948.72,
       "unit": "Pkt.",
-      "changePct": -1.1,
-      "period": "Tag, 15.12. (17:10 Uhr)"
+      "changePct": -0.99,
+      "period": "Schluss 16.12. 18:00 Uhr"
     },
     {
       "label": "S&P 500",
       "kind": "index",
       "region": "US",
-      "value": 6893.46,
+      "value": 6974.08,
       "unit": "Pkt.",
-      "changePct": -1.3,
-      "period": "Tag, 15.12."
+      "changePct": 1.17,
+      "period": "live 16.12. 22:36 Uhr"
     },
     {
       "label": "Nasdaq",
       "kind": "index",
       "region": "US",
-      "value": 23106.43,
+      "value": 23448.5,
       "unit": "Pkt.",
-      "changePct": -0.87,
-      "period": "Tag, 15.12."
+      "changePct": 1.48,
+      "period": "live 16.12. 22:56 Uhr"
     },
     {
       "label": "MSCI World",
       "kind": "msci",
-      "value": 129.65,
+      "value": 124.05,
       "currency": "EUR",
-      "changePct": -0.98,
-      "period": "ETF IWDA, 4.12."
+      "changePct": -0.23,
+      "period": "Schluss 16.12. 17:36 Uhr"
     },
     {
       "label": "FTSE All-World",
       "kind": "ftse",
-      "value": 168.96,
+      "value": 161.68,
       "currency": "EUR",
-      "changePct": -1.07,
-      "period": "ETF VWCE, 4.12."
+      "changePct": -0.15,
+      "period": "Schluss 16.12. 17:36 Uhr"
     },
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 45356.91,
+      "value": 43969.27,
       "currency": "USD",
-      "changePct": -2.14,
-      "period": "Tag, 15.12."
+      "changePct": -0.6,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)"
     },
     {
       "label": "Solana",
       "kind": "crypto",
-      "value": 55.24,
+      "value": 54.12,
       "currency": "USD",
-      "changePct": -4.34,
-      "period": "24 h, Snapshot 15.12."
+      "changePct": -1.36,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)"
     },
     {
       "label": "XRP",
       "kind": "crypto",
-      "value": 0.74,
+      "value": 0.7286,
       "currency": "USD",
-      "changePct": -5.89,
-      "period": "24 h, Snapshot 15.12."
+      "changePct": -1.71,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)"
     }
   ],
   "charts": [
@@ -683,13 +692,81 @@
       "kind": "index",
       "unit": "Pkt.",
       "source": {
-        "name": "dpa-AFX / ms-aktuell",
-        "url": "https://ms-aktuell.de/welt/dax-wochenschluss-04-12-2026/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EGDAXI"
       },
       "points": [
         [
+          "2026-11-05",
+          26325.01
+        ],
+        [
+          "2026-11-06",
+          25820.36
+        ],
+        [
+          "2026-11-09",
+          26267.19
+        ],
+        [
+          "2026-11-10",
+          26347.45
+        ],
+        [
+          "2026-11-11",
+          26662.77
+        ],
+        [
+          "2026-11-12",
+          26771.88
+        ],
+        [
+          "2026-11-13",
+          26749.95
+        ],
+        [
+          "2026-11-16",
+          26598.64
+        ],
+        [
+          "2026-11-17",
+          26045.37
+        ],
+        [
+          "2026-11-18",
+          25736.24
+        ],
+        [
+          "2026-11-19",
+          25463.81
+        ],
+        [
+          "2026-11-20",
+          24802.78
+        ],
+        [
+          "2026-11-23",
+          25337.27
+        ],
+        [
+          "2026-11-24",
+          25017.81
+        ],
+        [
+          "2026-11-25",
+          24702.13
+        ],
+        [
+          "2026-11-26",
+          25215.52
+        ],
+        [
           "2026-11-27",
           25441.24
+        ],
+        [
+          "2026-11-30",
+          25373.68
         ],
         [
           "2026-12-01",
@@ -712,8 +789,16 @@
           25799.36
         ],
         [
+          "2026-12-08",
+          25758.99
+        ],
+        [
           "2026-12-09",
           25975.26
+        ],
+        [
+          "2026-12-10",
+          25605.05
         ],
         [
           "2026-12-11",
@@ -726,6 +811,10 @@
         [
           "2026-12-15",
           25141.77
+        ],
+        [
+          "2026-12-16",
+          24823.37
         ]
       ]
     },
@@ -734,10 +823,82 @@
       "kind": "index",
       "unit": "Pkt.",
       "source": {
-        "name": "investinglive / Yahoo",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EIXIC"
       },
       "points": [
+        [
+          "2026-11-04",
+          25736.51
+        ],
+        [
+          "2026-11-05",
+          24315.0
+        ],
+        [
+          "2026-11-06",
+          24579.43
+        ],
+        [
+          "2026-11-09",
+          25253.14
+        ],
+        [
+          "2026-11-10",
+          25065.87
+        ],
+        [
+          "2026-11-11",
+          25466.19
+        ],
+        [
+          "2026-11-12",
+          25366.09
+        ],
+        [
+          "2026-11-13",
+          25136.27
+        ],
+        [
+          "2026-11-16",
+          24509.76
+        ],
+        [
+          "2026-11-17",
+          24328.38
+        ],
+        [
+          "2026-11-18",
+          24429.88
+        ],
+        [
+          "2026-11-19",
+          23879.2
+        ],
+        [
+          "2026-11-20",
+          22617.73
+        ],
+        [
+          "2026-11-23",
+          24089.56
+        ],
+        [
+          "2026-11-24",
+          23733.54
+        ],
+        [
+          "2026-11-25",
+          23585.8
+        ],
+        [
+          "2026-11-27",
+          24129.5
+        ],
+        [
+          "2026-11-30",
+          24479.21
+        ],
         [
           "2026-12-01",
           24800.05
@@ -760,7 +921,15 @@
         ],
         [
           "2026-12-08",
-          24026.1
+          24026.11
+        ],
+        [
+          "2026-12-09",
+          24063.38
+        ],
+        [
+          "2026-12-10",
+          23334.34
         ],
         [
           "2026-12-11",
@@ -773,6 +942,10 @@
         [
           "2026-12-15",
           23106.43
+        ],
+        [
+          "2026-12-16",
+          23448.5
         ]
       ]
     },
@@ -781,10 +954,82 @@
       "kind": "index",
       "unit": "Pkt.",
       "source": {
-        "name": "investinglive / Yahoo",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
       },
       "points": [
+        [
+          "2026-11-04",
+          7688.62
+        ],
+        [
+          "2026-11-05",
+          7353.73
+        ],
+        [
+          "2026-11-06",
+          7376.86
+        ],
+        [
+          "2026-11-09",
+          7549.94
+        ],
+        [
+          "2026-11-10",
+          7520.93
+        ],
+        [
+          "2026-11-11",
+          7619.38
+        ],
+        [
+          "2026-11-12",
+          7592.4
+        ],
+        [
+          "2026-11-13",
+          7561.67
+        ],
+        [
+          "2026-11-16",
+          7416.59
+        ],
+        [
+          "2026-11-17",
+          7340.53
+        ],
+        [
+          "2026-11-18",
+          7323.63
+        ],
+        [
+          "2026-11-19",
+          7175.83
+        ],
+        [
+          "2026-11-20",
+          6910.39
+        ],
+        [
+          "2026-11-23",
+          7237.17
+        ],
+        [
+          "2026-11-24",
+          7201.09
+        ],
+        [
+          "2026-11-25",
+          7182.78
+        ],
+        [
+          "2026-11-27",
+          7297.49
+        ],
+        [
+          "2026-11-30",
+          7344.73
+        ],
         [
           "2026-12-01",
           7404.2
@@ -810,6 +1055,14 @@
           7257.08
         ],
         [
+          "2026-12-09",
+          7258.07
+        ],
+        [
+          "2026-12-10",
+          7046.57
+        ],
+        [
           "2026-12-11",
           7066.17
         ],
@@ -820,6 +1073,10 @@
         [
           "2026-12-15",
           6893.46
+        ],
+        [
+          "2026-12-16",
+          6974.08
         ]
       ]
     },
@@ -828,45 +1085,129 @@
       "kind": "crypto",
       "unit": "$",
       "source": {
-        "name": "Tokenpost / Ted Pillows",
-        "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-466"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
       },
       "points": [
         [
+          "2026-11-17",
+          64893.95
+        ],
+        [
+          "2026-11-18",
+          62987.27
+        ],
+        [
+          "2026-11-19",
+          61901.82
+        ],
+        [
+          "2026-11-20",
+          58798.98
+        ],
+        [
+          "2026-11-21",
+          60094.09
+        ],
+        [
+          "2026-11-22",
+          61161.91
+        ],
+        [
+          "2026-11-23",
+          61210.98
+        ],
+        [
+          "2026-11-24",
+          59747.77
+        ],
+        [
+          "2026-11-25",
+          60378.2
+        ],
+        [
+          "2026-11-26",
+          60494.71
+        ],
+        [
+          "2026-11-27",
+          59866.37
+        ],
+        [
+          "2026-11-28",
+          59321.42
+        ],
+        [
+          "2026-11-29",
+          59959.48
+        ],
+        [
           "2026-11-30",
-          59610
+          59535.66
+        ],
+        [
+          "2026-12-01",
+          59621.58
         ],
         [
           "2026-12-02",
-          58900
+          58867.99
         ],
         [
           "2026-12-03",
-          52373
+          52760.89
         ],
         [
           "2026-12-04",
-          51915
+          45358.29
+        ],
+        [
+          "2026-12-05",
+          43018.34
+        ],
+        [
+          "2026-12-06",
+          46408.95
         ],
         [
           "2026-12-07",
-          47625.76
+          47403.43
+        ],
+        [
+          "2026-12-08",
+          47297.52
         ],
         [
           "2026-12-09",
-          48350
+          50420.13
+        ],
+        [
+          "2026-12-10",
+          46876.63
         ],
         [
           "2026-12-11",
-          46632.38
+          46930.45
+        ],
+        [
+          "2026-12-12",
+          47602.06
+        ],
+        [
+          "2026-12-13",
+          47585.77
         ],
         [
           "2026-12-14",
-          46406.29
+          45696.64
         ],
         [
           "2026-12-15",
-          45356.91
+          44234.39
+        ],
+        [
+          "2026-12-16",
+          43969.27
         ]
       ]
     },
@@ -875,10 +1216,90 @@
       "kind": "stock",
       "unit": "$",
       "source": {
-        "name": "StockAnalysis / Yahoo",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/NVDA"
       },
       "points": [
+        [
+          "2026-11-04",
+          200.13
+        ],
+        [
+          "2026-11-05",
+          181.6
+        ],
+        [
+          "2026-11-06",
+          186.64
+        ],
+        [
+          "2026-11-09",
+          178.67
+        ],
+        [
+          "2026-11-10",
+          168.89
+        ],
+        [
+          "2026-11-11",
+          173.73
+        ],
+        [
+          "2026-11-12",
+          166.19
+        ],
+        [
+          "2026-11-13",
+          162.85
+        ],
+        [
+          "2026-11-16",
+          156.14
+        ],
+        [
+          "2026-11-17",
+          155.46
+        ],
+        [
+          "2026-11-18",
+          150.96
+        ],
+        [
+          "2026-11-19",
+          145.98
+        ],
+        [
+          "2026-11-20",
+          125.53
+        ],
+        [
+          "2026-11-23",
+          165.05
+        ],
+        [
+          "2026-11-24",
+          155.38
+        ],
+        [
+          "2026-11-25",
+          149.3
+        ],
+        [
+          "2026-11-27",
+          150.49
+        ],
+        [
+          "2026-11-30",
+          152.55
+        ],
+        [
+          "2026-12-01",
+          156.67
+        ],
+        [
+          "2026-12-02",
+          151.72
+        ],
         [
           "2026-12-03",
           150.57
@@ -888,8 +1309,36 @@
           138.81
         ],
         [
+          "2026-12-07",
+          130.87
+        ],
+        [
+          "2026-12-08",
+          129.86
+        ],
+        [
+          "2026-12-09",
+          132.82
+        ],
+        [
+          "2026-12-10",
+          125.57
+        ],
+        [
+          "2026-12-11",
+          127.53
+        ],
+        [
+          "2026-12-14",
+          123.62
+        ],
+        [
           "2026-12-15",
-          119.13
+          119.22
+        ],
+        [
+          "2026-12-16",
+          123.28
         ]
       ]
     },
@@ -898,21 +1347,522 @@
       "kind": "stock",
       "unit": "$",
       "source": {
-        "name": "Motley Fool / JournalArta",
-        "url": "https://journalarta.com/en/2026/12/05/ionqs-10-54-drop-puts-the-quantum-security-rally-to-the-test/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/IONQ"
       },
       "points": [
+        [
+          "2026-11-04",
+          29.54
+        ],
+        [
+          "2026-11-05",
+          26.43
+        ],
+        [
+          "2026-11-06",
+          32.62
+        ],
+        [
+          "2026-11-09",
+          35.34
+        ],
+        [
+          "2026-11-10",
+          34.99
+        ],
+        [
+          "2026-11-11",
+          34.06
+        ],
+        [
+          "2026-11-12",
+          30.86
+        ],
+        [
+          "2026-11-13",
+          28.88
+        ],
+        [
+          "2026-11-16",
+          26.45
+        ],
+        [
+          "2026-11-17",
+          24.84
+        ],
+        [
+          "2026-11-18",
+          23.48
+        ],
+        [
+          "2026-11-19",
+          22.71
+        ],
+        [
+          "2026-11-20",
+          20.72
+        ],
+        [
+          "2026-11-23",
+          23.34
+        ],
+        [
+          "2026-11-24",
+          22.4
+        ],
+        [
+          "2026-11-25",
+          23.54
+        ],
+        [
+          "2026-11-27",
+          24.97
+        ],
+        [
+          "2026-11-30",
+          26.26
+        ],
+        [
+          "2026-12-01",
+          27.89
+        ],
         [
           "2026-12-02",
           28.79
         ],
         [
           "2026-12-03",
-          34.65
+          34.64
         ],
         [
           "2026-12-04",
           30.99
+        ],
+        [
+          "2026-12-07",
+          31.21
+        ],
+        [
+          "2026-12-08",
+          31.05
+        ],
+        [
+          "2026-12-09",
+          32.17
+        ],
+        [
+          "2026-12-10",
+          30.02
+        ],
+        [
+          "2026-12-11",
+          29.0
+        ],
+        [
+          "2026-12-14",
+          28.4
+        ],
+        [
+          "2026-12-15",
+          29.76
+        ],
+        [
+          "2026-12-16",
+          29.97
+        ]
+      ]
+    },
+    {
+      "name": "MSCI World (EUNL)",
+      "kind": "msci",
+      "unit": "€",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/EUNL.DE"
+      },
+      "points": [
+        [
+          "2026-11-05",
+          127.79
+        ],
+        [
+          "2026-11-06",
+          127.32
+        ],
+        [
+          "2026-11-09",
+          128.45
+        ],
+        [
+          "2026-11-10",
+          128.65
+        ],
+        [
+          "2026-11-11",
+          130.96
+        ],
+        [
+          "2026-11-12",
+          131.63
+        ],
+        [
+          "2026-11-13",
+          130.44
+        ],
+        [
+          "2026-11-16",
+          129.98
+        ],
+        [
+          "2026-11-17",
+          127.08
+        ],
+        [
+          "2026-11-18",
+          127.11
+        ],
+        [
+          "2026-11-19",
+          126.79
+        ],
+        [
+          "2026-11-20",
+          122.71
+        ],
+        [
+          "2026-11-23",
+          126.64
+        ],
+        [
+          "2026-11-24",
+          124.57
+        ],
+        [
+          "2026-11-25",
+          122.24
+        ],
+        [
+          "2026-11-26",
+          125.82
+        ],
+        [
+          "2026-11-27",
+          127.2
+        ],
+        [
+          "2026-11-30",
+          128.7
+        ],
+        [
+          "2026-12-01",
+          129.98
+        ],
+        [
+          "2026-12-02",
+          130.52
+        ],
+        [
+          "2026-12-03",
+          130.96
+        ],
+        [
+          "2026-12-04",
+          129.68
+        ],
+        [
+          "2026-12-07",
+          127.75
+        ],
+        [
+          "2026-12-08",
+          127.59
+        ],
+        [
+          "2026-12-09",
+          128.32
+        ],
+        [
+          "2026-12-10",
+          126.94
+        ],
+        [
+          "2026-12-11",
+          126.64
+        ],
+        [
+          "2026-12-14",
+          126.28
+        ],
+        [
+          "2026-12-15",
+          124.33
+        ],
+        [
+          "2026-12-16",
+          124.05
+        ]
+      ]
+    },
+    {
+      "name": "Rheinmetall",
+      "kind": "stock",
+      "unit": "€",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/RHM.DE"
+      },
+      "points": [
+        [
+          "2026-11-05",
+          841.5
+        ],
+        [
+          "2026-11-06",
+          812.7
+        ],
+        [
+          "2026-11-09",
+          845.4
+        ],
+        [
+          "2026-11-10",
+          853.3
+        ],
+        [
+          "2026-11-11",
+          794.1
+        ],
+        [
+          "2026-11-12",
+          772.6
+        ],
+        [
+          "2026-11-13",
+          765.5
+        ],
+        [
+          "2026-11-16",
+          769.7
+        ],
+        [
+          "2026-11-17",
+          760.9
+        ],
+        [
+          "2026-11-18",
+          744.2
+        ],
+        [
+          "2026-11-19",
+          725.6
+        ],
+        [
+          "2026-11-20",
+          693.4
+        ],
+        [
+          "2026-11-23",
+          725.2
+        ],
+        [
+          "2026-11-24",
+          734.5
+        ],
+        [
+          "2026-11-25",
+          735.8
+        ],
+        [
+          "2026-11-26",
+          765.7
+        ],
+        [
+          "2026-11-27",
+          791.1
+        ],
+        [
+          "2026-11-30",
+          774.4
+        ],
+        [
+          "2026-12-01",
+          766.2
+        ],
+        [
+          "2026-12-02",
+          769.1
+        ],
+        [
+          "2026-12-03",
+          765.4
+        ],
+        [
+          "2026-12-04",
+          800.2
+        ],
+        [
+          "2026-12-07",
+          778.1
+        ],
+        [
+          "2026-12-08",
+          771.0
+        ],
+        [
+          "2026-12-09",
+          789.6
+        ],
+        [
+          "2026-12-10",
+          814.0
+        ],
+        [
+          "2026-12-11",
+          811.0
+        ],
+        [
+          "2026-12-14",
+          801.4
+        ],
+        [
+          "2026-12-15",
+          834.3
+        ],
+        [
+          "2026-12-16",
+          790.8
+        ]
+      ]
+    },
+    {
+      "name": "UBTech Robotics",
+      "kind": "stock",
+      "unit": "HK$",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/9880.HK"
+      },
+      "points": [
+        [
+          "2026-11-05",
+          66.95
+        ],
+        [
+          "2026-11-06",
+          64.5
+        ],
+        [
+          "2026-11-09",
+          70.3
+        ],
+        [
+          "2026-11-10",
+          75.15
+        ],
+        [
+          "2026-11-11",
+          76.6
+        ],
+        [
+          "2026-11-12",
+          74.5
+        ],
+        [
+          "2026-11-13",
+          72.35
+        ],
+        [
+          "2026-11-16",
+          70.4
+        ],
+        [
+          "2026-11-17",
+          66.8
+        ],
+        [
+          "2026-11-18",
+          67.8
+        ],
+        [
+          "2026-11-19",
+          66.8
+        ],
+        [
+          "2026-11-20",
+          57.9
+        ],
+        [
+          "2026-11-23",
+          60.25
+        ],
+        [
+          "2026-11-24",
+          62.9
+        ],
+        [
+          "2026-11-25",
+          55.55
+        ],
+        [
+          "2026-11-26",
+          53.6
+        ],
+        [
+          "2026-11-27",
+          59.35
+        ],
+        [
+          "2026-11-30",
+          66.35
+        ],
+        [
+          "2026-12-01",
+          64.1
+        ],
+        [
+          "2026-12-02",
+          64.5
+        ],
+        [
+          "2026-12-03",
+          63.0
+        ],
+        [
+          "2026-12-04",
+          58.45
+        ],
+        [
+          "2026-12-07",
+          59.1
+        ],
+        [
+          "2026-12-08",
+          62.75
+        ],
+        [
+          "2026-12-09",
+          62.2
+        ],
+        [
+          "2026-12-10",
+          62.85
+        ],
+        [
+          "2026-12-11",
+          63.1
+        ],
+        [
+          "2026-12-14",
+          66.6
+        ],
+        [
+          "2026-12-15",
+          72.15
+        ],
+        [
+          "2026-12-16",
+          70.8
         ]
       ]
     }
@@ -1753,387 +2703,443 @@
   ],
   "quotes": {
     "FTSEAW": {
-      "price": 168.96,
+      "price": 161.68,
       "currency": "EUR",
-      "changePct": -1.07,
-      "period": "4.12.",
+      "changePct": -0.15,
+      "period": "Schluss 16.12. 17:36 Uhr",
       "note": "Vanguard FTSE All-World (VWCE), Marktpreis vom 4.12.",
       "source": {
-        "name": "Vanguard",
-        "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/VWCE.DE"
+      },
+      "name": "Vanguard FTSE All-World (Acc)",
+      "theme": "Depot"
     },
     "MSCIWORLD": {
-      "price": 129.65,
+      "price": 124.05,
       "currency": "EUR",
-      "changePct": -0.98,
-      "period": "4.12.",
+      "changePct": -0.23,
+      "period": "Schluss 16.12. 17:36 Uhr",
       "note": "iShares Core MSCI World (IWDA/EUNL), Schlusskurs Amsterdam vom 4.12.",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/IWDA.AS/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/EUNL.DE"
+      },
+      "name": "iShares Core MSCI World (Acc)",
+      "theme": "Depot"
     },
     "SP500": {
-      "price": null,
-      "currency": "USD",
-      "changePct": -1.3,
-      "period": "Index 15.12.",
+      "price": 699.12,
+      "currency": "EUR",
+      "changePct": -0.05,
+      "period": "Schluss 16.12. 17:35 Uhr",
       "note": "ETF-Kurs nicht gefunden; Wert ist der S&P-500-Index (Schluss 15.12.: 6.893,46 Punkte, −1,30 %).",
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SXR8.DE"
+      },
+      "name": "iShares Core S&P 500 (Acc)",
+      "theme": "Depot"
     },
     "FTSEGAC": {
-      "price": null,
-      "currency": "EUR",
-      "changePct": null,
-      "period": null,
+      "price": 3.507,
+      "currency": "GBP",
+      "changePct": -0.09,
+      "period": "Schluss 16.12. 17:35 Uhr",
       "note": "Kein aktueller Kurs in den Quellen gefunden; breite Welt-ETFs gaben am 4.12. rund 1 % nach (VWCE −1,07 %).",
       "source": {
-        "name": "Vanguard",
-        "url": "https://global.vanguard.com/de-de/investment-products/etf/equities/9679/ftse-all-world-ucits-etf-usd-accumulating"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/VALL.L"
+      },
+      "name": "Vanguard FTSE Global All Cap (Acc)",
+      "theme": "Depot"
     },
     "NDX": {
-      "price": null,
-      "currency": "USD",
-      "changePct": null,
-      "period": null,
+      "price": 1393.0,
+      "currency": "EUR",
+      "changePct": 0.09,
+      "period": "Schluss 16.12. 17:36 Uhr",
       "note": "ETF-Kurs fehlt; der Nasdaq Composite schloss am 15.12. bei −0,87 % (Vista).",
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SXRV.DE"
+      },
+      "name": "iShares Nasdaq 100 (Acc)",
+      "theme": "Depot"
     },
     "NVDA": {
-      "price": 119.13,
+      "price": 123.28,
       "currency": "USD",
-      "changePct": -3.63,
-      "period": "15.12. Schluss",
+      "changePct": 3.41,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Neues 52-Wochen-Tief (119,13 $); Jensen Huang wird am 17.12. im Senat befragt.",
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/NVDA"
+      },
+      "name": "Nvidia",
+      "theme": "Depot"
     },
     "FITGROUP": {
-      "price": 87.4,
+      "price": 89.0,
       "currency": "EUR",
-      "changePct": -0.46,
-      "period": "7.12. früh (Stuttgart)",
+      "changePct": -1.11,
+      "period": "Schluss 16.12. 17:35 Uhr",
       "note": "Nach dem Minus vom Freitag zum Wochenstart kaum verändert.",
       "source": {
-        "name": "onvista (Stuttgart)",
-        "url": "https://www.onvista.de/aktien/Fit-Group-Aktie-DE000A426PD9"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/FTG.VI"
+      },
+      "name": "Fit Group AG",
+      "theme": "Depot"
     },
     "RHM": {
-      "price": null,
+      "price": 790.8,
       "currency": "EUR",
-      "changePct": 4.1,
-      "period": "15.12. Schluss (dpa)",
+      "changePct": -5.21,
+      "period": "Schluss 16.12. 17:39 Uhr",
       "note": "DAX-Spitzenreiter; Morgan Stanley bleibt optimistisch zur Rüstungsnachfrage. Kurs nicht belegt.",
       "source": {
-        "name": "dpa-AFX / onvista (Schluss 15.12.)",
-        "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/RHM.DE"
+      },
+      "name": "Rheinmetall",
+      "theme": "Depot"
     },
     "AAPL": {
-      "price": 329.12,
+      "price": 326.57,
       "currency": "USD",
-      "changePct": -1.07,
-      "period": "15.12., ~12:30 ET (Zwischenstand)",
+      "changePct": -0.34,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Im Minus am Dienstag laut Zwischenstand; kein Schlusskurs belegt.",
       "source": {
-        "name": "MarketAlleys (Finnhub-Kurse, 15.12.)",
-        "url": "https://www.marketalleys.com/post/jefferies-says-amazon-and-google-hold-more-complete-stack-than-oracle-2026-12-15"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/AAPL"
+      },
+      "name": "Apple",
+      "theme": "Depot"
     },
     "PLTR": {
-      "price": 177.56,
+      "price": 182.96,
       "currency": "USD",
-      "changePct": -0.2,
-      "period": "Schluss 7.12.",
+      "changePct": 2.81,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Hielt sich im Tech-Ausverkauf fast stabil; Bernstein sieht laut Yahoo ein Kursziel von 274 $.",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/PLTR/@TrackLink"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/PLTR"
+      },
+      "name": "Palantir",
+      "theme": "Depot"
     },
     "DRO": {
-      "price": 1.46,
+      "price": 1.37,
       "currency": "AUD",
-      "changePct": 10.0,
-      "period": "3.12., Handelsverlauf",
+      "changePct": -0.0,
+      "period": "Schluss 16.12. 06:10 Uhr",
       "note": "Über 10 % im Plus: Umsatz 2026 laut Präsentation im oberen Teil der Spanne von 250–270 Mio. A$.",
       "source": {
-        "name": "The Motley Fool Australia",
-        "url": "https://www.fool.com.au/2026/12/03/what-on-earth-is-going-on-with-droneshield-shares-today/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/DRO.AX"
+      },
+      "name": "DroneShield",
+      "theme": "Depot"
     },
     "SPACEX": {
-      "price": 149.25,
+      "price": 147.21,
       "currency": "USD",
-      "changePct": 1.57,
-      "period": "15.12. (Vista)",
+      "changePct": -1.37,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Syriens Telekom-Regulierer soll eine Starlink-Lizenz genehmigt haben; Spanne seit Börsengang im Juni 104,83–225,64 $.",
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SPCX"
+      },
+      "name": "SpaceX",
+      "theme": "Depot"
     },
     "SMCI": {
-      "price": 24.32,
+      "price": 23.04,
       "currency": "USD",
-      "changePct": -7.9,
-      "period": "4.12., Vormittag",
+      "changePct": 9.25,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Im KI-Ausverkauf nach dem WSJ-Bericht zu OpenAI stark unter Druck; seit Jahresbeginn −21,5 %.",
       "source": {
-        "name": "StockStory",
-        "url": "https://stockstory.org/us/stocks/nasdaq/smci/news/why-up-down/super-micro-stock-trades-down-here-is-why"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SMCI"
+      },
+      "name": "Super Micro Computer",
+      "theme": "Depot"
     },
     "SILVER": {
-      "price": null,
+      "price": 37.62,
       "currency": "USD",
-      "changePct": -1.45,
-      "period": "Spot 11.12.",
+      "changePct": -3.44,
+      "period": "Schluss 16.12. 17:26 Uhr",
       "note": "Silber-Spot (März-Kontrakt) 43,68 $ je Unze; ETC-Kurs nicht gefunden.",
       "source": {
-        "name": "Investrade Market Review (11.12.)",
-        "url": "https://investrade.com/market-review-december-11-2026/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/PHAG.L"
+      },
+      "name": "WisdomTree Physical Silver",
+      "theme": "Depot"
     },
     "BTC": {
-      "price": 45356.91,
+      "price": 43969.27,
       "currency": "USD",
-      "changePct": -2.14,
-      "period": "15.12. (Vista)",
+      "changePct": -0.6,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Zinssorgen; die Fed hat vergangene Woche erneut erhöht.",
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      },
+      "name": "Bitcoin",
+      "theme": "Depot"
     },
     "XRP": {
-      "price": 0.74,
+      "price": 0.7286,
       "currency": "USD",
-      "changePct": -5.89,
-      "period": "24 h, Snapshot 15.12.",
+      "changePct": -1.71,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
-        "name": "intelligenceoriginal (Investment Digest 15.12.)",
-        "url": "https://intelligenceoriginal.com/2026/12/15/investment-daily-digest-15-december-2026/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/XRP-USD"
+      },
+      "name": "XRP",
+      "theme": "Depot"
     },
     "SOL": {
-      "price": 55.24,
+      "price": 54.12,
       "currency": "USD",
-      "changePct": -4.34,
-      "period": "24 h, Snapshot 15.12.",
+      "changePct": -1.36,
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
       "note": "Post-Quanten-Upgrade für März 2027 geplant; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
-        "name": "intelligenceoriginal (Investment Digest 15.12.)",
-        "url": "https://intelligenceoriginal.com/2026/12/15/investment-daily-digest-15-december-2026/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SOL-USD"
+      },
+      "name": "Solana",
+      "theme": "Depot"
     },
     "MSFT": {
-      "price": 423.86,
+      "price": 422.29,
       "currency": "USD",
-      "changePct": -1.01,
-      "period": "15.12., ~12:30 ET (Zwischenstand)",
+      "changePct": 0.0,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Leichtes Minus am Dienstag; Zwischenstand, kein Schlusskurs.",
       "source": {
-        "name": "MarketAlleys (Finnhub-Kurse, 15.12.)",
-        "url": "https://www.marketalleys.com/post/jefferies-says-amazon-and-google-hold-more-complete-stack-than-oracle-2026-12-15"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/MSFT"
+      },
+      "name": "Microsoft",
+      "theme": "Große Werte"
     },
     "AMZN": {
-      "price": 253.64,
+      "price": 250.29,
       "currency": "USD",
-      "changePct": 0.14,
-      "period": "15.12., ~12:30 ET (Zwischenstand)",
+      "changePct": -0.23,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Kaum verändert am Dienstag; Zwischenstand, kein Schlusskurs.",
       "source": {
-        "name": "MarketAlleys (Finnhub-Kurse, 15.12.)",
-        "url": "https://www.marketalleys.com/post/jefferies-says-amazon-and-google-hold-more-complete-stack-than-oracle-2026-12-15"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/AMZN"
+      },
+      "name": "Amazon",
+      "theme": "Große Werte"
     },
     "GOOGL": {
-      "price": null,
+      "price": 266.0,
       "currency": "USD",
-      "changePct": null,
-      "period": "15.12.",
+      "changePct": 1.31,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Quellen widersprechen sich (Vista 262,57 $ gegen Finnhub 265,13 $); daher kein Wert.",
       "source": {
-        "name": "MarketAlleys (Finnhub-Kurse, 15.12.)",
-        "url": "https://www.marketalleys.com/post/jefferies-says-amazon-and-google-hold-more-complete-stack-than-oracle-2026-12-15"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/GOOGL"
+      },
+      "name": "Alphabet",
+      "theme": "Große Werte"
     },
     "TSLA": {
-      "price": 369.28,
+      "price": 363.56,
       "currency": "USD",
-      "changePct": 1.85,
-      "period": "15.12., ~12:30 ET (Zwischenstand)",
+      "changePct": -0.72,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Im Plus; EU-Regierungen stützen die Zulassung der Fahrassistenz-Software in Europa. Zwischenstand. Mit dem Optimus-Projekt einer der großen börsennotierten Humanoid-Werte.",
       "source": {
-        "name": "MarketAlleys (Finnhub-Kurse, 15.12.)",
-        "url": "https://www.marketalleys.com/post/jefferies-says-amazon-and-google-hold-more-complete-stack-than-oracle-2026-12-15"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/TSLA"
+      },
+      "name": "Tesla (auch Optimus-Humanoid)",
+      "theme": "Große Werte"
     },
     "AVGO": {
-      "price": null,
+      "price": 360.68,
       "currency": "USD",
-      "changePct": 8.72,
-      "period": "11.12.",
+      "changePct": 3.07,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Größter Gewinner im S&P 500 am Freitag; Kurs nicht belegt.",
       "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/AVGO"
+      },
+      "name": "Broadcom",
+      "theme": "Große Werte"
     },
     "AMD": {
-      "price": null,
+      "price": 454.45,
       "currency": "USD",
-      "changePct": null,
-      "period": null,
+      "changePct": 9.3,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Tagesveränderung am 11.12. nicht gefunden.",
       "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/AMD"
+      },
+      "name": "AMD",
+      "theme": "Große Werte"
     },
     "SAP": {
-      "price": null,
+      "price": 179.08,
       "currency": "EUR",
-      "changePct": null,
-      "period": null,
+      "changePct": -2.45,
+      "period": "Schluss 16.12. 17:37 Uhr",
       "note": "Kein belegter Kurs gefunden.",
       "source": {
-        "name": "dpa-AFX / ARIVA",
-        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SAP.DE"
+      },
+      "name": "SAP",
+      "theme": "Große Werte"
     },
     "SIE": {
-      "price": null,
+      "price": 245.55,
       "currency": "EUR",
-      "changePct": null,
-      "period": null,
+      "changePct": -2.56,
+      "period": "Schluss 16.12. 17:35 Uhr",
       "note": "Kein belegter Kurs gefunden.",
       "source": {
-        "name": "dpa-AFX / ARIVA",
-        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SIE.DE"
+      },
+      "name": "Siemens",
+      "theme": "Große Werte"
     },
     "META": {
-      "price": 667.86,
+      "price": 677.91,
       "currency": "USD",
-      "changePct": 1.32,
-      "period": "15.12., ~12:30 ET (Zwischenstand)",
+      "changePct": 3.07,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Leicht im Plus am Dienstag; Zwischenstand, kein Schlusskurs.",
       "source": {
-        "name": "MarketAlleys (Finnhub-Kurse, 15.12.)",
-        "url": "https://www.marketalleys.com/post/jefferies-says-amazon-and-google-hold-more-complete-stack-than-oracle-2026-12-15"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/META"
+      },
+      "name": "Meta",
+      "theme": "Große Werte"
     },
     "MU": {
-      "price": null,
+      "price": 801.79,
       "currency": "USD",
-      "changePct": -2.26,
-      "period": "14.12.",
+      "changePct": 7.87,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Vor den Zahlen am 17.12. nach US-Börsenschluss im Minus; Speicherchip-Knappheit stützt die Preise (Vista).",
       "source": {
-        "name": "StockTitan (Schluss 14.12.)",
-        "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/MU"
+      },
+      "name": "Micron",
+      "theme": "Große Werte"
     },
     "ORCL": {
-      "price": 108.35,
+      "price": 112.42,
       "currency": "USD",
-      "changePct": 9.89,
-      "period": "15.12. (Schluss)",
+      "changePct": 3.79,
+      "period": "live 16.12. 22:03 Uhr",
       "note": "Quartalszahlen über den Erwartungen: Umsatz 22,09 Mrd. $ (+38 %); Aktie schloss +9,89 %.",
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/ORCL"
+      },
+      "name": "Oracle",
+      "theme": "Große Werte"
     },
     "IONQ": {
-      "price": null,
+      "price": 29.97,
       "currency": "USD",
-      "changePct": null,
-      "period": null,
+      "changePct": 0.71,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Quantencomputer mit gefangenen Ionen; 36-Qubit-Forte-Enterprise simulierte im Oktober Magnetismus (Preprint).",
       "source": {
-        "name": "NewsLantern / Interesting Engineering",
-        "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/IONQ"
       },
       "name": "IonQ",
       "theme": "Quanten"
     },
     "RGTI": {
-      "price": null,
+      "price": 10.42,
       "currency": "USD",
-      "changePct": null,
-      "period": null,
+      "changePct": -2.53,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Supraleitende Quantenchips; Kurs kommt stündlich automatisch.",
       "source": {
-        "name": "Yahoo Finance (automatisch, ab erstem Lauf)",
-        "url": "https://finance.yahoo.com/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/RGTI"
       },
       "name": "Rigetti Computing",
       "theme": "Quanten"
     },
     "QBTS": {
-      "price": null,
+      "price": 8.69,
       "currency": "USD",
-      "changePct": null,
-      "period": null,
+      "changePct": -0.91,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Quanten-Annealing; Kurs kommt stündlich automatisch.",
       "source": {
-        "name": "Yahoo Finance (automatisch, ab erstem Lauf)",
-        "url": "https://finance.yahoo.com/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/QBTS"
       },
       "name": "D-Wave Quantum",
       "theme": "Quanten"
     },
     "IBM": {
-      "price": null,
+      "price": 267.77,
       "currency": "USD",
-      "changePct": null,
-      "period": null,
+      "changePct": 0.8,
+      "period": "live 16.12. 22:00 Uhr",
       "note": "Nighthawk-r2-Chip (78 Qubits) lieferte eine Million Messergebnisse in 22 Sekunden (Preprint, 27.11.).",
       "source": {
-        "name": "NewsLantern / Interesting Engineering",
-        "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/IBM"
       },
       "name": "IBM",
       "theme": "Quanten"
     },
     "UBTECH": {
-      "price": null,
+      "price": 70.8,
       "currency": "HKD",
-      "changePct": null,
-      "period": null,
+      "changePct": -1.87,
+      "period": "Schluss 16.12. 09:08 Uhr",
       "note": "Börsennotierter Hersteller humanoider Roboter (Hongkong); Kurs kommt stündlich automatisch.",
       "source": {
-        "name": "Yahoo Finance (automatisch, ab erstem Lauf)",
-        "url": "https://finance.yahoo.com/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/9880.HK"
       },
       "name": "UBTech Robotics (Humanoide)",
       "theme": "Humanoide Robotik"
     },
     "SOFTBANK": {
-      "price": null,
+      "price": 3766.0,
       "currency": "JPY",
-      "changePct": null,
-      "period": null,
+      "changePct": 7.23,
+      "period": "Schluss 16.12. 07:30 Uhr",
       "note": "Übernimmt die Robotiksparte von ABB für 5,375 Mrd. $; damit ist ABB selbst kein Robotik-Wert mehr.",
       "source": {
-        "name": "SoftBank Group (Pressemitteilung 8.10.2025)",
-        "url": "https://group.softbank/en/news/press/20251008"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/9984.T"
       },
       "name": "SoftBank Group (kauft ABB Robotics)",
       "theme": "Humanoide Robotik"
@@ -2236,5 +3242,6 @@
         }
       ]
     }
-  ]
+  ],
+  "liveUpdatedAt": "2026-12-16T22:56:35+01:00"
 }
