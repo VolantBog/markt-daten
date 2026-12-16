@@ -371,6 +371,17 @@
       }
     },
     {
+      "topic": "Robotik",
+      "title": "Black Forest Labs kauft Zürcher Humanoid-Spin-off Mimic",
+      "summary": "Das KI-Labor übernimmt das ETH-Spin-off Mimic Robotics aus Zürich in einem neunstelligen Deal.",
+      "impact": "Zeigt das Interesse großer KI-Labore an physischer KI; börsennotierte Humanoid-Werte wie UBTech und Tesla stehen im Fokus.",
+      "date": "2026-12-10",
+      "source": {
+        "name": "HumanoidMegaHub (Schweiz-Übersicht)",
+        "url": "https://www.humanoidmegahub.com/reports/countries/switzerland"
+      }
+    },
+    {
       "topic": "KI",
       "title": "Oracle springt nach Quartalszahlen um 9,9 %",
       "summary": "Umsatz 22,09 Mrd. $ (+38 %), Cloud-Infrastruktur +146 %, Auftragsbestand 638 Mrd. $; Free Cashflow im Quartal −24,4 Mrd. $, Schulden nahe 135 Mrd. $.",
@@ -512,17 +523,6 @@
         "name": "Investrade Market Review (11.12.)",
         "url": "https://investrade.com/market-review-december-11-2026/"
       }
-    },
-    {
-      "topic": "Rüstung",
-      "title": "Renk nach Abstufung −6,3 %",
-      "summary": "J.P. Morgan senkt Renk auf Neutral; auch Rheinmetall (−2,8 %) und Hensoldt mit Gewinnmitnahmen. TKMS −5,2 % trotz guter Zahlen.",
-      "impact": "Kurzfristig Gegenwind für Rüstungswerte; Renk-Strategietag am 8.12.",
-      "date": "2026-12-07",
-      "source": {
-        "name": "Reuters / MarketScreener",
-        "url": "https://de.marketscreener.com/boerse-nachrichten/europas-boersen-nach-daten-schwaecher-nvidia-und-fed-im-blick-ce7851d3dc8cf722"
-      }
     }
   ],
   "calendar": [
@@ -596,7 +596,8 @@
     "Quellenabweichungen am 15.12.: Alphabet nennt Vista widersprüchliche Kurse, daher kein Wert. Tesla, Meta, Apple, Microsoft und Amazon nur als Zwischenstand gegen 12:30 Uhr ET (Finnhub-Kurse), nicht als Schlusskurse. Nasdaq Composite: Vista −0,87 %, AP −0,9 %. Bitcoin: Vista 45.357 $ (−2,14 %) gegen Horizon-Snapshot 44.221 $ (−6,5 % in 24 h); hier Vista.",
     "Ethereum, Solana und XRP stammen aus einem 24-Stunden-Snapshot (intelligenceoriginal), nicht aus einem Börsenschluss.",
     "Prognosen und Earnings (außer Oracle und dem Nvidia-Kurs) sind nicht neu bewertet; die dort angegebenen Kurse stammen von Anfang Dezember.",
-    "Die Kachel für die Erzeugerpreise (PPI) und der Zinsausblick der Fed stammen aus Vista und TheStreet; Konsenswerte für die Erzeugerpreise sind nicht unabhängig geprüft."
+    "Die Kachel für die Erzeugerpreise (PPI) und der Zinsausblick der Fed stammen aus Vista und TheStreet; Konsenswerte für die Erzeugerpreise sind nicht unabhängig geprüft.",
+    "Dossiers (News-Reiter) sichern Wissen zu Quanten und humanoider Robotik dauerhaft; sie fallen nicht unter die 10-Tage-Regel für News."
   ],
   "tiles": [
     {
@@ -1976,7 +1977,7 @@
       "currency": "USD",
       "changePct": 1.85,
       "period": "15.12., ~12:30 ET (Zwischenstand)",
-      "note": "Im Plus; EU-Regierungen stützen die Zulassung der Fahrassistenz-Software in Europa. Zwischenstand.",
+      "note": "Im Plus; EU-Regierungen stützen die Zulassung der Fahrassistenz-Software in Europa. Zwischenstand. Mit dem Optimus-Projekt einer der großen börsennotierten Humanoid-Werte.",
       "source": {
         "name": "MarketAlleys (Finnhub-Kurse, 15.12.)",
         "url": "https://www.marketalleys.com/post/jefferies-says-amazon-and-google-hold-more-complete-stack-than-oracle-2026-12-15"
@@ -2058,6 +2059,182 @@
         "name": "Vista Partners (Tagesbericht 15.12.)",
         "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
       }
+    },
+    "IONQ": {
+      "price": null,
+      "currency": "USD",
+      "changePct": null,
+      "period": null,
+      "note": "Quantencomputer mit gefangenen Ionen; 36-Qubit-Forte-Enterprise simulierte im Oktober Magnetismus (Preprint).",
+      "source": {
+        "name": "NewsLantern / Interesting Engineering",
+        "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
+      },
+      "name": "IonQ",
+      "theme": "Quanten"
+    },
+    "RGTI": {
+      "price": null,
+      "currency": "USD",
+      "changePct": null,
+      "period": null,
+      "note": "Supraleitende Quantenchips; Kurs kommt stündlich automatisch.",
+      "source": {
+        "name": "Yahoo Finance (automatisch, ab erstem Lauf)",
+        "url": "https://finance.yahoo.com/"
+      },
+      "name": "Rigetti Computing",
+      "theme": "Quanten"
+    },
+    "QBTS": {
+      "price": null,
+      "currency": "USD",
+      "changePct": null,
+      "period": null,
+      "note": "Quanten-Annealing; Kurs kommt stündlich automatisch.",
+      "source": {
+        "name": "Yahoo Finance (automatisch, ab erstem Lauf)",
+        "url": "https://finance.yahoo.com/"
+      },
+      "name": "D-Wave Quantum",
+      "theme": "Quanten"
+    },
+    "IBM": {
+      "price": null,
+      "currency": "USD",
+      "changePct": null,
+      "period": null,
+      "note": "Nighthawk-r2-Chip (78 Qubits) lieferte eine Million Messergebnisse in 22 Sekunden (Preprint, 27.11.).",
+      "source": {
+        "name": "NewsLantern / Interesting Engineering",
+        "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
+      },
+      "name": "IBM",
+      "theme": "Quanten"
+    },
+    "UBTECH": {
+      "price": null,
+      "currency": "HKD",
+      "changePct": null,
+      "period": null,
+      "note": "Börsennotierter Hersteller humanoider Roboter (Hongkong); Kurs kommt stündlich automatisch.",
+      "source": {
+        "name": "Yahoo Finance (automatisch, ab erstem Lauf)",
+        "url": "https://finance.yahoo.com/"
+      },
+      "name": "UBTech Robotics (Humanoide)",
+      "theme": "Humanoide Robotik"
+    },
+    "SOFTBANK": {
+      "price": null,
+      "currency": "JPY",
+      "changePct": null,
+      "period": null,
+      "note": "Übernimmt die Robotiksparte von ABB für 5,375 Mrd. $; damit ist ABB selbst kein Robotik-Wert mehr.",
+      "source": {
+        "name": "SoftBank Group (Pressemitteilung 8.10.2025)",
+        "url": "https://group.softbank/en/news/press/20251008"
+      },
+      "name": "SoftBank Group (kauft ABB Robotics)",
+      "theme": "Humanoide Robotik"
     }
-  }
+  },
+  "dossiers": [
+    {
+      "topic": "Robotik",
+      "title": "Humanoide Roboter aus der Schweiz",
+      "updated": "2026-12-16",
+      "summary": "Lausanne und Zürich sind Zentren der Humanoid-Entwicklung. Die Firmen sind bislang nicht börsennotiert; börsennotierte Werte im Depot-Reiter unter „Humanoide Robotik“.",
+      "items": [
+        {
+          "date": "2026-11-06",
+          "text": "Embodied AI (Lausanne, EPFL-Spin-off von 2023, Chef Francesco Stella) stellt AIR vor: einen Humanoiden auf Rädern mit zwei sehnengetriebenen Armen, der Aufgaben direkt in der Fabrik von Beschäftigten lernt. Verträge mit großen Herstellern laut Firma unterschrieben, CE-Kennzeichnung für 2027 geplant. Finanzierung angeführt von Faber VC, Betrag nicht genannt.",
+          "source": {
+            "name": "HumanoidMegaHub",
+            "url": "https://www.humanoidmegahub.com/news/embodied-ai-air-robot"
+          }
+        },
+        {
+          "date": "2026-11-07",
+          "text": "Vorstellung auf der Humanoid Europe 2026 in München; ein Kabelhandling-Test bei einem Elektronikhersteller erreichte 98 % statt der angepeilten 90 %.",
+          "source": {
+            "name": "singularity.kiwi",
+            "url": "https://singularity.kiwi/embodied-ai-air-wheeled-humanoid-europe-2026/"
+          }
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Das KI-Labor Black Forest Labs übernimmt das ETH-Spin-off Mimic Robotics (Zürich) in einem neunstelligen Deal.",
+          "source": {
+            "name": "HumanoidMegaHub (Schweiz-Übersicht)",
+            "url": "https://www.humanoidmegahub.com/reports/countries/switzerland"
+          }
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Schweizer Robotik-Finanzierung 2026 bisher 51,2 Mio. $ in 7 Runden, 45 % weniger als im Vorjahr. Weitere Schweizer Firmen: ANYbotics, Duatic, Bota Systems, RIVR.",
+          "source": {
+            "name": "HumanoidMegaHub (Schweiz-Übersicht)",
+            "url": "https://www.humanoidmegahub.com/reports/countries/switzerland"
+          }
+        },
+        {
+          "date": "2025-10-08",
+          "text": "ABB verkauft seine Robotiksparte für 5,375 Mrd. $ an SoftBank; für Robotik-Exposure daher SoftBank statt ABB beobachten.",
+          "source": {
+            "name": "SoftBank Group",
+            "url": "https://group.softbank/en/news/press/20251008"
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Quanten",
+      "title": "Quantencomputing: Durchbrüche 2026",
+      "updated": "2026-12-16",
+      "summary": "Die wichtigsten Forschungsschritte des Jahres; börsennotierte Werte im Depot-Reiter unter „Quanten“.",
+      "items": [
+        {
+          "date": "2026-12-02",
+          "text": "Quantinuum: Helios-Prozessor (98 Qubits) rechnet fehlertolerant zusammen mit einer Nvidia-GPU; 8 logische Qubits aus 30 physischen.",
+          "source": {
+            "name": "NewsLantern / Interesting Engineering",
+            "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Sparrow Quantum und Partner: verschränkte Photonen auf Abruf aus einem Halbleiterchip.",
+          "source": {
+            "name": "NewsLantern / Interesting Engineering",
+            "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
+          }
+        },
+        {
+          "date": "2026-11-27",
+          "text": "IBM: Nighthawk r2 (78 Qubits) liefert eine Million Messergebnisse in 22 Sekunden (Preprint).",
+          "source": {
+            "name": "NewsLantern / Interesting Engineering",
+            "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
+          }
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Google DeepMind und Google Quantum AI: KI-Agenten entwerfen günstigere Quantenschaltungen, Kosten für eine Fusionssimulation um das 11,8-Fache gesenkt (Preprint, November).",
+          "source": {
+            "name": "NewsLantern / Interesting Engineering",
+            "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
+          }
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Laut Bloomberg plant die US-Regierung Exportkontrollen für Quantentechnik.",
+          "source": {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing"
+          }
+        }
+      ]
+    }
+  ]
 }

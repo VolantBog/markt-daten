@@ -127,7 +127,7 @@ const MY_DEPOT=[
 const GC={ETF:"var(--etf)",Aktie:"var(--stock)",Krypto:"var(--crypto)",Rohstoff:"#CBD5E1"};
 const GT={ETF:"ETFs",Aktie:"Einzelaktien",Rohstoff:"Rohstoffe",Krypto:"Krypto"};
 const KC={index:"var(--etf)",etf:"var(--etf)",msci:"var(--index)",ftse:"var(--pink)",crypto:"var(--crypto)",stock:"var(--stock)"};
-const TC={Quanten:"#22D3EE",Halbleiter:"var(--gold)",KI:"var(--stock)",Makro:"#94A3B8",Krypto:"var(--crypto)",Energie:"#4ADE80",Geopolitik:"var(--pink)",Cybersecurity:"#38BDF8","Rüstung":"#F59E0B"};
+const TC={Quanten:"#22D3EE",Halbleiter:"var(--gold)",KI:"var(--stock)",Makro:"#94A3B8",Krypto:"var(--crypto)",Energie:"#4ADE80",Geopolitik:"var(--pink)",Cybersecurity:"#38BDF8","Rüstung":"#F59E0B",Robotik:"#E879F9",Forschung:"#A3E635"};
 const FLAG={DE:"🇩🇪",EU:"🇪🇺",US:"🇺🇸",UK:"🇬🇧",JP:"🇯🇵",CN:"🇨🇳",FR:"🇫🇷",NL:"🇳🇱"};
 const TABS=[["home","Überblick","◉"],["depot","Depot","◈"],["movers","Mover","⇅"],["markets","Märkte","▤"],["earnings","Zahlen","◧"],["charts","Charts","⟋"],["forecast","Prognose","✦"],["news","News","☰"]];
 const QNAME={MSFT:"Microsoft",AMZN:"Amazon",GOOGL:"Alphabet",TSLA:"Tesla",AVGO:"Broadcom",AMD:"AMD",SAP:"SAP",SIE:"Siemens",META:"Meta",MU:"Micron"};
@@ -164,7 +164,7 @@ function depot(d){
  const q=d.quotes||{},w=MY_DEPOT.filter(p=>q[p.id]?.changePct!=null),up=w.filter(p=>q[p.id].changePct>0).length,dn=w.filter(p=>q[p.id].changePct<0).length;
  return `<div class="card hero"><div class="kick">Mein Depot</div><h2>${MY_DEPOT.length} Positionen</h2><div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;text-align:center">${["ETF","Aktie","Rohstoff","Krypto"].map(g=>`<div><div style="font-size:22px;font-weight:800;color:${GC[g]}">${MY_DEPOT.filter(p=>p.group===g).length}</div><div class="s">${GT[g]}</div></div>`).join("")}</div><div class="body">Heute: <b style="color:var(--up)">${up} im Plus</b> · <b style="color:var(--down)">${dn} im Minus</b> · ${MY_DEPOT.length-w.length} ohne Tageswert</div></div>
  ${["ETF","Aktie","Rohstoff","Krypto"].map(g=>{const l=MY_DEPOT.filter(p=>p.group===g);return sec(GT[g],GC[g])+l.map(p=>{const i=q[p.id]||{},pr=PR(i.price,i.currency),ex=depotExtras(p,d);return `<div class="card ac" style="--a:${GC[g]}"><div class="row"><div><div class="t">${E(p.name)}</div><div class="s">${E(p.ticker||p.isin)}${pr?" · "+pr:""}${i.period?" · "+E(i.period):""}</div></div>${pct(i.changePct)}</div>${i.note?`<div class="body">${E(i.note)}</div>`:`<div class="hint">Noch keine Tagesdaten.</div>`}${ex.map(x=>`<div class="hint">${E(x)}</div>`).join("")}${src(i.source)}</div>`}).join("")}).join("")}
- ${(()=>{const extra=Object.keys(q).filter(k=>!MY_DEPOT.some(p=>p.id===k));return extra.length?sec("Weitere große Werte","var(--sub)")+extra.map(k=>{const i=q[k];return `<div class="card"><div class="row"><div><div class="t">${E(QNAME[k]||k)}</div><div class="s">${PR(i.price,i.currency)||"Kurs fehlt"}${i.period?" · "+E(i.period):""}</div></div>${pct(i.changePct)}</div><div class="body">${E(i.note)}</div>${src(i.source)}</div>`}).join(""):""})()}`}
+ ${(()=>{const extra=Object.keys(q).filter(k=>!MY_DEPOT.some(p=>p.id===k)),th=[...new Set(extra.map(k=>q[k].theme||"Große Werte"))];return th.map(t=>sec(t==="Große Werte"?"Weitere große Werte":t,t==="Quanten"?TC.Quanten:t==="Humanoide Robotik"?TC.Robotik:"var(--sub)")+extra.filter(k=>(q[k].theme||"Große Werte")===t).map(k=>{const i=q[k];return `<div class="card"><div class="row"><div><div class="t">${E(i.name||QNAME[k]||k)}</div><div class="s">${PR(i.price,i.currency)||"Kurs fehlt"}${i.period?" · "+E(i.period):""}</div></div>${pct(i.changePct)}</div>${i.note?`<div class="body">${E(i.note)}</div>`:""}${src(i.source)}</div>`}).join("")).join("")})()}`}
 
 function movers(d){
  const f=a=>(a||[]).filter(m=>moverRegion==="Alle"||(moverRegion==="Europa"?m.region!=="US":m.region==="US")).sort((a,b)=>Math.abs(b.changePct)-Math.abs(a.changePct));
@@ -220,7 +220,8 @@ function forecast(d){
 
 function news(d){
  const topics=["Alle",...new Set((d.news||[]).map(n=>n.topic))],list=(d.news||[]).filter(n=>newsTopic==="Alle"||n.topic===newsTopic);
- return `<div class="fil" data-seg="news">${topics.map(t=>`<button data-v="${E(t)}" class="${t===newsTopic?"on":""}">${E(t)}</button>`).join("")}</div>`+sec("Nachrichten","var(--etf)",list.length+" Meldungen")+
+ const dos=(d.dossiers||[]).map(x=>`<div class="card ac" style="--a:${TC[x.topic]||"var(--etf)"}"><details class="earn"><summary><div style="flex:1"><span class="chip" style="--c:${TC[x.topic]||"var(--etf)"}">Dossier · ${E(x.topic)}</span><div class="t">${E(x.title)}</div><div class="s">${E(x.summary)}</div><div class="hint">Stand ${D(x.updated)}</div></div><span class="pm"></span></summary>${(x.items||[]).map(it=>`<div class="voice" style="display:block"><div class="s">${D(it.date)}</div><div class="body" style="margin-top:2px">${E(it.text)}</div>${src(it.source)}</div>`).join("")}</details></div>`).join("");
+ return (dos?sec("Dossiers","var(--gold)","dauerhaft gesichert")+dos:"")+`<div class="fil" data-seg="news">${topics.map(t=>`<button data-v="${E(t)}" class="${t===newsTopic?"on":""}">${E(t)}</button>`).join("")}</div>`+sec("Nachrichten","var(--etf)",list.length+" Meldungen")+
  list.map(n=>`<div class="card ac" style="--a:${TC[n.topic]||"var(--etf)"}"><div class="row"><span class="chip" style="--c:${TC[n.topic]||"var(--etf)"};margin:0">${E(n.topic)}</span><span class="s">${D(n.date)}</span></div><div class="t" style="margin-top:8px">${E(n.title)}</div><div class="body">${E(n.summary)}</div>${n.impact?`<div class="imp"><b>Mögliche Auswirkung</b>${E(n.impact)}</div>`:""}${src(n.source)}</div>`).join("")}
 
 const PAGES={home,depot,movers,markets,earnings,charts,forecast,news};
@@ -236,10 +237,16 @@ document.getElementById("nav").addEventListener("click",e=>{const b=e.target.clo
 document.getElementById("main").addEventListener("click",e=>{const b=e.target.closest("[data-seg] button");if(!b)return;const s=b.parentNode.dataset.seg;if(s==="mover")moverRegion=b.dataset.v;else newsTopic=b.dataset.v;render()});
 
 const get=u=>fetch(u+(u.includes("?")?"&":"?")+"t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()});
-get("data.json").catch(()=>get("https://raw.githubusercontent.com/VolantBog/markt-daten/main/data.json")).then(d=>{
- data=d;live=true;document.getElementById("dot").classList.add("on");
+const RAW="https://raw.githubusercontent.com/VolantBog/markt-daten/main/data.json";
+let via="";
+const load=()=>get(RAW).then(d=>(via="live",d)).catch(()=>get("data.json").then(d=>(via="gespeichert",d)));
+setInterval(()=>{if(document.visibilityState==="visible")load().then(d=>{data=d;head(d);render()}).catch(()=>{})},600000);
+function head(d){
  document.getElementById("hs1").textContent="Handelstag "+(d.marketDateLabel||D(d.marketDate));
- const g=d.generatedAt||"";document.getElementById("hs2").textContent="Aktualisiert "+D(g)+" "+g.slice(11,16)+" Uhr";
+ const g=d.liveUpdatedAt||d.generatedAt||"";document.getElementById("hs2").textContent=(via==="live"?"Live":"Stand")+" "+D(g)+" "+g.slice(11,16)+" Uhr"+(via==="live"?" · stündlich":"");
+ document.getElementById("dot").classList.toggle("on",via==="live")}
+load().then(d=>{
+ data=d;live=true;head(d);
  render()}).catch(e=>{document.getElementById("hs1").textContent="";document.getElementById("main").innerHTML=`<div class="card err">Daten konnten nicht geladen werden (${E(e.message)}). Bitte später neu öffnen.</div>`});
 }
 </script>

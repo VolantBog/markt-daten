@@ -1,0 +1,39 @@
+name: Live-Kurse
+
+on:
+  schedule:
+    - cron: "7 * * * *"   # jede Stunde, Minute 7 (UTC)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-kurse
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurse aktualisieren
+        run: python3 tools/live_update.py
+      - name: Prüfen
+        run: python3 -m json.tool data.json > /dev/null
+      - name: Committen und pushen
+        run: |
+          if git diff --quiet; then echo "Keine Änderung."; exit 0; fi
+          git config user.name "markt-daten-bot"
+          git config user.email "markt-daten-bot@users.noreply.github.com"
+          git add data.json tools/symbol_cache.json
+          git commit -m "Live-Kurse $(TZ=Europe/Berlin date '+%d.%m. %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
