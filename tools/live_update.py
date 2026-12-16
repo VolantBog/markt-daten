@@ -89,7 +89,8 @@ def period_label(info, crypto=False):
     if crypto:
         return f"live {t:%d.%m. %H:%M} Uhr (seit 0 Uhr UTC)"
     age_h = (datetime.now(timezone.utc).timestamp() - info["time"]) / 3600
-    return f"{'Schluss' if age_h > 2 else 'live'} {t:%d.%m. %H:%M} Uhr"
+    is_live = info.get("state") == "REGULAR" if info.get("state") else age_h <= 2
+    return f"{'live' if is_live else 'Schluss'} {t:%d.%m. %H:%M} Uhr"
 
 
 def src(symbol):

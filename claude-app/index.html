@@ -91,6 +91,15 @@ nav .in{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));max-width:760
 nav button{background:none;border:0;color:var(--faint);display:flex;flex-direction:column;align-items:center;gap:1px;padding:4px 0;font:600 11px inherit;min-height:44px}
 nav button b{font-size:18px;font-weight:400;line-height:1.1}
 nav button.on{color:var(--fg)}
+.tap{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tap:active{opacity:.75}
+.tapme{color:var(--etf);font-size:12px;margin-top:4px}
+#sheet{position:fixed;inset:0;z-index:20;background:rgba(5,8,14,.72);display:none;align-items:flex-end;justify-content:center}
+#sheet.on{display:flex}
+#sheet .box{background:var(--card);border:1px solid var(--line);border-radius:20px 20px 0 0;width:100%;max-width:760px;max-height:88vh;overflow:auto;padding:16px max(16px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.stat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.btn{display:block;width:100%;margin-top:14px;background:var(--etf);color:#06121F;border:0;border-radius:12px;padding:12px;font:700 15px inherit;min-height:44px}
+.x{float:right;background:var(--alt);border:1px solid var(--line);color:var(--fg);border-radius:10px;width:40px;height:40px;font-size:18px}
 @media(max-width:440px){nav button{font-size:10px;letter-spacing:-.01em}nav .in{gap:0}}
 </style>
 
@@ -101,6 +110,7 @@ nav button.on{color:var(--fg)}
   </header>
   <main id="main"><div class="card">Daten werden geladen …</div></main>
 </div>
+<div id="sheet"><div class="box"></div></div>
 <nav style="padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))"><div class="in" id="nav"></div></nav>
 
 <script>
@@ -126,7 +136,7 @@ const MY_DEPOT=[
  {group:"Krypto",name:"Solana",ticker:"SOL",id:"SOL"}];
 const GC={ETF:"var(--etf)",Aktie:"var(--stock)",Krypto:"var(--crypto)",Rohstoff:"#CBD5E1"};
 const GT={ETF:"ETFs",Aktie:"Einzelaktien",Rohstoff:"Rohstoffe",Krypto:"Krypto"};
-const KC={index:"var(--etf)",etf:"var(--etf)",msci:"var(--index)",ftse:"var(--pink)",crypto:"var(--crypto)",stock:"var(--stock)"};
+const KC={index:"var(--etf)",etf:"var(--etf)",msci:"var(--index)",ftse:"var(--pink)",crypto:"var(--crypto)",stock:"var(--stock)",metal:"var(--gold)"};
 const TC={Quanten:"#22D3EE",Halbleiter:"var(--gold)",KI:"var(--stock)",Makro:"#94A3B8",Krypto:"var(--crypto)",Energie:"#4ADE80",Geopolitik:"var(--pink)",Cybersecurity:"#38BDF8","Rüstung":"#F59E0B",Robotik:"#E879F9",Forschung:"#A3E635"};
 const FLAG={DE:"🇩🇪",EU:"🇪🇺",US:"🇺🇸",UK:"🇬🇧",JP:"🇯🇵",CN:"🇨🇳",FR:"🇫🇷",NL:"🇳🇱"};
 const TABS=[["home","Überblick","◉"],["depot","Depot","◈"],["movers","Mover","⇅"],["markets","Märkte","▤"],["earnings","Zahlen","◧"],["charts","Charts","⟋"],["forecast","Prognose","✦"],["news","News","☰"]];
@@ -155,7 +165,7 @@ function home(d){
  const all=[...(d.movers?.gainers||[]),...(d.movers?.losers||[])].sort((a,b)=>Math.abs(b.changePct)-Math.abs(a.changePct)).slice(0,5);
  return `<div class="card hero"><div class="kick">Morgenbriefing</div><h2>${E(d.summary?.headline)}</h2>${lis(d.summary?.bullets)}</div>
  ${sec("Märkte auf einen Blick","var(--index)",d.marketDateLabel)}
- <div class="grid">${(d.tiles||[]).map(t=>`<div class="tile"><div class="tl" style="--c:${KC[t.kind]||"var(--etf)"}"><i></i>${E(t.label)}</div><div class="tv">${N(t.value,t.value>=1000?0:2)} ${E(t.unit||(t.currency==="USD"?"$":t.currency==="EUR"?"€":t.currency||""))}</div>${pct(t.changePct)}<div class="hint">${E(t.period||"")}</div></div>`).join("")}</div>
+ <div class="grid">${(d.tiles||[]).map((t,ti)=>`<div class="tile tap" data-info="tiles:${ti}"><div class="tl" style="--c:${KC[t.kind]||"var(--etf)"}"><i></i>${E(t.label)}</div><div class="tv">${N(t.value,t.value>=1000?0:2)} ${E(t.unit||(t.currency==="USD"?"$":t.currency==="EUR"?"€":t.currency||""))}</div>${pct(t.changePct)}<div class="hint">${E(t.period||"")}</div></div>`).join("")}</div>
  ${sec("Top 5 Bewegungen","var(--stock)")}${all.length?all.map(m=>moverRow(m,m.changePct>=0?"var(--up)":"var(--down)")).join(""):empty("Keine Daten.")}
  ${d.calendar?.length?sec("Termine","var(--gold)","Antippen für Details")+calCard(d.calendar):""}`}
 
@@ -173,10 +183,10 @@ function movers(d){
  ${sec("Gewinner","var(--up)",d.marketDateLabel)}${g.length?g.map(m=>moverRow(m,"var(--up)")).join(""):empty("Keine Gewinner in dieser Auswahl.")}
  ${sec("Verlierer","var(--down)")}${l.length?l.map(m=>moverRow(m,"var(--down)")).join(""):empty("Keine Verlierer in dieser Auswahl.")}`}
 
-const crypto=d=>sec("Kryptowährungen","var(--crypto)")+(d.crypto||[]).map(c=>`<div class="card ac" style="--a:var(--crypto)"><div class="row"><div><div class="t">${E(c.name)} <span class="s">${E(c.symbol)}</span></div><div class="s">${PR(c.price,c.currency)||"–"} · ${E(c.period||"")}</div></div>${pct(c.changePct)}</div>${c.note?`<div class="body">${E(c.note)}</div>`:""}${src(c.source)}</div>`).join("");
+const crypto=d=>sec("Kryptowährungen","var(--crypto)")+(d.crypto||[]).map((c,k)=>`<div class="card ac tap" data-info="crypto:${k}" style="--a:var(--crypto)"><div class="row"><div><div class="t">${E(c.name)} <span class="s">${E(c.symbol)}</span></div><div class="s">${PR(c.price,c.currency)||"–"} · ${E(c.period||"")}</div></div>${pct(c.changePct)}</div>${c.note?`<div class="body">${E(c.note)}</div>`:""}${src(c.source)}</div>`).join("");
 function markets(d){
- return sec("Indizes","var(--index)",d.marketDateLabel)+(d.indices||[]).map(i=>`<div class="card ac" style="--a:var(--index)"><div class="row"><div><div class="t">${FLAG[i.region]||""} ${E(i.name)}</div><div class="s">${i.value!=null?N(i.value)+" Pkt.":"Stand fehlt"}</div></div>${pct(i.changePct)}</div></div>`).join("")
- +sec("ETFs","var(--etf)")+((d.etfs||[]).length?d.etfs.map(e=>`<div class="card ac" style="--a:${E(e.color||"var(--etf)")}"><div class="row"><div><div class="t">${E(e.name)}</div><div class="s">${E(e.ticker)}${e.category?" · "+E(e.category):""}${e.price?" · "+PR(e.price,e.currency):""}</div></div>${pct(e.changePct)}</div>${e.note?`<div class="body">${E(e.note)}</div>`:""}${src(e.source)}</div>`).join(""):empty("Noch keine ETF-Kurse."))
+ return sec("Indizes","var(--index)",d.marketDateLabel)+(d.indices||[]).map((i,k)=>`<div class="card ac tap" data-info="indices:${k}" style="--a:var(--index)"><div class="row"><div><div class="t">${FLAG[i.region]||""} ${E(i.name)}</div><div class="s">${i.value!=null?N(i.value)+" Pkt.":"Stand fehlt"}${i.period?" · "+E(i.period):""}</div></div>${pct(i.changePct)}</div>${i.about?`<div class="body">${E(i.about)}</div>`:""}<div class="tapme">Antippen für Verlauf und Analyse ›</div></div>`).join("")
+ +sec("ETFs","var(--etf)")+((d.etfs||[]).length?d.etfs.map((e,k)=>`<div class="card ac tap" data-info="etfs:${k}" style="--a:${E(e.color||"var(--etf)")}"><div class="row"><div><div class="t">${E(e.name)}</div><div class="s">${E(e.ticker)}${e.category?" · "+E(e.category):""}${e.price?" · "+PR(e.price,e.currency):""}</div></div>${pct(e.changePct)}</div>${e.note?`<div class="body">${E(e.note)}</div>`:""}${src(e.source)}</div>`).join(""):empty("Noch keine ETF-Kurse."))
  +crypto(d)}
 
 const TONE={up:"var(--up)",down:"var(--down)",neutral:"var(--sub)"};
@@ -197,7 +207,22 @@ const earnings=d=>disc("Quartalszahlen aus Unternehmensmitteilungen, Erwartungen
 
 function charts(d){
  return sec("Verläufe","var(--etf)","Schlusskurse")+(d.charts||[]).map((c,i)=>{const p=c.points||[],a=p[0]?.[1],z=p.at(-1)?.[1],ch=a&&z?(z-a)/a*100:null;
-  return `<div class="card ac" style="--a:${KC[c.kind]||"var(--etf)"}"><div class="row"><div><div class="t">${E(c.name)}</div><div class="s">${N(z,z>=1000?0:2)} ${E(c.unit)} · ${p.length} Punkte seit ${D(p[0]?.[0])}</div></div>${pct(ch)}</div><div class="fig" data-chart="${i}"></div>${src(c.source)}</div>`}).join("")}
+  const s=p.length>1?anal(p):null;
+  return `<div class="card ac" id="ch${i}" style="--a:${KC[c.kind]||"var(--etf)"}"><div class="row"><div><div class="t">${E(c.name)}</div><div class="s">${N(z,z>=1000?0:2)} ${E(c.unit)} · ${p.length} Punkte seit ${D(p[0]?.[0])}</div></div>${pct(ch)}</div><div class="fig" data-chart="${i}"></div>${s?`<div class="hint">Hoch ${N(s.hi,s.hi>=1000?0:2)} · Tief ${N(s.lo,s.lo>=1000?0:2)} · ${P(s.fromHi)} vom Hoch · ${s.above?"über":"unter"} Ø 20 Tage</div>`:""}${src(c.source)}</div>`}).join("")}
+function anal(p){const v=p.map(x=>x[1]),z=v.at(-1),a=v[0],hi=Math.max(...v),lo=Math.min(...v),l=v.slice(-20),m=l.reduce((s,x)=>s+x,0)/l.length;return{chg:(z-a)/a*100,hi,lo,fromHi:(z-hi)/hi*100,m20:m,above:z>=m,n:v.length,from:p[0][0]}}
+function analBox(c){if(!c||(c.points||[]).length<2)return`<div class="hint" style="margin-top:10px">Für diesen Wert gibt es noch keinen Verlauf.</div>`;const s=anal(c.points),u=E(c.unit||""),f=x=>N(x,x>=1000?0:2);
+ return `<div class="sub">Analyse · ${s.n} Handelstage seit ${D(s.from)}</div><div class="stat"><div class="mbox"><div class="s">Veränderung im Zeitraum</div><div class="v">${P(s.chg)}</div></div><div class="mbox"><div class="s">Abstand zum Hoch</div><div class="v">${P(s.fromHi)}</div></div><div class="mbox"><div class="s">Hoch</div><div class="v">${f(s.hi)} ${u}</div></div><div class="mbox"><div class="s">Tief</div><div class="v">${f(s.lo)} ${u}</div></div></div><div class="body">Der aktuelle Stand liegt ${s.above?"über":"unter"} dem Durchschnitt der letzten 20 Handelstage (${f(s.m20)} ${u}). Rein rechnerische Kennzahlen aus den Schlusskursen, keine Empfehlung.</div>`}
+const KINDS={tiles:"Markt",indices:"Index",etfs:"ETF",crypto:"Krypto"};
+function openInfo(kind,k){const d=data,o=(d[kind]||[])[k];if(!o)return;
+ const name=o.chart||o.label||o.name,ci=(d.charts||[]).findIndex(c=>c.name===name),c=ci>=0?d.charts[ci]:null,val=o.value??o.price,cur=o.unit||(o.currency==="USD"?"$":o.currency==="EUR"?"€":o.currency||"");
+ const about=o.about||((d.indices||[]).find(i=>i.name===name)||{}).about;
+ document.querySelector("#sheet .box").innerHTML=`<button class="x" data-close aria-label="Schließen">✕</button><div class="kick">${KINDS[kind]||""}</div><div class="t" style="font-size:21px">${E(o.label||o.name)}</div><div class="row" style="margin-top:6px;justify-content:flex-start;gap:12px"><div class="tv" style="margin:0">${N(val,val>=1000?0:2)} ${E(cur)}</div>${pct(o.changePct)}</div><div class="hint">${E(o.period||"")}</div>${about?`<div class="body">${E(about)}</div>`:""}${o.note&&o.note!==about?`<div class="body">${E(o.note)}</div>`:""}${c?`<div class="fig" data-chart="${ci}"></div>`:""}${analBox(c)}${src(o.source||c?.source)}${c?`<button class="btn" data-gochart="${ci}">Zum Chart im Reiter „Charts“ ›</button>`:""}`;
+ document.getElementById("sheet").classList.add("on");document.querySelector("#sheet .box").scrollTop=0;if(c)drawCharts(d)}
+document.addEventListener("click",e=>{
+ if(e.target.closest("a"))return;
+ const g=e.target.closest("[data-gochart]");if(g){document.getElementById("sheet").classList.remove("on");tab="charts";render();const el=document.getElementById("ch"+g.dataset.gochart);if(el)el.scrollIntoView({block:"start"});return}
+ if(e.target.closest("[data-close]")||e.target.id==="sheet"){document.getElementById("sheet").classList.remove("on");return}
+ const t=e.target.closest("[data-info]");if(t){const[k,i]=t.dataset.info.split(":");openInfo(k,+i)}});
 function drawCharts(d){
  document.querySelectorAll("[data-chart]").forEach(box=>{const c=d.charts[+box.dataset.chart],p=c.points||[];if(p.length<2){box.innerHTML=`<div class="hint">Zu wenige Punkte für einen Verlauf.</div>`;return}
   const draw=()=>{const W=box.clientWidth,H=box.clientHeight,L=4,R=56,T=10,B=22,v=p.map(x=>x[1]),mn=Math.min(...v),mx=Math.max(...v),r=mx-mn||1;

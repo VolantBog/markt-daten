@@ -1,15 +1,19 @@
 {
   "version": 4,
   "generatedAt": "2026-12-16T22:56:35+01:00",
-  "marketDate": "2026-12-15",
-  "marketDateLabel": "Dienstag, 15. Dezember 2026",
+  "marketDate": "2026-12-16",
+  "marketDateLabel": "Mittwoch, 16. Dezember 2026",
   "summary": {
-    "headline": "Wall Street schwächer nach heißen Erzeugerpreisen, Oracle springt nach Zahlen um 9,9 %",
+    "headline": "Chip-Rally rettet die Wall Street, der DAX rutscht unter 25.000 Punkte",
     "bullets": [
-      "DAX −0,85 % auf 25.141,77 Punkte, MDAX −0,50 % auf 30.073,19; Euro Stoxx 50 −1,1 % auf 6.008,30 (Stand 17:10 Uhr). Rheinmetall +4,1 % an der DAX-Spitze, Heidelberg Materials −7,1 %, Puma −3,3 % nach Abstufung durch RBC.",
-      "Wall Street: S&P 500 −1,30 % auf 6.893,46, Dow −1,62 % auf 47.713,51, Nasdaq Composite −0,87 % auf 23.106,43. Auslöser: Erzeugerpreise mit Kernrate +0,4 % statt erwarteter +0,2 %; Märkte rechnen mit einer weiteren Fed-Zinserhöhung im Januar.",
-      "Oracle +9,89 % auf 108,35 $ nach Zahlen (Umsatz 22,09 Mrd. $ gegen erwartete 21,3 Mrd. $); Nvidia −3,63 % auf 119,13 $ und damit auf einem neuen 52-Wochen-Tief.",
-      "Bitcoin −2,14 % auf rund 45.357 $ (Vista); Brent −1,9 % auf 83,17 $ (Reuters-Settlement, viermonatiges Tief). Diese Woche: Micron-Zahlen am 17.12., EZB und Bank of England am 17.12., Bank of Japan am 18.12."
+      "DAX −1,27 % auf 24.823,37 Punkte, MDAX −0,98 % auf 29.778,89, Euro Stoxx 50 rund −1 %. Der DAX fiel unter seine 200-Tage-Linie, das Jahresplus schrumpft auf 1,4 % (im November-Rekord waren es über 10 %). Belastet haben Sorgen um die Rendite der KI-Investitionen, steigende Zinsen und eine unerwartet schwache Stimmung in der Eurozone.",
+      "Rheinmetall −5,2 % als größter DAX-Verlierer; Citigroup schreibt, Anleger zweifelten weiter an den gekappten Zielen für 2030. TKMS −6,7 % nach gestrichener Kaufempfehlung von Citi, Hella −3,8 % nach gesenkten Margenzielen, Puma −3,6 %. Gewinner: Infineon +1,2 %, Singulus +13,7 % (SpaceX-Fantasie laut Deutsche Bank).",
+      "Wall Street erholt: S&P 500 +1,17 % auf 6.974,08, Nasdaq Composite +1,48 % auf 23.448,50, Dow +0,43 % auf 47.916,42. Auslöser war die Hoffnung auf mehr Chip-Exporte nach China: Laut Finanzminister Bessent dürfen Nvidia-Chips bis einschließlich H200 verkauft werden; der Halbleiterindex SOX stieg rund 6 %.",
+      "Micron +7,9 % nach einem Speicherauftrag von Apple über 8,5 Mrd. $ (Zahlen am Donnerstag), AMD +9,3 %, Nvidia +3,4 % auf 123,28 $. Apple gab leicht nach.",
+      "US-Konjunktur schwächelt: Einzelhandelsumsatz November ±0,0 %, Industrieproduktion −0,1 %, Einkaufsmanagerindex Dezember 51,3 nach 53,7, Stimmung der Hausbauer auf dem tiefsten Stand seit 15 Jahren.",
+      "Die Fed bleibt hart: NY-Fed-Chef Williams erwartet 2027 weitere Zinserhöhungen und das 2-%-Inflationsziel erst 2029. Der Dollar-Index stieg auf ein 21-Monats-Hoch (106,35), Brent +3,6 % auf 86,18 $, Gold fiel (Spot −1,7 % auf 3.673,50 $).",
+      "Quanten: D-Wave hat seinen ersten Kunden für ein Gate-Modell-System gewonnen (17 Qubits, 15 Mio. $). Robotik: Die Schweizer Humanoid-Szene (Embodied AI, Mimic) ist im News-Reiter als Dossier gesichert.",
+      "Donnerstag wird es dicht: EZB-Zinsentscheid (Erhöhung weithin erwartet) und fünf weitere Notenbanken, Micron-Zahlen nach US-Schluss, Handelsminister Lutnick im Senat zu Exportregeln für KI-Chips. Freitag folgt der große Verfallstag."
     ]
   },
   "indices": [
@@ -22,7 +26,9 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EGDAXI"
       },
-      "period": "Schluss 16.12. 18:00 Uhr"
+      "period": "Schluss 16.12. 18:00 Uhr",
+      "about": "Die 40 größten börsennotierten Unternehmen Deutschlands, gewichtet nach frei handelbarem Börsenwert. Performance-Index: Dividenden werden eingerechnet. Schwergewichte sind u. a. SAP, Siemens und Allianz.",
+      "chart": "DAX"
     },
     {
       "name": "MDAX",
@@ -33,7 +39,8 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EMDAXI"
       },
-      "period": "Schluss 16.12. 18:00 Uhr"
+      "period": "Schluss 16.12. 18:00 Uhr",
+      "about": "Die 50 mittelgroßen deutschen Unternehmen direkt unterhalb des DAX; stärker auf Binnenwirtschaft, Industrie und Immobilien ausgerichtet."
     },
     {
       "name": "Euro Stoxx 50",
@@ -44,7 +51,9 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
       },
-      "period": "Schluss 16.12. 18:00 Uhr"
+      "period": "Schluss 16.12. 18:00 Uhr",
+      "about": "Die 50 größten Unternehmen der Eurozone, etwa ASML, LVMH, SAP und TotalEnergies. Wichtigster Maßstab für Aktien aus dem Euroraum.",
+      "chart": "Euro Stoxx 50"
     },
     {
       "name": "FTSE 100",
@@ -55,7 +64,8 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EFTSE"
       },
-      "period": "Schluss 16.12. 17:35 Uhr"
+      "period": "Schluss 16.12. 17:35 Uhr",
+      "about": "Die 100 größten Unternehmen an der Londoner Börse mit viel Rohstoff-, Pharma- und Bankenanteil; reagiert stark auf das Pfund."
     },
     {
       "name": "S&P 500",
@@ -66,7 +76,9 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
       },
-      "period": "live 16.12. 22:36 Uhr"
+      "period": "live 16.12. 22:36 Uhr",
+      "about": "Die 500 größten US-Unternehmen, gewichtet nach Börsenwert. Er steht für rund 80 % des US-Aktienmarkts und ist Basis vieler ETFs; Technologie hat das größte Gewicht.",
+      "chart": "S&P 500"
     },
     {
       "name": "Nasdaq Composite",
@@ -77,7 +89,9 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EIXIC"
       },
-      "period": "live 16.12. 22:56 Uhr"
+      "period": "live 16.12. 22:56 Uhr",
+      "about": "Alle über 3.000 an der Nasdaq notierten Aktien, sehr technologielastig (Apple, Microsoft, Nvidia, Amazon). Reagiert besonders stark auf Zinsen und KI-Stimmung.",
+      "chart": "Nasdaq Composite"
     },
     {
       "name": "Dow Jones",
@@ -88,7 +102,9 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
       },
-      "period": "live 16.12. 22:36 Uhr"
+      "period": "live 16.12. 22:36 Uhr",
+      "about": "Der älteste US-Index (seit 1896) mit nur 30 großen Konzernen wie Goldman Sachs, Microsoft und Caterpillar. Er ist preisgewichtet: Aktien mit hohem Kurs zählen mehr, nicht große Firmen.",
+      "chart": "Dow Jones"
     },
     {
       "name": "Nikkei 225",
@@ -99,123 +115,152 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EN225"
       },
-      "period": "Schluss 16.12. 07:45 Uhr"
+      "period": "Schluss 16.12. 07:45 Uhr",
+      "about": "Die 225 führenden Aktien der Börse Tokio, preisgewichtet. Hängt stark am Yen und an der Geldpolitik der Bank of Japan."
     }
   ],
   "movers": {
     "gainers": [
       {
-        "name": "Rheinmetall",
-        "ticker": "RHM",
-        "region": "DE",
-        "changePct": 4.1,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Größter Gewinner im DAX; Morgan Stanley bleibt optimistisch zur Rüstungsnachfrage bis in die Mitte der 2030er-Jahre.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / onvista (Schluss 15.12.)",
-          "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
-        }
-      },
-      {
-        "name": "Oracle",
-        "ticker": "ORCL",
+        "name": "Micron",
+        "ticker": "MU",
         "region": "US",
-        "changePct": 9.89,
-        "price": 108.35,
+        "changePct": 7.88,
+        "price": 801.79,
         "currency": "USD",
-        "reason": "Quartalszahlen über den Erwartungen: Umsatz 22,09 Mrd. $ (+38 %), Cloud-Infrastruktur +146 %; Bereinigter Gewinn 2,04 $ gegen 1,89 $ erwartet.",
+        "reason": "Apple vergibt einen Speicherauftrag über 8,5 Mrd. $ für eigene 5G-Modems; Zahlen am 17.12. nach US-Schluss.",
         "tradeRepublic": null,
         "source": {
-          "name": "Vista Partners (Tagesbericht 15.12.)",
-          "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+          "name": "The Motley Fool (16.12.)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
         }
       },
       {
-        "name": "Nordex",
-        "ticker": "NDX1",
-        "region": "DE",
-        "changePct": 2.5,
+        "name": "AMD",
+        "ticker": "AMD",
+        "region": "US",
+        "changePct": 9.3,
         "price": null,
-        "currency": "EUR",
-        "reason": "Größter Gewinner im MDAX; Barclays gibt ein positives Anlagevotum in der Sektor-Einschätzung.",
+        "currency": "USD",
+        "reason": "Teil der breiten Chip-Rally nach Signalen für mehr US-Exporte nach China.",
         "tradeRepublic": null,
         "source": {
-          "name": "dpa-AFX / onvista (Schluss 15.12.)",
-          "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
-        }
-      },
-      {
-        "name": "Leonardo",
-        "ticker": "LDO",
-        "region": "EU",
-        "changePct": 2.0,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Rund 2 % im Plus im Euro Stoxx 50 am Dienstag; Rüstungswerte insgesamt gefragt.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / onvista (Stand 17:10 Uhr)",
-          "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-0-10-26592722"
-        }
-      }
-    ],
-    "losers": [
-      {
-        "name": "Heidelberg Materials",
-        "ticker": "HEI",
-        "region": "DE",
-        "changePct": -7.1,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Schlusslicht im DAX; Ausblick im Vorab-Call als überraschend vorsichtig empfunden.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / onvista (Schluss 15.12.)",
-          "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
-        }
-      },
-      {
-        "name": "Puma",
-        "ticker": "PUM",
-        "region": "DE",
-        "changePct": -3.3,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Nach der Gewinnwarnung vom Vortag weiter unter Druck; RBC stuft auf Underperform ab und senkt das Ziel laut Meldung von 27 auf 16 €.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / onvista (Schluss 15.12.)",
-          "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
+          "name": "The Motley Fool (16.12.)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
         }
       },
       {
         "name": "Nvidia",
         "ticker": "NVDA",
         "region": "US",
-        "changePct": -3.63,
-        "price": 119.13,
+        "changePct": 3.4,
+        "price": 123.28,
         "currency": "USD",
-        "reason": "Neues 52-Wochen-Tief, Jahresminus über 35 %; Anleger sorgen sich um China-Exporte, Regulierung und KI-Finanzierung.",
+        "reason": "Erholung mit dem Halbleitersektor; laut Bessent dürfen Chips bis einschließlich H200 nach China.",
         "tradeRepublic": null,
         "source": {
-          "name": "Vista Partners (Tagesbericht 15.12.)",
-          "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+          "name": "The Motley Fool (16.12.)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
         }
       },
       {
-        "name": "ASML",
-        "ticker": "ASML",
-        "region": "EU",
-        "changePct": -1.4,
+        "name": "Singulus",
+        "ticker": "SNG",
+        "region": "DE",
+        "changePct": 13.7,
         "price": null,
         "currency": "EUR",
-        "reason": "Im Euro Stoxx 50 belastet; die Chipwerte insgesamt standen unter Druck (KI-Sorgen).",
+        "reason": "Deutsche-Bank-Analyst Michael Kuhn: Jede positive Nachricht zur SpaceX-Partnerschaft kann die Aktie weiter treiben.",
         "tradeRepublic": null,
         "source": {
-          "name": "dpa-AFX / onvista (Stand 17:10 Uhr)",
-          "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-europa-schluss-schwache-konjunktur-drueckt-auf-aktienkurse-0-10-26592722"
+          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+        }
+      },
+      {
+        "name": "Infineon",
+        "ticker": "IFX",
+        "region": "DE",
+        "changePct": 1.2,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Stärkster DAX-Wert; positive Branchennachrichten (STMicro/AWS, Samsung-Ausbau in Texas).",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+        }
+      }
+    ],
+    "losers": [
+      {
+        "name": "Rheinmetall",
+        "ticker": "RHM",
+        "region": "DE",
+        "changePct": -5.2,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Größter DAX-Verlierer; laut Citigroup zweifeln Anleger weiter an den gekappten Zielen für 2030.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+        }
+      },
+      {
+        "name": "TKMS",
+        "ticker": "TKMS",
+        "region": "DE",
+        "changePct": -6.7,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Schwächster MDAX-Wert, nachdem Citi die Kaufempfehlung gestrichen hat.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+        }
+      },
+      {
+        "name": "Stellantis",
+        "ticker": "STLA",
+        "region": "US",
+        "changePct": -9.6,
+        "price": null,
+        "currency": "USD",
+        "reason": "Berichte über verzögerte Zahlungen an Zulieferer.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "The Motley Fool (16.12.)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+        }
+      },
+      {
+        "name": "Hella",
+        "ticker": "HLE",
+        "region": "DE",
+        "changePct": -3.8,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Senkt die Margenziele.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+        }
+      },
+      {
+        "name": "Puma",
+        "ticker": "PUM",
+        "region": "DE",
+        "changePct": -3.6,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Dritter Verlusttag nach der Gewinnwarnung; zeitweise tiefster Stand seit über einem Jahr.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
         }
       }
     ]
@@ -233,7 +278,9 @@
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/EUNL.DE"
-      }
+      },
+      "chart": "MSCI World (EUNL)",
+      "about": "iShares Core MSCI World (EUNL/IWDA): rund 1.300 Unternehmen aus 23 Industrieländern, rund 70 % davon aus den USA. Schwellenländer fehlen."
     },
     {
       "name": "Vanguard FTSE All-World (thesaurierend)",
@@ -247,6 +294,72 @@
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/VWCE.DE"
+      },
+      "chart": "FTSE All-World (VWCE)",
+      "about": "Vanguard FTSE All-World (VWCE): über 3.500 Aktien aus Industrie- und Schwellenländern, thesaurierend."
+    },
+    {
+      "name": "iShares Core S&P 500",
+      "ticker": "SXR8",
+      "category": "USA",
+      "color": "#60A5FA",
+      "note": "Die 500 größten US-Unternehmen, thesaurierend.",
+      "about": "Die 500 größten US-Unternehmen, gewichtet nach Börsenwert. Er steht für rund 80 % des US-Aktienmarkts und ist Basis vieler ETFs; Technologie hat das größte Gewicht.",
+      "chart": "S&P 500",
+      "price": null,
+      "currency": "EUR",
+      "changePct": null,
+      "source": {
+        "name": "Yahoo Finance (automatisch, ab nächstem Lauf)",
+        "url": "https://finance.yahoo.com/"
+      }
+    },
+    {
+      "name": "iShares Nasdaq 100",
+      "ticker": "SXRV",
+      "category": "Tech",
+      "color": "#A78BFA",
+      "note": "Die 100 größten Nicht-Finanzwerte der Nasdaq, sehr techlastig.",
+      "about": "Bildet den Nasdaq 100 ab: die 100 größten Nicht-Finanzunternehmen der Nasdaq, angeführt von Nvidia, Apple, Microsoft und Amazon.",
+      "chart": "Nasdaq Composite",
+      "price": null,
+      "currency": "EUR",
+      "changePct": null,
+      "source": {
+        "name": "Yahoo Finance (automatisch, ab nächstem Lauf)",
+        "url": "https://finance.yahoo.com/"
+      }
+    },
+    {
+      "name": "Xetra-Gold",
+      "ticker": "4GLD",
+      "category": "Gold",
+      "color": "#FACC15",
+      "note": "1 Anteil = 1 g physisches Gold; Gewinne nach 12 Monaten steuerfrei.",
+      "about": "Xetra-Gold: Jeder Anteil verbrieft 1 Gramm physisches Gold, verwahrt bei Clearstream in Frankfurt. Kurse in Euro je Gramm.",
+      "chart": "Gold (Xetra-Gold)",
+      "price": null,
+      "currency": "EUR",
+      "changePct": null,
+      "source": {
+        "name": "Yahoo Finance (automatisch, ab nächstem Lauf)",
+        "url": "https://finance.yahoo.com/"
+      }
+    },
+    {
+      "name": "WisdomTree Physical Silver",
+      "ticker": "VZLC",
+      "category": "Silber",
+      "color": "#CBD5E1",
+      "note": "Physisch besichertes Silber-ETC, TER 0,49 % p. a.",
+      "about": "WisdomTree Physical Silver (VZLC): mit physischem Silber besichertes ETC, Kurs in Euro an der Xetra.",
+      "chart": "Silber (WisdomTree)",
+      "price": null,
+      "currency": "EUR",
+      "changePct": null,
+      "source": {
+        "name": "Yahoo Finance (automatisch, ab nächstem Lauf)",
+        "url": "https://finance.yahoo.com/"
       }
     }
   ],
@@ -262,7 +375,9 @@
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
-      }
+      },
+      "about": "Die erste und größte Kryptowährung; die Menge ist auf 21 Mio. Coins begrenzt. Gehandelt wird rund um die Uhr, die Tagesveränderung zählt hier ab 0 Uhr UTC.",
+      "chart": "Bitcoin"
     },
     {
       "name": "Ethereum",
@@ -275,7 +390,8 @@
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/ETH-USD"
-      }
+      },
+      "about": "Zweitgrößte Kryptowährung und Plattform für Smart Contracts, Stablecoins und dezentrale Anwendungen."
     },
     {
       "name": "Solana",
@@ -288,7 +404,9 @@
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/SOL-USD"
-      }
+      },
+      "about": "Schnelle Blockchain für Apps und Zahlungen; plant für März 2027 ein erstes Upgrade gegen Angriffe durch Quantencomputer.",
+      "chart": "Solana"
     },
     {
       "name": "XRP",
@@ -301,20 +419,58 @@
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/XRP-USD"
-      }
+      },
+      "about": "Token des Ripple-Netzwerks für schnelle grenzüberschreitende Zahlungen zwischen Banken und Zahlungsdienstleistern.",
+      "chart": "XRP"
     }
   ],
   "experts": [
     {
-      "name": "Jefferies",
-      "firm": "Research",
-      "topic": "S&P 500",
-      "stance": "neutral",
-      "view": "Senkt das S&P-500-Ziel für 2027 um rund 9 % auf 8.200 Punkte (vorher 9.000); hebt zugleich Konsumgüter auf Overweight (Analystin Jane Gibbons).",
-      "date": "2026-12-15",
+      "name": "Andreas Lipkow",
+      "firm": "CMC Markets",
+      "topic": "DAX",
+      "stance": "bearish",
+      "view": "Der DAX müsse die Hoffnung auf eine Jahresendrally abhaken, nachdem er unter die 200-Tage-Linie gefallen ist.",
+      "date": "2026-12-16",
       "source": {
-        "name": "TheStreet (15.12.)",
-        "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+        "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+      }
+    },
+    {
+      "name": null,
+      "firm": "Citigroup",
+      "topic": "Rüstung (Rheinmetall, TKMS)",
+      "stance": "bearish",
+      "view": "Streicht die Kaufempfehlung für TKMS; im Rüstungsausblick 2027 heißt es, Anleger zweifelten an Rheinmetalls Zielen für 2030.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+      }
+    },
+    {
+      "name": "Michael Kuhn",
+      "firm": "Deutsche Bank",
+      "topic": "Singulus",
+      "stance": "bullish",
+      "view": "Jede positive Neuigkeit zur SpaceX-Partnerschaft könne die Aktie weiter antreiben.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+      }
+    },
+    {
+      "name": null,
+      "firm": "Morgan Stanley",
+      "topic": "General Dynamics",
+      "stance": "bearish",
+      "view": "Stuft General Dynamics doppelt ab, von Overweight auf Underweight.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "Investrade Market Review (16.12.)",
+        "url": "https://investrade.com/market-review-december-16-2026/"
       }
     },
     {
@@ -322,7 +478,7 @@
       "firm": "J.P. Morgan",
       "topic": "S&P 500",
       "stance": "bearish",
-      "view": "Senkt das S&P-500-Ziel für Ende 2027 um 6 % auf 7.700 Punkte (vorher 8.200) und warnt vor einer möglichen Gewinnrezession 2028.",
+      "view": "Senkt das S&P-500-Ziel für Ende 2027 auf 7.700 Punkte (vorher 8.200) und warnt vor einer möglichen Gewinnrezession 2028.",
       "date": "2026-12-15",
       "source": {
         "name": "TheStreet (15.12.)",
@@ -330,43 +486,96 @@
       }
     },
     {
-      "name": "Piral Dadhania",
-      "firm": "RBC",
-      "topic": "Puma",
-      "stance": "bearish",
-      "view": "Stuft Puma auf Underperform ab; das Kursziel wird laut Meldung von 27 auf 16 € gesenkt.",
+      "name": "Jane Gibbons",
+      "firm": "Jefferies",
+      "topic": "S&P 500",
+      "stance": "neutral",
+      "view": "Senkt das S&P-500-Ziel 2027 auf 8.200 Punkte (vorher 9.000) und hebt Konsumgüter auf Overweight.",
       "date": "2026-12-15",
       "source": {
-        "name": "dpa-AFX / onvista (Schluss 15.12.)",
-        "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
-      }
-    },
-    {
-      "name": null,
-      "firm": "Morgan Stanley",
-      "topic": "Rheinmetall",
-      "stance": "bullish",
-      "view": "Bleibt optimistisch zur Verteidigungsnachfrage bis in die Mitte der 2030er-Jahre; Rheinmetall gilt weiter als Empfehlung.",
-      "date": "2026-12-15",
-      "source": {
-        "name": "dpa-AFX / onvista (Schluss 15.12.)",
-        "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
-      }
-    },
-    {
-      "name": "Vlad Sergievskii",
-      "firm": "Barclays",
-      "topic": "Nordex",
-      "stance": "bullish",
-      "view": "Gibt Nordex ein positives Anlagevotum in seiner Sektor-Einschätzung.",
-      "date": "2026-12-15",
-      "source": {
-        "name": "dpa-AFX / onvista (Schluss 15.12.)",
-        "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
+        "name": "TheStreet (15.12.)",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
       }
     }
   ],
   "news": [
+    {
+      "topic": "Halbleiter",
+      "title": "USA öffnen China für mehr Chips",
+      "summary": "Nach dem Treffen von Trump und Xi sagte Finanzminister Bessent, Nvidia-Chips bis einschließlich H200 dürften nach China; modernere Chips bleiben gesperrt. Der Halbleiterindex SOX stieg rund 6 %.",
+      "impact": "Stützt Nvidia, AMD, Micron und Halbleiter-ETFs; Handelsminister Lutnick sagt am Donnerstag im Senat zu den Exportregeln aus.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "Investrade Market Review (16.12.)",
+        "url": "https://investrade.com/market-review-december-16-2026/"
+      }
+    },
+    {
+      "topic": "Halbleiter",
+      "title": "Apple vergibt 8,5-Mrd.-$-Auftrag an Micron",
+      "summary": "Micron liefert Speicher für Apples eigene 5G-Modems aus dem Werk in Virginia; die Aktie stieg um 7,9 %. Zahlen folgen am Donnerstag, Optionen preisen rund 8 % Bewegung ein.",
+      "impact": "Richtungsweisend für Speicherchips und den Nasdaq 100.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "The Motley Fool (16.12.)",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+      }
+    },
+    {
+      "topic": "Quanten",
+      "title": "D-Wave verkauft erstes Gate-Modell-System",
+      "summary": "D-Wave hat einen Kaufvertrag über 15 Mio. $ für ein 17-Qubit-Gate-Modell-System abgeschlossen, den ersten Kunden für diese Technik.",
+      "impact": "Kann D-Wave und andere Quantenwerte wie Rigetti und IonQ bewegen; Details im Reiter „Zahlen“.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "Investrade Market Review (16.12.)",
+        "url": "https://investrade.com/market-review-december-16-2026/"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "Schwache US-Daten, Fed bleibt hart",
+      "summary": "Einzelhandel ±0,0 %, Industrieproduktion −0,1 %, Einkaufsmanagerindex 51,3. NY-Fed-Chef Williams erwartet 2027 weitere Zinserhöhungen; der Dollar-Index erreichte ein 21-Monats-Hoch.",
+      "impact": "Starker Dollar und hohe Zinsen belasten Gold, Krypto und Wachstumswerte.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "Investrade Market Review (16.12.)",
+        "url": "https://investrade.com/market-review-december-16-2026/"
+      }
+    },
+    {
+      "topic": "Rüstung",
+      "title": "Rheinmetall und TKMS unter Druck",
+      "summary": "Rheinmetall fiel um 5,2 %, TKMS um 6,7 % nach gestrichener Kaufempfehlung von Citi. Die Rheinmetall-Aktie hat sich 2026 etwa halbiert.",
+      "impact": "Belastet Rüstungswerte und europäische Verteidigungs-ETFs.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+      }
+    },
+    {
+      "topic": "Energie",
+      "title": "Ölpreise ziehen wieder an",
+      "summary": "WTI schloss bei 78,34 $ (+3,0 %), Brent bei 86,18 $ (+3,6 %); die US-Rohöllager sanken um 2,1 Mio. Barrel.",
+      "impact": "Belastet Airlines, stützt Ölwerte; kann die Inflationssorgen verstärken.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "Investrade Market Review (16.12.)",
+        "url": "https://investrade.com/market-review-december-16-2026/"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "DAX fällt unter die 200-Tage-Linie",
+      "summary": "Der DAX schloss bei 24.823,37 Punkten (−1,27 %); die Stimmung in der Eurozone trübte sich im Dezember unerwartet ein.",
+      "impact": "Die Jahresendrally wird unwahrscheinlicher; DAX-ETFs und Welt-ETFs mit Europa-Anteil leiden.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
+        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+      }
+    },
     {
       "topic": "Makro",
       "title": "Erzeugerpreise: Kerninflation über Erwartung",
@@ -401,17 +610,6 @@
       }
     },
     {
-      "topic": "KI",
-      "title": "Nvidia auf Jahrestief",
-      "summary": "Die Aktie schloss bei 119,13 $ (−3,63 %) und damit so tief wie seit rund 19 Monaten nicht; Anhörung von Jensen Huang im Senat am 17.12.",
-      "impact": "Belastet Nvidia und KI-lastige ETFs wie den Nasdaq 100.",
-      "date": "2026-12-15",
-      "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
-    },
-    {
       "topic": "Makro",
       "title": "Strategen senken S&P-500-Ziele für 2027",
       "summary": "J.P. Morgan senkt das Jahresendziel 2027 auf 7.700 Punkte, Jefferies auf 8.200 Punkte. Die Märkte preisen laut Bloomberg-Futures rund 80 bis 85 % Chance auf eine Zinserhöhung im Januar ein.",
@@ -431,39 +629,6 @@
       "source": {
         "name": "Vista Partners (Tagesbericht 15.12.)",
         "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
-      }
-    },
-    {
-      "topic": "Energie",
-      "title": "Ölpreise fallen auf Vier-Monats-Tief",
-      "summary": "Brent schloss bei 83,17 $ (−1,9 %), WTI bei 76,08 $ (−1,9 %); Reuters nennt die Settlements Vier-Monats-Tiefs.",
-      "impact": "Entlastet Inflationssorgen; Druck auf Ölwerte wie Exxon und Chevron.",
-      "date": "2026-12-15",
-      "source": {
-        "name": "intelligenceoriginal (Investment Digest 15.12., Reuters-Settlement)",
-        "url": "https://intelligenceoriginal.com/2026/12/15/investment-daily-digest-15-december-2026/"
-      }
-    },
-    {
-      "topic": "Rüstung",
-      "title": "Rheinmetall erholt sich an der DAX-Spitze",
-      "summary": "Die Aktie stieg um 4,1 %; Morgan Stanley bleibt zur Nachfrage nach Verteidigungsgütern optimistisch. Puma fiel nach einer Abstufung durch RBC.",
-      "impact": "Stützt Rüstungswerte wie Rheinmetall, Renk und Hensoldt nach den Verlusten der Vortage.",
-      "date": "2026-12-15",
-      "source": {
-        "name": "dpa-AFX / onvista (Schluss 15.12.)",
-        "url": "https://www.onvista.de/news/2026/12-15-roundup-aktien-frankfurt-schluss-dax-faellt-vorsicht-vor-dem-jahreswechsel-0-10-26592738"
-      }
-    },
-    {
-      "topic": "Halbleiter",
-      "title": "Micron: Zahlen am Donnerstag",
-      "summary": "Micron berichtet am 17.12. nach US-Börsenschluss; die Speicherchip-Knappheit stützt laut Vista die Preise.",
-      "impact": "Kann Halbleiter-ETFs und den Nasdaq 100 bewegen.",
-      "date": "2026-12-14",
-      "source": {
-        "name": "Vista Partners (Tagesschluss 14.12.)",
-        "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
       }
     },
     {
@@ -489,39 +654,6 @@
       }
     },
     {
-      "topic": "Makro",
-      "title": "Fed erhöht die Zinsen; Wall Street mit Wochenverlust",
-      "summary": "Nach der Fed-Zinserhöhung und KI-Sorgen verlor der S&P 500 in der Woche rund 3,2 %, der Dow rund 3,5 %; die Rendite zehnjähriger US-Anleihen liegt bei rund 4,88 %.",
-      "impact": "Restriktiver Ausblick belastet Tech, Krypto und Welt-ETFs.",
-      "date": "2026-12-11",
-      "source": {
-        "name": "Vista Partners (Wochenbericht 11.12.)",
-        "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
-      }
-    },
-    {
-      "topic": "KI",
-      "title": "Nvidia fällt in der Woche um rund 16 %",
-      "summary": "Jensen Huang musste dem Kongress Fragen zu einer Affäre mit einer mutmaßlichen chinesischen Spionin beantworten; eine Senatsanhörung am 17.12. gilt als Risiko.",
-      "impact": "Belastet Nvidia und KI-lastige ETFs wie den Nasdaq 100.",
-      "date": "2026-12-11",
-      "source": {
-        "name": "24/7 Wall St.",
-        "url": "https://247wallst.com/investing/2026/12/11/jensen-huang-told-congress-his-affair-with-a-suspected-chinese-spy-was-a-serious-personal-mistake-nvidia-has-tumbled-16-this-week-as-lawmakers-question-his-future/"
-      }
-    },
-    {
-      "topic": "Halbleiter",
-      "title": "Chipwerte erholen sich am Freitag",
-      "summary": "Broadcom +8,7 %, Micron +6,6 %, Nvidia +1,6 %, nach den schweren Verlusten vom Donnerstag.",
-      "impact": "Entlastet Nasdaq-100- und Welt-ETFs mit hohem Tech-Anteil, Erholung bleibt fragil.",
-      "date": "2026-12-11",
-      "source": {
-        "name": "Portfolio Terminal (Schluss 11.12.)",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
-      }
-    },
-    {
       "topic": "Geopolitik",
       "title": "US-Repräsentantenhaus stimmt über Iran-Krieg ab",
       "summary": "Die Abstimmung hat den Ölpreis deutlich fallen lassen; Airlines und Kreuzfahrtwerte stiegen.",
@@ -535,13 +667,6 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-16",
-      "time": "14:30",
-      "event": "US-Einzelhandelsumsatz November",
-      "detail": "Konsumdaten aus den USA.",
-      "why": "Kann Zinserwartungen und Tech-Aktien bewegen."
-    },
-    {
       "date": "2026-12-17",
       "time": "13:00",
       "event": "Bank-of-England-Zinsentscheid",
@@ -553,14 +678,7 @@
       "time": "14:15",
       "event": "EZB-Zinsentscheid",
       "detail": "Ratssitzung der Europäischen Zentralbank.",
-      "why": "Markt preist eine Erhöhung um 0,25 Prozentpunkte fast sicher ein (99 %). Wichtig für DAX, Euro und Anleihen."
-    },
-    {
-      "date": "2026-12-17",
-      "time": null,
-      "event": "Anhörung Jensen Huang im US-Senat",
-      "detail": "Nvidia-Chef wird zur Untersuchung befragt.",
-      "why": "Kann die Nvidia-Aktie nach dem Wochenverlust von rund 16 % erneut bewegen."
+      "why": "Eine Erhöhung gilt als weithin erwartet; am Donnerstag entscheiden insgesamt sechs Notenbanken. Wichtig für DAX, Euro und Anleihen."
     },
     {
       "date": "2026-12-17",
@@ -568,6 +686,20 @@
       "event": "Micron-Zahlen (nach US-Börsenschluss)",
       "detail": "Quartalszahlen von Micron.",
       "why": "Richtungsgeber für Speicherchips und KI-Werte."
+    },
+    {
+      "date": "2026-12-17",
+      "time": null,
+      "event": "Handelsminister Lutnick im Senat",
+      "detail": "Anhörung im Bankenausschuss, u. a. zu den Exportbeschränkungen für Nvidia-KI-Chips.",
+      "why": "Kann Nvidia, AMD und Halbleiter-ETFs bewegen."
+    },
+    {
+      "date": "2026-12-17",
+      "time": null,
+      "event": "Weitere US-Zahlen: Accenture, Nike, Cintas, General Mills",
+      "detail": "Auch FactSet, CarMax und BlackBerry berichten.",
+      "why": "Hinweise auf Konsum und IT-Ausgaben."
     },
     {
       "date": "2026-12-18",
@@ -600,13 +732,10 @@
   ],
   "notes": [
     "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 16.12.2026 22:56 Uhr; 43 Kurse geladen.",
-    "Stand 16.12.2026: Letzter Handelstag ist Dienstag, 15.12. DAX, MDAX, Euro Stoxx 50 (Stand 17:10 Uhr) und FTSE-Veränderung aus dpa-AFX/onvista; S&P 500, Nasdaq Composite, Dow sowie Nvidia und Oracle aus dem Tagesbericht von Vista Partners.",
-    "Nicht belegt, daher ohne neuen Wert: Nikkei 225, FTSE 100 (nur Veränderung −1,4 %), Nasdaq-100/QQQ, ETF-Kurse (MSCI World, FTSE All-World, S&P 500, Global All Cap, Nasdaq 100; Stand 4.12.), Silber-ETC, Schlusskurse von Apple, Microsoft, Amazon, Palantir, Super Micro, Broadcom, Micron, AMD, Siemens und SAP.",
-    "Quellenabweichungen am 15.12.: Alphabet nennt Vista widersprüchliche Kurse, daher kein Wert. Tesla, Meta, Apple, Microsoft und Amazon nur als Zwischenstand gegen 12:30 Uhr ET (Finnhub-Kurse), nicht als Schlusskurse. Nasdaq Composite: Vista −0,87 %, AP −0,9 %. Bitcoin: Vista 45.357 $ (−2,14 %) gegen Horizon-Snapshot 44.221 $ (−6,5 % in 24 h); hier Vista.",
-    "Ethereum, Solana und XRP stammen aus einem 24-Stunden-Snapshot (intelligenceoriginal), nicht aus einem Börsenschluss.",
-    "Prognosen und Earnings (außer Oracle und dem Nvidia-Kurs) sind nicht neu bewertet; die dort angegebenen Kurse stammen von Anfang Dezember.",
-    "Die Kachel für die Erzeugerpreise (PPI) und der Zinsausblick der Fed stammen aus Vista und TheStreet; Konsenswerte für die Erzeugerpreise sind nicht unabhängig geprüft.",
-    "Dossiers (News-Reiter) sichern Wissen zu Quanten und humanoider Robotik dauerhaft; sie fallen nicht unter die 10-Tage-Regel für News."
+    "Dossiers (News-Reiter) sichern Wissen zu Quanten und humanoider Robotik dauerhaft; sie fallen nicht unter die 10-Tage-Regel für News.",
+    "Texte (Briefing, Mover, News, Analysten) Stand 16.12. nach US-Schluss aus dpa-AFX, AP, Motley Fool und Investrade. Euro Stoxx 50: nur −1 % ohne Schlussstand in der Meldung; Wert kommt automatisch.",
+    "Quanten-Zahlen aus den Unternehmensmitteilungen (SEC) und DatacenterDynamics; Kursziele laut 24/7 Wall St. (2.12.) ohne Namen der Analysten. Quantinuum und Pasqal sind börsennotiert, die Kürzel waren in den Quellen nicht angegeben.",
+    "Gold und Silber: Kostenangaben zu Xetra-Gold schwanken je Quelle (0–0,36 %); Wertentwicklungen sind teils nicht genau datiert."
   ],
   "tiles": [
     {
@@ -616,7 +745,9 @@
       "value": 24823.37,
       "unit": "Pkt.",
       "changePct": -1.27,
-      "period": "Schluss 16.12. 18:00 Uhr"
+      "period": "Schluss 16.12. 18:00 Uhr",
+      "chart": "DAX",
+      "about": "Die 40 größten börsennotierten Unternehmen Deutschlands, gewichtet nach frei handelbarem Börsenwert. Performance-Index: Dividenden werden eingerechnet. Schwergewichte sind u. a. SAP, Siemens und Allianz."
     },
     {
       "label": "Euro Stoxx 50",
@@ -625,7 +756,9 @@
       "value": 5948.72,
       "unit": "Pkt.",
       "changePct": -0.99,
-      "period": "Schluss 16.12. 18:00 Uhr"
+      "period": "Schluss 16.12. 18:00 Uhr",
+      "chart": "Euro Stoxx 50",
+      "about": "Die 50 größten Unternehmen der Eurozone, etwa ASML, LVMH, SAP und TotalEnergies. Wichtigster Maßstab für Aktien aus dem Euroraum."
     },
     {
       "label": "S&P 500",
@@ -634,7 +767,9 @@
       "value": 6974.08,
       "unit": "Pkt.",
       "changePct": 1.17,
-      "period": "live 16.12. 22:36 Uhr"
+      "period": "live 16.12. 22:36 Uhr",
+      "chart": "S&P 500",
+      "about": "Die 500 größten US-Unternehmen, gewichtet nach Börsenwert. Er steht für rund 80 % des US-Aktienmarkts und ist Basis vieler ETFs; Technologie hat das größte Gewicht."
     },
     {
       "label": "Nasdaq",
@@ -643,7 +778,9 @@
       "value": 23448.5,
       "unit": "Pkt.",
       "changePct": 1.48,
-      "period": "live 16.12. 22:56 Uhr"
+      "period": "live 16.12. 22:56 Uhr",
+      "chart": "Nasdaq Composite",
+      "about": "Alle über 3.000 an der Nasdaq notierten Aktien, sehr technologielastig (Apple, Microsoft, Nvidia, Amazon). Reagiert besonders stark auf Zinsen und KI-Stimmung."
     },
     {
       "label": "MSCI World",
@@ -651,7 +788,9 @@
       "value": 124.05,
       "currency": "EUR",
       "changePct": -0.23,
-      "period": "Schluss 16.12. 17:36 Uhr"
+      "period": "Schluss 16.12. 17:36 Uhr",
+      "chart": "MSCI World (EUNL)",
+      "about": "iShares Core MSCI World (EUNL/IWDA): rund 1.300 Unternehmen aus 23 Industrieländern, rund 70 % davon aus den USA. Schwellenländer fehlen."
     },
     {
       "label": "FTSE All-World",
@@ -659,7 +798,9 @@
       "value": 161.68,
       "currency": "EUR",
       "changePct": -0.15,
-      "period": "Schluss 16.12. 17:36 Uhr"
+      "period": "Schluss 16.12. 17:36 Uhr",
+      "chart": "FTSE All-World (VWCE)",
+      "about": "Vanguard FTSE All-World (VWCE): über 3.500 Aktien aus Industrie- und Schwellenländern, thesaurierend."
     },
     {
       "label": "Bitcoin",
@@ -667,7 +808,9 @@
       "value": 43969.27,
       "currency": "USD",
       "changePct": -0.6,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)"
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "chart": "Bitcoin",
+      "about": "Die erste und größte Kryptowährung; die Menge ist auf 21 Mio. Coins begrenzt. Gehandelt wird rund um die Uhr, die Tagesveränderung zählt hier ab 0 Uhr UTC."
     },
     {
       "label": "Solana",
@@ -675,7 +818,9 @@
       "value": 54.12,
       "currency": "USD",
       "changePct": -1.36,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)"
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "chart": "Solana",
+      "about": "Schnelle Blockchain für Apps und Zahlungen; plant für März 2027 ein erstes Upgrade gegen Angriffe durch Quantencomputer."
     },
     {
       "label": "XRP",
@@ -683,7 +828,29 @@
       "value": 0.7286,
       "currency": "USD",
       "changePct": -1.71,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)"
+      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "chart": "XRP",
+      "about": "Token des Ripple-Netzwerks für schnelle grenzüberschreitende Zahlungen zwischen Banken und Zahlungsdienstleistern."
+    },
+    {
+      "label": "Gold",
+      "kind": "metal",
+      "value": null,
+      "currency": "EUR",
+      "changePct": null,
+      "period": "ab nächstem Lauf",
+      "chart": "Gold (Xetra-Gold)",
+      "about": "Xetra-Gold: Jeder Anteil verbrieft 1 Gramm physisches Gold, verwahrt bei Clearstream in Frankfurt. Kurse in Euro je Gramm."
+    },
+    {
+      "label": "Silber",
+      "kind": "metal",
+      "value": null,
+      "currency": "EUR",
+      "changePct": null,
+      "period": "ab nächstem Lauf",
+      "chart": "Silber (WisdomTree)",
+      "about": "WisdomTree Physical Silver (VZLC): mit physischem Silber besichertes ETC, Kurs in Euro an der Xetra."
     }
   ],
   "charts": [
@@ -2699,6 +2866,392 @@
           "url": "https://www.justetf.com/en/etf-comparison.html?isin=IE00BLPK3577"
         }
       ]
+    },
+    {
+      "name": "Rigetti Computing",
+      "ticker": "RGTI",
+      "logo": {
+        "text": "Ri",
+        "color": "#0EA5E9"
+      },
+      "exchange": "Nasdaq",
+      "sector": "Quantencomputing (supraleitend)",
+      "about": "Baut supraleitende Quantencomputer aus Chiplets (9 bis 108 Qubits) in eigener Fertigung (Fab-1) und verkauft Systeme für den Betrieb beim Kunden sowie Cloud-Zugang. Sitz in Berkeley, Kalifornien.",
+      "quarter": "Q3 2026",
+      "reportDate": "2026-11-10",
+      "chips": [
+        {
+          "label": "Verfehlt",
+          "tone": "down"
+        },
+        {
+          "label": "Jahresziel ca. 20 Mio. $",
+          "tone": "neutral"
+        }
+      ],
+      "last": {
+        "revenue": {
+          "label": "Umsatz",
+          "value": "1,41 Mio. $",
+          "compare": "Konsens ca. 3,52 Mio. $ · Vorjahr 1,95 Mio. $",
+          "verdict": "miss"
+        },
+        "eps": {
+          "label": "Verlust je Aktie (bereinigt)",
+          "value": "−0,06 $",
+          "compare": "Konsens ca. −0,05 $ · GAAP −0,08 $",
+          "verdict": "miss"
+        }
+      },
+      "reaction": {
+        "pct": -2.43,
+        "label": "am 12.11. um 8:57 Uhr ET bei 10,84 $ (Benzinga)"
+      },
+      "outlook": {
+        "revenue": {
+          "label": "Umsatz 2026",
+          "value": "ca. 20 Mio. $",
+          "consensus": "setzt die Abnahme des C-DAC-Systems (Indien) in Q4 voraus"
+        },
+        "eps": {
+          "label": "Liquidität",
+          "value": "497,1 Mio. $",
+          "consensus": "schuldenfrei, Stand 30.9."
+        }
+      },
+      "nextReport": "nicht belegt (üblich: März)",
+      "history": [
+        {
+          "q": "Q3 2025",
+          "revenue": 1.95,
+          "eps": -0.62
+        },
+        {
+          "q": "Q3 2026",
+          "revenue": 1.41,
+          "eps": -0.08
+        }
+      ],
+      "historyUnit": "Mio. $",
+      "historyNote": "Gewinn je Aktie laut Bilanz (GAAP, verwässert). Q3 2025 durch Bewertung von Optionsscheinen verzerrt. Nach neun Monaten 10,9 Mio. $ Umsatz (Vorjahr 5,2 Mio. $).",
+      "performance": {
+        "ytd": -56.8,
+        "ytdNote": "laut 24/7 Wall St. am 2.12.2026 bei 9,57 $",
+        "consensus": "Ø-Kursziel 18,99 $ (1× Strong Buy, 8× Buy, 4× Hold; 24/7 Wall St., 2.12.)"
+      },
+      "pros": [
+        "Cepheus-1-108Q erreicht 99,5 % mittlere Zwei-Qubit-Genauigkeit, auf 50-Qubit-Teilen 99,7 %.",
+        "US-Handelsministerium gibt bis zu 100 Mio. $ aus dem CHIPS-Programm und erhält dafür eine Minderheitsbeteiligung.",
+        "497,1 Mio. $ Liquidität ohne Schulden.",
+        "Fahrplan: über 300 Qubits mit ca. 99,7 % bis Mitte 2028, rund 1.000 Qubits mit ca. 99,9 % in etwa drei Jahren."
+      ],
+      "cons": [
+        "Umsatz unter Vorjahr und weit unter den Erwartungen.",
+        "Operativer Verlust 33,2 Mio. $ im Quartal.",
+        "Jahresziel hängt an einem einzigen Kunden (C-DAC, Indien).",
+        "Firmenchef: Quantencomputing sei „noch sehr in der Forschungs- und Entwicklungsphase“."
+      ],
+      "sources": [
+        {
+          "name": "Rigetti Computing / SEC 8-K (10.11.)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001838359/000110465926125152/rgti-ex99d1.htm"
+        },
+        {
+          "name": "Benzinga (12.11.)",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63184851/quantum-stocks-slide-as-rigetti-d-wave-results-disappoint-nvidia-turmoil-overshadows-ionq"
+        },
+        {
+          "name": "24/7 Wall St. (2.12.)",
+          "url": "https://247wallst.com/investing/2026/12/02/rigetti-vs-d-wave-quantum-stocks-under-10-each-counting-on-one-big-delivery/"
+        },
+        {
+          "name": "DatacenterDynamics (13.11.)",
+          "url": "https://www.datacenterdynamics.com/en/news/quantum-earnings-q3-2026-d-wave-ionq-iqm-quantinuum-rigetti-and-xanadu-publish-third-quarter-results-alongside-newly-public-pasqal/"
+        }
+      ]
+    },
+    {
+      "name": "D-Wave Quantum",
+      "ticker": "QBTS",
+      "logo": {
+        "text": "DW",
+        "color": "#22D3EE"
+      },
+      "exchange": "USA",
+      "sector": "Quantencomputing (Annealing und Gate-Modell)",
+      "about": "Pionier des Quanten-Annealing (Advantage2 mit über 4.400 Qubits) und seit der Übernahme von Quantum Circuits (Januar 2026) auch Anbieter supraleitender Gate-Modell-Systeme. Sitz in Palo Alto, Kalifornien; nennt sich ersten kommerziellen Anbieter von Quantencomputern.",
+      "quarter": "Q3 2026",
+      "reportDate": "2026-11-10",
+      "chips": [
+        {
+          "label": "Umsatz über Erwartung",
+          "tone": "up"
+        },
+        {
+          "label": "Verlust höher als erwartet",
+          "tone": "down"
+        },
+        {
+          "label": "Erstes Gate-Modell verkauft",
+          "tone": "up"
+        }
+      ],
+      "last": {
+        "revenue": {
+          "label": "Umsatz",
+          "value": "4,51 Mio. $",
+          "compare": "Konsens ca. 4,33 Mio. $ · +21 % zum Vorjahr",
+          "verdict": "beat"
+        },
+        "eps": {
+          "label": "Verlust je Aktie (GAAP)",
+          "value": "−0,13 $",
+          "compare": "Konsens ca. −0,10 $ · Vorjahr −0,41 $",
+          "verdict": "miss"
+        }
+      },
+      "reaction": {
+        "pct": -3.99,
+        "label": "am 12.11. um 8:57 Uhr ET bei 10,23 $ (Benzinga)"
+      },
+      "outlook": {
+        "revenue": {
+          "label": "Auftragsbestand (RPO)",
+          "value": "38,3 Mio. $",
+          "consensus": "+1.221 % · rund 59 % in den nächsten 12 Monaten"
+        },
+        "eps": {
+          "label": "Liquidität",
+          "value": "503,4 Mio. $",
+          "consensus": "Stand 30.9. · keine Umsatzprognose"
+        }
+      },
+      "nextReport": "nicht belegt (üblich: März)",
+      "history": [
+        {
+          "q": "Q3 2025",
+          "revenue": 3.74,
+          "eps": -0.41
+        },
+        {
+          "q": "Q3 2026",
+          "revenue": 4.51,
+          "eps": -0.13
+        }
+      ],
+      "historyUnit": "Mio. $",
+      "historyNote": "Gewinn je Aktie laut Bilanz (GAAP). Buchungen nach neun Monaten 37,4 Mio. $ (+611 %).",
+      "performance": {
+        "ytd": -67.5,
+        "ytdNote": "laut 24/7 Wall St. am 2.12.2026 bei 8,51 $",
+        "consensus": "Ø-Kursziel 23,72 $ (1× Strong Buy, 14× Buy, 2× Hold; 24/7 Wall St., 2.12.)"
+      },
+      "pros": [
+        "16.12.: erster Kunde für ein Gate-Modell-System (17 Qubits, 15 Mio. $).",
+        "Über 100 Kunden, 48 % davon Unternehmen; NTT Docomo nutzt eine zweite Anwendung im Produktivbetrieb.",
+        "Bis zu 100 Mio. $ CHIPS-Förderung, Ziele: Annealer mit 100.000 Qubits und Gate-Modell mit 100 logischen Qubits.",
+        "Ein System für 20 Mio. $ an die Florida Atlantic University soll in Q4 ausgeliefert und verbucht werden (laut 24/7 Wall St.)."
+      ],
+      "cons": [
+        "Operativer Verlust 53,5 Mio. $ im Quartal, fast doppelt so hoch wie im Vorjahr.",
+        "Buchungen im dritten Quartal nur 1,9 Mio. $ (−19 %).",
+        "Keine Umsatzprognose.",
+        "Eine Anwaltskanzlei hat eine Sammelklage angekündigt."
+      ],
+      "sources": [
+        {
+          "name": "D-Wave Quantum / SEC 8-K (10.11.)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001907982/000190798226000180/qbts-20261110xexx991.htm"
+        },
+        {
+          "name": "Benzinga (12.11.)",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63184851/quantum-stocks-slide-as-rigetti-d-wave-results-disappoint-nvidia-turmoil-overshadows-ionq"
+        },
+        {
+          "name": "24/7 Wall St. (2.12.)",
+          "url": "https://247wallst.com/investing/2026/12/02/rigetti-vs-d-wave-quantum-stocks-under-10-each-counting-on-one-big-delivery/"
+        },
+        {
+          "name": "Investrade Market Review (16.12.)",
+          "url": "https://investrade.com/market-review-december-16-2026/"
+        }
+      ]
+    },
+    {
+      "type": "etf",
+      "name": "Xetra-Gold",
+      "ticker": "4GLD",
+      "logo": {
+        "text": "Au",
+        "color": "#CA8A04"
+      },
+      "exchange": "Xetra 4GLD",
+      "sector": "ETC · physisches Gold",
+      "isin": "DE000A0S9GB0",
+      "about": "Das älteste deutsche Gold-Wertpapier (seit 2007) der Deutsche Börse Commodities: Jeder Anteil verbrieft 1 Gramm Gold, das bei Clearstream in Frankfurt lagert. Steuerlich wie physisches Gold behandelt.",
+      "quarter": "Fondsdaten",
+      "reportDate": "2026-12-16",
+      "chips": [
+        {
+          "label": "ETC",
+          "tone": "neutral"
+        },
+        {
+          "label": "1 Anteil = 1 g Gold",
+          "tone": "neutral"
+        },
+        {
+          "label": "Auslieferung möglich",
+          "tone": "up"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Kosten",
+          "value": "ca. 0,3–0,36 % p. a.",
+          "note": "Verwahrentgelt, Angaben der Quellen schwanken"
+        },
+        {
+          "label": "Goldbestand",
+          "value": "ca. 172,8 t",
+          "note": "Ende 2025, rund 20,8 Mrd. €"
+        },
+        {
+          "label": "Auslieferung",
+          "value": "ab 1 g, gegen Gebühr",
+          "note": "z. B. 275 € bei 1 kg"
+        },
+        {
+          "label": "Steuer",
+          "value": "nach 12 Monaten steuerfrei",
+          "note": "laut BFH-Urteilen"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "Physisches Gold (Clearstream, Frankfurt)",
+          "weight": 100
+        }
+      ],
+      "holdingsNote": "Alternativen: EUWAX Gold II (DE000EWG2LD7) ohne laufende Gebühr, Auslieferung ab 100 g kostenlos, Lager bei Prosegur in Deutschland; iShares, Invesco und Amundi Physical Gold mit 0,12 % TER, aber ohne Steuerfreiheit nach einem Jahr.",
+      "performance": {
+        "ytd": -8.88,
+        "ytdNote": "laut finanzfluss (Datum der Werte nicht eindeutig); 5 Jahre +116,89 %",
+        "consensus": null
+      },
+      "pros": [
+        "Gewinne nach 12 Monaten Haltedauer steuerfrei, wie bei Barren.",
+        "Anspruch auf Auslieferung des Goldes.",
+        "Sehr groß und liquide, seit 2007 am Markt."
+      ],
+      "cons": [
+        "Laufende Verwahrkosten, anders als bei EUWAX Gold II.",
+        "Auslieferung kostet Gebühren.",
+        "Gold fiel am 16.12. mit dem starken Dollar und den Zinssorgen; 2026 bisher im Minus."
+      ],
+      "sources": [
+        {
+          "name": "extraETF: Xetra-Gold vs. Euwax Gold",
+          "url": "https://extraetf.com/de/wissen/xetra-gold-vs-euwax-gold"
+        },
+        {
+          "name": "etf.capital: Xetra-Gold oder Euwax Gold II",
+          "url": "https://etf.capital/xetra-gold-oder-euwax/"
+        },
+        {
+          "name": "finanzfluss (Gold-ETFs)",
+          "url": "https://www.finanzfluss.de/etf/thema/gold/"
+        }
+      ]
+    },
+    {
+      "type": "etf",
+      "name": "WisdomTree Physical Silver",
+      "ticker": "VZLC",
+      "logo": {
+        "text": "Ag",
+        "color": "#94A3B8"
+      },
+      "exchange": "Xetra VZLC",
+      "sector": "ETC · physisches Silber",
+      "isin": "JE00B1VS3333",
+      "about": "Börsengehandeltes Wertpapier (ETC), das mit physischem Silber besichert ist und den Silberpreis abbildet. Rechtlich eine Schuldverschreibung des Emittenten aus Jersey; Fondswährung US-Dollar, Handel an der Xetra in Euro.",
+      "quarter": "Fondsdaten",
+      "reportDate": "2026-12-16",
+      "chips": [
+        {
+          "label": "ETC",
+          "tone": "neutral"
+        },
+        {
+          "label": "Physisch besichert",
+          "tone": "neutral"
+        },
+        {
+          "label": "Kein Währungsschutz",
+          "tone": "neutral"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Laufende Kosten (TER)",
+          "value": "0,49 % p. a."
+        },
+        {
+          "label": "Volumen",
+          "value": "ca. 1,86 Mrd. €",
+          "note": "justETF, Dezember 2026"
+        },
+        {
+          "label": "Aufgelegt",
+          "value": "24.04.2007"
+        },
+        {
+          "label": "Sitz",
+          "value": "Jersey"
+        },
+        {
+          "label": "Teilfreistellung",
+          "value": "keine"
+        },
+        {
+          "label": "3 Jahre",
+          "value": "+86,68 %",
+          "note": "finanzfluss, bis 11.12.2026"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "Physisches Silber",
+          "weight": 100
+        }
+      ],
+      "holdingsNote": "Verwahrstelle laut justETF HSBC Bank plc (finanzfluss nennt HSBC Bank USA); Lagerort nicht angegeben. Günstigere Alternativen: iShares Physical Silver (IE00B4NCWG09) mit 0,20 %, Invesco und WisdomTree Core Physical Silver mit 0,19 %.",
+      "performance": {
+        "ytd": -35.05,
+        "ytdNote": "laut justETF, laufendes Jahr (Stand Dezember 2026, Tag nicht angegeben); finanzfluss: 1 Jahr −25,96 % bis 11.12.2026",
+        "consensus": null
+      },
+      "pros": [
+        "Echtes Silber als Sicherheit statt Terminkontrakten.",
+        "Seit 2007 am Markt, mit rund 1,9 Mrd. € groß und liquide.",
+        "Über drei Jahre trotz des Rückgangs 2026 deutlich im Plus."
+      ],
+      "cons": [
+        "Mit 0,49 % teurer als vergleichbare Silber-ETCs (0,19–0,20 %).",
+        "Silber schwankt stark: 2026 rund ein Drittel im Minus.",
+        "Kein Schutz gegen Dollar-Schwankungen; Silber-ETCs haben laut Quellen keine Teilfreistellung."
+      ],
+      "sources": [
+        {
+          "name": "justETF",
+          "url": "https://www.justetf.com/at/etf-profile.html?isin=JE00B1VS3333"
+        },
+        {
+          "name": "finanzfluss (Silber-ETC)",
+          "url": "https://www.finanzfluss.de/informer/etf/je00b1vs3333/"
+        }
+      ]
     }
   ],
   "quotes": {
@@ -2707,7 +3260,7 @@
       "currency": "EUR",
       "changePct": -0.15,
       "period": "Schluss 16.12. 17:36 Uhr",
-      "note": "Vanguard FTSE All-World (VWCE), Marktpreis vom 4.12.",
+      "note": "Über 3.500 Aktien aus Industrie- und Schwellenländern (Vanguard, Xetra VWCE).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/VWCE.DE"
@@ -2720,7 +3273,7 @@
       "currency": "EUR",
       "changePct": -0.23,
       "period": "Schluss 16.12. 17:36 Uhr",
-      "note": "iShares Core MSCI World (IWDA/EUNL), Schlusskurs Amsterdam vom 4.12.",
+      "note": "Rund 1.300 Unternehmen aus 23 Industrieländern (iShares, Xetra EUNL).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/EUNL.DE"
@@ -2733,7 +3286,7 @@
       "currency": "EUR",
       "changePct": -0.05,
       "period": "Schluss 16.12. 17:35 Uhr",
-      "note": "ETF-Kurs nicht gefunden; Wert ist der S&P-500-Index (Schluss 15.12.: 6.893,46 Punkte, −1,30 %).",
+      "note": "Die 500 größten US-Unternehmen, thesaurierend (iShares, Xetra SXR8).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/SXR8.DE"
@@ -2746,7 +3299,7 @@
       "currency": "GBP",
       "changePct": -0.09,
       "period": "Schluss 16.12. 17:35 Uhr",
-      "note": "Kein aktueller Kurs in den Quellen gefunden; breite Welt-ETFs gaben am 4.12. rund 1 % nach (VWCE −1,07 %).",
+      "note": "Welt-ETF inklusive kleiner Unternehmen; der Kurs kommt derzeit aus der Londoner Notierung in Pfund.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/VALL.L"
@@ -2759,7 +3312,7 @@
       "currency": "EUR",
       "changePct": 0.09,
       "period": "Schluss 16.12. 17:36 Uhr",
-      "note": "ETF-Kurs fehlt; der Nasdaq Composite schloss am 15.12. bei −0,87 % (Vista).",
+      "note": "Die 100 größten Nicht-Finanzwerte der Nasdaq, thesaurierend (iShares, Xetra SXRV).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/SXRV.DE"
@@ -2772,7 +3325,7 @@
       "currency": "USD",
       "changePct": 3.41,
       "period": "live 16.12. 22:00 Uhr",
-      "note": "Neues 52-Wochen-Tief (119,13 $); Jensen Huang wird am 17.12. im Senat befragt.",
+      "note": "Erholt sich mit der Chip-Rally; laut Finanzminister Bessent dürfen Nvidia-Chips bis einschließlich H200 nach China.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/NVDA"
@@ -2798,7 +3351,7 @@
       "currency": "EUR",
       "changePct": -5.21,
       "period": "Schluss 16.12. 17:39 Uhr",
-      "note": "DAX-Spitzenreiter; Morgan Stanley bleibt optimistisch zur Rüstungsnachfrage. Kurs nicht belegt.",
+      "note": "Größter DAX-Verlierer am 16.12.; laut Citigroup zweifeln Anleger an den gekappten Zielen für 2030.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/RHM.DE"
@@ -2811,7 +3364,7 @@
       "currency": "USD",
       "changePct": -0.34,
       "period": "live 16.12. 22:00 Uhr",
-      "note": "Im Minus am Dienstag laut Zwischenstand; kein Schlusskurs belegt.",
+      "note": "Vergibt einen Speicherauftrag über 8,5 Mrd. $ an Micron; Aktie am 16.12. leicht im Minus.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/AAPL"
@@ -2876,7 +3429,7 @@
       "currency": "USD",
       "changePct": -3.44,
       "period": "Schluss 16.12. 17:26 Uhr",
-      "note": "Silber-Spot (März-Kontrakt) 43,68 $ je Unze; ETC-Kurs nicht gefunden.",
+      "note": "Physisch besichertes Silber-ETC (TER 0,49 % p. a.); Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/PHAG.L"
@@ -2993,7 +3546,7 @@
       "currency": "USD",
       "changePct": 9.3,
       "period": "live 16.12. 22:00 Uhr",
-      "note": "Tagesveränderung am 11.12. nicht gefunden.",
+      "note": "Einer der stärksten Werte der Chip-Rally am 16.12.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/AMD"
@@ -3045,7 +3598,7 @@
       "currency": "USD",
       "changePct": 7.87,
       "period": "live 16.12. 22:00 Uhr",
-      "note": "Vor den Zahlen am 17.12. nach US-Börsenschluss im Minus; Speicherchip-Knappheit stützt die Preise (Vista).",
+      "note": "Speicherauftrag von Apple über 8,5 Mrd. $; Quartalszahlen am 17.12. nach US-Schluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/MU"
@@ -3058,7 +3611,7 @@
       "currency": "USD",
       "changePct": 3.79,
       "period": "live 16.12. 22:03 Uhr",
-      "note": "Quartalszahlen über den Erwartungen: Umsatz 22,09 Mrd. $ (+38 %); Aktie schloss +9,89 %.",
+      "note": "Nach starken Quartalszahlen (Umsatz +38 %) am 15.12. kräftig gestiegen.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/ORCL"
@@ -3071,7 +3624,7 @@
       "currency": "USD",
       "changePct": 0.71,
       "period": "live 16.12. 22:00 Uhr",
-      "note": "Quantencomputer mit gefangenen Ionen; 36-Qubit-Forte-Enterprise simulierte im Oktober Magnetismus (Preprint).",
+      "note": "Q3-Umsatz 173,8 Mio. $ (+336 %), Jahresprognose 505–515 Mio. $; Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/IONQ"
@@ -3084,7 +3637,7 @@
       "currency": "USD",
       "changePct": -2.53,
       "period": "live 16.12. 22:00 Uhr",
-      "note": "Supraleitende Quantenchips; Kurs kommt stündlich automatisch.",
+      "note": "Q3-Umsatz deutlich unter Erwartung; das Jahresziel hängt an der Abnahme eines Systems in Indien. Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/RGTI"
@@ -3097,7 +3650,7 @@
       "currency": "USD",
       "changePct": -0.91,
       "period": "live 16.12. 22:00 Uhr",
-      "note": "Quanten-Annealing; Kurs kommt stündlich automatisch.",
+      "note": "Erster Kunde für ein Gate-Modell-System: 17 Qubits für 15 Mio. $ (16.12.); Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/QBTS"
@@ -3143,6 +3696,19 @@
       },
       "name": "SoftBank Group (kauft ABB Robotics)",
       "theme": "Humanoide Robotik"
+    },
+    "GOLD": {
+      "price": null,
+      "currency": "EUR",
+      "changePct": null,
+      "period": null,
+      "note": "1 Anteil = 1 g physisches Gold, verwahrt bei Clearstream in Frankfurt; Gewinne nach 12 Monaten steuerfrei.",
+      "source": {
+        "name": "extraETF: Xetra-Gold vs. Euwax Gold",
+        "url": "https://extraetf.com/de/wissen/xetra-gold-vs-euwax-gold"
+      },
+      "name": "Xetra-Gold (physisches Gold)",
+      "theme": "Edelmetalle"
     }
   },
   "dossiers": [
@@ -3196,10 +3762,42 @@
     },
     {
       "topic": "Quanten",
-      "title": "Quantencomputing: Durchbrüche 2026",
+      "title": "Quantencomputing: Durchbrüche und Branche 2026",
       "updated": "2026-12-16",
       "summary": "Die wichtigsten Forschungsschritte des Jahres; börsennotierte Werte im Depot-Reiter unter „Quanten“.",
       "items": [
+        {
+          "date": "2026-12-16",
+          "text": "D-Wave verkauft sein erstes Gate-Modell-System: 17 Qubits für 15 Mio. $.",
+          "source": {
+            "name": "Investrade Market Review (16.12.)",
+            "url": "https://investrade.com/market-review-december-16-2026/"
+          }
+        },
+        {
+          "date": "2026-11-13",
+          "text": "Quartalszahlen der Branche (Q3): IonQ 173,8 Mio. $ Umsatz (+336 %), Quantinuum 9,1 Mio. $ (+233 %, 1,94 Mrd. $ Liquidität, seit Juni an der Börse), IQM 8,9 Mio. € (+51 %, Auftragsbestand 102,5 Mio. €), D-Wave 4,5 Mio. $, Pasqal 3,3 Mio. € (seit 28. August an der Nasdaq), Rigetti 1,4 Mio. $, Xanadu 1,3 Mio. $.",
+          "source": {
+            "name": "DatacenterDynamics (13.11.)",
+            "url": "https://www.datacenterdynamics.com/en/news/quantum-earnings-q3-2026-d-wave-ionq-iqm-quantinuum-rigetti-and-xanadu-publish-third-quarter-results-alongside-newly-public-pasqal/"
+          }
+        },
+        {
+          "date": "2026-11-13",
+          "text": "Fahrpläne: IQM hat erste 150-Qubit-Systeme beim Kunden und will 2027 Fehlerkorrektur zeigen; Quantinuum bringt Helios 2027 nach Singapur; Xanadu (photonisch) baut mit ASML und GlobalFoundries.",
+          "source": {
+            "name": "DatacenterDynamics (13.11.)",
+            "url": "https://www.datacenterdynamics.com/en/news/quantum-earnings-q3-2026-d-wave-ionq-iqm-quantinuum-rigetti-and-xanadu-publish-third-quarter-results-alongside-newly-public-pasqal/"
+          }
+        },
+        {
+          "date": "2026-11-10",
+          "text": "Rigetti: Cepheus-1-108Q mit 99,5 % Zwei-Qubit-Genauigkeit, Ziel 300+ Qubits bis Mitte 2028. Rigetti und D-Wave erhalten je bis zu 100 Mio. $ CHIPS-Förderung vom US-Handelsministerium.",
+          "source": {
+            "name": "Rigetti Computing / SEC 8-K (10.11.)",
+            "url": "https://www.sec.gov/Archives/edgar/data/0001838359/000110465926125152/rgti-ex99d1.htm"
+          }
+        },
         {
           "date": "2026-12-02",
           "text": "Quantinuum: Helios-Prozessor (98 Qubits) rechnet fehlertolerant zusammen mit einer Nvidia-GPU; 8 logische Qubits aus 30 physischen.",

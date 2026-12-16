@@ -20,7 +20,8 @@ Die Datei wird von einer privaten Expo-App gelesen. Format genau beibehalten (si
 
 ## Felder, die jeden Tag aktualisiert werden
 - `generatedAt`, `marketDate` (ISO), `marketDateLabel` (z. B. „Montag, 7. Dezember 2026“)
-- `summary`: Schlagzeile + 3–4 Kernpunkte
+- `summary`: Schlagzeile + 6–8 Kernpunkte (je 1–3 Sätze): Europa, Einzelwerte Europa, USA, Einzelwerte USA, Konjunkturdaten, Zinsen/Dollar/Rohstoffe, Quanten/Robotik, Ausblick auf die nächsten Tage
+- Basis-Infos: `about` (und `chart` = Name der passenden Chart-Serie) bei `indices`, `tiles`, `etfs` und `crypto` sind feste Erklärtexte für die antippbaren Infoblätter; nur ergänzen, wenn neue Einträge dazukommen
 - `tiles`: DAX, Euro Stoxx 50, S&P 500, Nasdaq, MSCI World (ETF IWDA, ISIN IE00B4L5Y983), FTSE All-World (ETF VWCE, IE00BK5BQT80), Bitcoin, Solana, XRP
 - `indices`: DAX, MDAX, Euro Stoxx 50, FTSE 100, S&P 500, Nasdaq Composite, Dow Jones, Nikkei 225
 - `movers.gainers` / `movers.losers`: zusammen mindestens 5–8 große Bewegungen aus DAX/Europa und USA, mit Grund

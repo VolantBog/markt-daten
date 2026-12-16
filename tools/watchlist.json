@@ -1,43 +1,191 @@
 {
   "_info": "Konfiguration für tools/live_update.py. symbol = Yahoo-Finance-Kürzel; isin = wird automatisch in ein Kürzel aufgelöst, wenn symbol fehlt. Neue Werte einfach hier ergänzen.",
   "quotes": {
-    "FTSEAW":   {"name": "Vanguard FTSE All-World (Acc)", "symbol": "VWCE.DE", "isin": "IE00BK5BQT80", "theme": "Depot"},
-    "MSCIWORLD":{"name": "iShares Core MSCI World (Acc)", "symbol": "EUNL.DE", "isin": "IE00B4L5Y983", "theme": "Depot"},
-    "SP500":    {"name": "iShares Core S&P 500 (Acc)", "symbol": "SXR8.DE", "isin": "IE00B5BMR087", "theme": "Depot"},
-    "FTSEGAC":  {"name": "Vanguard FTSE Global All Cap (Acc)", "isin": "IE000VAHT5T0", "theme": "Depot"},
-    "NDX":      {"name": "iShares Nasdaq 100 (Acc)", "symbol": "SXRV.DE", "isin": "IE00B53SZB19", "theme": "Depot"},
-    "NVDA":     {"name": "Nvidia", "symbol": "NVDA", "theme": "Depot"},
-    "FITGROUP": {"name": "Fit Group AG", "isin": "DE000A426PD9", "theme": "Depot"},
-    "RHM":      {"name": "Rheinmetall", "symbol": "RHM.DE", "theme": "Depot"},
-    "AAPL":     {"name": "Apple", "symbol": "AAPL", "theme": "Depot"},
-    "PLTR":     {"name": "Palantir", "symbol": "PLTR", "theme": "Depot"},
-    "DRO":      {"name": "DroneShield", "symbol": "DRO.AX", "theme": "Depot"},
-    "SPACEX":   {"name": "SpaceX", "symbol": "SPCX", "isin": "US84615Q1031", "theme": "Depot"},
-    "SMCI":     {"name": "Super Micro Computer", "symbol": "SMCI", "theme": "Depot"},
-    "SILVER":   {"name": "WisdomTree Physical Silver", "isin": "JE00B1VS3333", "theme": "Depot"},
-    "BTC":      {"name": "Bitcoin", "symbol": "BTC-USD", "theme": "Depot", "crypto": true},
-    "XRP":      {"name": "XRP", "symbol": "XRP-USD", "theme": "Depot", "crypto": true},
-    "SOL":      {"name": "Solana", "symbol": "SOL-USD", "theme": "Depot", "crypto": true},
-
-    "MSFT":  {"name": "Microsoft", "symbol": "MSFT", "theme": "Große Werte"},
-    "AMZN":  {"name": "Amazon", "symbol": "AMZN", "theme": "Große Werte"},
-    "GOOGL": {"name": "Alphabet", "symbol": "GOOGL", "theme": "Große Werte"},
-    "META":  {"name": "Meta", "symbol": "META", "theme": "Große Werte"},
-    "TSLA":  {"name": "Tesla (auch Optimus-Humanoid)", "symbol": "TSLA", "theme": "Große Werte"},
-    "AVGO":  {"name": "Broadcom", "symbol": "AVGO", "theme": "Große Werte"},
-    "AMD":   {"name": "AMD", "symbol": "AMD", "theme": "Große Werte"},
-    "MU":    {"name": "Micron", "symbol": "MU", "theme": "Große Werte"},
-    "ORCL":  {"name": "Oracle", "symbol": "ORCL", "theme": "Große Werte"},
-    "SAP":   {"name": "SAP", "symbol": "SAP.DE", "theme": "Große Werte"},
-    "SIE":   {"name": "Siemens", "symbol": "SIE.DE", "theme": "Große Werte"},
-
-    "IONQ":  {"name": "IonQ", "symbol": "IONQ", "theme": "Quanten"},
-    "RGTI":  {"name": "Rigetti Computing", "symbol": "RGTI", "theme": "Quanten"},
-    "QBTS":  {"name": "D-Wave Quantum", "symbol": "QBTS", "theme": "Quanten"},
-    "IBM":   {"name": "IBM", "symbol": "IBM", "theme": "Quanten"},
-
-    "UBTECH":   {"name": "UBTech Robotics (Humanoide)", "symbol": "9880.HK", "theme": "Humanoide Robotik"},
-    "SOFTBANK": {"name": "SoftBank Group (kauft ABB Robotics)", "symbol": "9984.T", "theme": "Humanoide Robotik"}
+    "FTSEAW": {
+      "name": "Vanguard FTSE All-World (Acc)",
+      "symbol": "VWCE.DE",
+      "isin": "IE00BK5BQT80",
+      "theme": "Depot"
+    },
+    "MSCIWORLD": {
+      "name": "iShares Core MSCI World (Acc)",
+      "symbol": "EUNL.DE",
+      "isin": "IE00B4L5Y983",
+      "theme": "Depot"
+    },
+    "SP500": {
+      "name": "iShares Core S&P 500 (Acc)",
+      "symbol": "SXR8.DE",
+      "isin": "IE00B5BMR087",
+      "theme": "Depot"
+    },
+    "FTSEGAC": {
+      "name": "Vanguard FTSE Global All Cap (Acc)",
+      "isin": "IE000VAHT5T0",
+      "theme": "Depot"
+    },
+    "NDX": {
+      "name": "iShares Nasdaq 100 (Acc)",
+      "symbol": "SXRV.DE",
+      "isin": "IE00B53SZB19",
+      "theme": "Depot"
+    },
+    "NVDA": {
+      "name": "Nvidia",
+      "symbol": "NVDA",
+      "theme": "Depot"
+    },
+    "FITGROUP": {
+      "name": "Fit Group AG",
+      "isin": "DE000A426PD9",
+      "theme": "Depot"
+    },
+    "RHM": {
+      "name": "Rheinmetall",
+      "symbol": "RHM.DE",
+      "theme": "Depot"
+    },
+    "AAPL": {
+      "name": "Apple",
+      "symbol": "AAPL",
+      "theme": "Depot"
+    },
+    "PLTR": {
+      "name": "Palantir",
+      "symbol": "PLTR",
+      "theme": "Depot"
+    },
+    "DRO": {
+      "name": "DroneShield",
+      "symbol": "DRO.AX",
+      "theme": "Depot"
+    },
+    "SPACEX": {
+      "name": "SpaceX",
+      "symbol": "SPCX",
+      "isin": "US84615Q1031",
+      "theme": "Depot"
+    },
+    "SMCI": {
+      "name": "Super Micro Computer",
+      "symbol": "SMCI",
+      "theme": "Depot"
+    },
+    "SILVER": {
+      "name": "WisdomTree Physical Silver",
+      "symbol": "VZLC.DE",
+      "isin": "JE00B1VS3333",
+      "theme": "Depot"
+    },
+    "GOLD": {
+      "name": "Xetra-Gold (physisches Gold)",
+      "symbol": "4GLD.DE",
+      "isin": "DE000A0S9GB0",
+      "theme": "Edelmetalle"
+    },
+    "BTC": {
+      "name": "Bitcoin",
+      "symbol": "BTC-USD",
+      "theme": "Depot",
+      "crypto": true
+    },
+    "XRP": {
+      "name": "XRP",
+      "symbol": "XRP-USD",
+      "theme": "Depot",
+      "crypto": true
+    },
+    "SOL": {
+      "name": "Solana",
+      "symbol": "SOL-USD",
+      "theme": "Depot",
+      "crypto": true
+    },
+    "MSFT": {
+      "name": "Microsoft",
+      "symbol": "MSFT",
+      "theme": "Große Werte"
+    },
+    "AMZN": {
+      "name": "Amazon",
+      "symbol": "AMZN",
+      "theme": "Große Werte"
+    },
+    "GOOGL": {
+      "name": "Alphabet",
+      "symbol": "GOOGL",
+      "theme": "Große Werte"
+    },
+    "META": {
+      "name": "Meta",
+      "symbol": "META",
+      "theme": "Große Werte"
+    },
+    "TSLA": {
+      "name": "Tesla (auch Optimus-Humanoid)",
+      "symbol": "TSLA",
+      "theme": "Große Werte"
+    },
+    "AVGO": {
+      "name": "Broadcom",
+      "symbol": "AVGO",
+      "theme": "Große Werte"
+    },
+    "AMD": {
+      "name": "AMD",
+      "symbol": "AMD",
+      "theme": "Große Werte"
+    },
+    "MU": {
+      "name": "Micron",
+      "symbol": "MU",
+      "theme": "Große Werte"
+    },
+    "ORCL": {
+      "name": "Oracle",
+      "symbol": "ORCL",
+      "theme": "Große Werte"
+    },
+    "SAP": {
+      "name": "SAP",
+      "symbol": "SAP.DE",
+      "theme": "Große Werte"
+    },
+    "SIE": {
+      "name": "Siemens",
+      "symbol": "SIE.DE",
+      "theme": "Große Werte"
+    },
+    "IONQ": {
+      "name": "IonQ",
+      "symbol": "IONQ",
+      "theme": "Quanten"
+    },
+    "RGTI": {
+      "name": "Rigetti Computing",
+      "symbol": "RGTI",
+      "theme": "Quanten"
+    },
+    "QBTS": {
+      "name": "D-Wave Quantum",
+      "symbol": "QBTS",
+      "theme": "Quanten"
+    },
+    "IBM": {
+      "name": "IBM",
+      "symbol": "IBM",
+      "theme": "Quanten"
+    },
+    "UBTECH": {
+      "name": "UBTech Robotics (Humanoide)",
+      "symbol": "9880.HK",
+      "theme": "Humanoide Robotik"
+    },
+    "SOFTBANK": {
+      "name": "SoftBank Group (kauft ABB Robotics)",
+      "symbol": "9984.T",
+      "theme": "Humanoide Robotik"
+    }
   },
   "indices": {
     "DAX": "^GDAXI",
@@ -49,28 +197,163 @@
     "Dow Jones": "^DJI",
     "Nikkei 225": "^N225"
   },
-  "crypto": {"BTC": "BTC-USD", "ETH": "ETH-USD", "SOL": "SOL-USD", "XRP": "XRP-USD"},
-  "etfs": {"IWDA / EUNL": "MSCIWORLD", "VWCE": "FTSEAW"},
+  "crypto": {
+    "BTC": "BTC-USD",
+    "ETH": "ETH-USD",
+    "SOL": "SOL-USD",
+    "XRP": "XRP-USD"
+  },
+  "etfs": {
+    "IWDA / EUNL": "MSCIWORLD",
+    "VWCE": "FTSEAW",
+    "SXR8": "SP500",
+    "SXRV": "NDX",
+    "VZLC": "SILVER",
+    "4GLD": "GOLD"
+  },
   "tiles": {
-    "DAX": {"index": "DAX"},
-    "Euro Stoxx 50": {"index": "Euro Stoxx 50"},
-    "S&P 500": {"index": "S&P 500"},
-    "Nasdaq": {"index": "Nasdaq Composite"},
-    "MSCI World": {"quote": "MSCIWORLD"},
-    "FTSE All-World": {"quote": "FTSEAW"},
-    "Bitcoin": {"quote": "BTC"},
-    "Solana": {"quote": "SOL"},
-    "XRP": {"quote": "XRP"}
+    "DAX": {
+      "index": "DAX"
+    },
+    "Euro Stoxx 50": {
+      "index": "Euro Stoxx 50"
+    },
+    "S&P 500": {
+      "index": "S&P 500"
+    },
+    "Nasdaq": {
+      "index": "Nasdaq Composite"
+    },
+    "MSCI World": {
+      "quote": "MSCIWORLD"
+    },
+    "FTSE All-World": {
+      "quote": "FTSEAW"
+    },
+    "Bitcoin": {
+      "quote": "BTC"
+    },
+    "Solana": {
+      "quote": "SOL"
+    },
+    "XRP": {
+      "quote": "XRP"
+    },
+    "Gold": {
+      "quote": "GOLD"
+    },
+    "Silber": {
+      "quote": "SILVER"
+    }
   },
   "charts": [
-    {"name": "DAX", "symbol": "^GDAXI", "kind": "index", "unit": "Pkt."},
-    {"name": "Nasdaq Composite", "symbol": "^IXIC", "kind": "index", "unit": "Pkt."},
-    {"name": "S&P 500", "symbol": "^GSPC", "kind": "index", "unit": "Pkt."},
-    {"name": "MSCI World (EUNL)", "symbol": "EUNL.DE", "kind": "msci", "unit": "€"},
-    {"name": "Bitcoin", "symbol": "BTC-USD", "kind": "crypto", "unit": "$"},
-    {"name": "Nvidia", "symbol": "NVDA", "kind": "stock", "unit": "$"},
-    {"name": "Rheinmetall", "symbol": "RHM.DE", "kind": "stock", "unit": "€"},
-    {"name": "IonQ", "symbol": "IONQ", "kind": "stock", "unit": "$"},
-    {"name": "UBTech Robotics", "symbol": "9880.HK", "kind": "stock", "unit": "HK$"}
+    {
+      "name": "DAX",
+      "symbol": "^GDAXI",
+      "kind": "index",
+      "unit": "Pkt."
+    },
+    {
+      "name": "Nasdaq Composite",
+      "symbol": "^IXIC",
+      "kind": "index",
+      "unit": "Pkt."
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "kind": "index",
+      "unit": "Pkt."
+    },
+    {
+      "name": "MSCI World (EUNL)",
+      "symbol": "EUNL.DE",
+      "kind": "msci",
+      "unit": "€"
+    },
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC-USD",
+      "kind": "crypto",
+      "unit": "$"
+    },
+    {
+      "name": "Nvidia",
+      "symbol": "NVDA",
+      "kind": "stock",
+      "unit": "$"
+    },
+    {
+      "name": "Rheinmetall",
+      "symbol": "RHM.DE",
+      "kind": "stock",
+      "unit": "€"
+    },
+    {
+      "name": "IonQ",
+      "symbol": "IONQ",
+      "kind": "stock",
+      "unit": "$"
+    },
+    {
+      "name": "UBTech Robotics",
+      "symbol": "9880.HK",
+      "kind": "stock",
+      "unit": "HK$"
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "symbol": "^STOXX50E",
+      "kind": "index",
+      "unit": "Pkt."
+    },
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "kind": "index",
+      "unit": "Pkt."
+    },
+    {
+      "name": "FTSE All-World (VWCE)",
+      "symbol": "VWCE.DE",
+      "kind": "ftse",
+      "unit": "€"
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL-USD",
+      "kind": "crypto",
+      "unit": "$"
+    },
+    {
+      "name": "XRP",
+      "symbol": "XRP-USD",
+      "kind": "crypto",
+      "unit": "$"
+    },
+    {
+      "name": "Gold (Xetra-Gold)",
+      "symbol": "4GLD.DE",
+      "kind": "metal",
+      "unit": "€"
+    },
+    {
+      "name": "Silber (WisdomTree)",
+      "symbol": "VZLC.DE",
+      "kind": "metal",
+      "unit": "€"
+    },
+    {
+      "name": "Rigetti",
+      "symbol": "RGTI",
+      "kind": "stock",
+      "unit": "$"
+    },
+    {
+      "name": "D-Wave",
+      "symbol": "QBTS",
+      "kind": "stock",
+      "unit": "$"
+    }
   ]
 }
