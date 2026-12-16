@@ -77,9 +77,17 @@ def chart(symbol):
         "currency": meta.get("currency"),
         "changePct": chg,
         "time": mtime,
-        "state": meta.get("marketState"),
+        "state": _state(meta),
         "points": [[d, round(v, 4 if v < 10 else 2)] for d, v in bars][-30:],
     }
+
+
+def _state(meta):
+    reg = (meta.get("currentTradingPeriod") or {}).get("regular") or {}
+    now = time.time()
+    if reg.get("start") and reg.get("end"):
+        return "REGULAR" if reg["start"] <= now <= reg["end"] else "CLOSED"
+    return meta.get("marketState")
 
 
 def period_label(info, crypto=False):
@@ -178,7 +186,7 @@ def main(dry=False):
             t.update(value=i["value"], changePct=i["changePct"], period=i["period"])
         elif "quote" in m and m["quote"] in q_info:
             i = q_info[m["quote"]]
-            t.update(value=i["price"], changePct=i["changePct"], period=quotes[m["quote"]]["period"])
+            t.update(value=i["price"], currency=i["currency"], changePct=i["changePct"], period=quotes[m["quote"]]["period"])
 
     # Charts: Serien aus Tagesschlüssen neu aufbauen (max. 30 Punkte)
     charts = {c["name"]: c for c in data.get("charts", [])}

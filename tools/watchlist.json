@@ -73,7 +73,7 @@
     },
     "SILVER": {
       "name": "WisdomTree Physical Silver",
-      "symbol": "VZLC.DE",
+      "symbol": "PHAG.L",
       "isin": "JE00B1VS3333",
       "theme": "Depot"
     },
@@ -208,8 +208,8 @@
     "VWCE": "FTSEAW",
     "SXR8": "SP500",
     "SXRV": "NDX",
-    "VZLC": "SILVER",
-    "4GLD": "GOLD"
+    "4GLD": "GOLD",
+    "VZLC / PHAG": "SILVER"
   },
   "tiles": {
     "DAX": {
@@ -339,9 +339,9 @@
     },
     {
       "name": "Silber (WisdomTree)",
-      "symbol": "VZLC.DE",
+      "symbol": "PHAG.L",
       "kind": "metal",
-      "unit": "€"
+      "unit": "$"
     },
     {
       "name": "Rigetti",
