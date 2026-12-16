@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-16T22:56:35+01:00",
+  "generatedAt": "2026-12-16T23:11:31+01:00",
   "marketDate": "2026-12-16",
   "marketDateLabel": "Mittwoch, 16. Dezember 2026",
   "summary": {
@@ -89,7 +89,7 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EIXIC"
       },
-      "period": "live 16.12. 22:56 Uhr",
+      "period": "live 16.12. 23:11 Uhr",
       "about": "Alle über 3.000 an der Nasdaq notierten Aktien, sehr technologielastig (Apple, Microsoft, Nvidia, Amazon). Reagiert besonders stark auf Zinsen und KI-Stimmung.",
       "chart": "Nasdaq Composite"
     },
@@ -306,12 +306,12 @@
       "note": "Die 500 größten US-Unternehmen, thesaurierend.",
       "about": "Die 500 größten US-Unternehmen, gewichtet nach Börsenwert. Er steht für rund 80 % des US-Aktienmarkts und ist Basis vieler ETFs; Technologie hat das größte Gewicht.",
       "chart": "S&P 500",
-      "price": null,
+      "price": 699.12,
       "currency": "EUR",
-      "changePct": null,
+      "changePct": -0.05,
       "source": {
-        "name": "Yahoo Finance (automatisch, ab nächstem Lauf)",
-        "url": "https://finance.yahoo.com/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SXR8.DE"
       }
     },
     {
@@ -322,12 +322,12 @@
       "note": "Die 100 größten Nicht-Finanzwerte der Nasdaq, sehr techlastig.",
       "about": "Bildet den Nasdaq 100 ab: die 100 größten Nicht-Finanzunternehmen der Nasdaq, angeführt von Nvidia, Apple, Microsoft und Amazon.",
       "chart": "Nasdaq Composite",
-      "price": null,
+      "price": 1393.0,
       "currency": "EUR",
-      "changePct": null,
+      "changePct": 0.09,
       "source": {
-        "name": "Yahoo Finance (automatisch, ab nächstem Lauf)",
-        "url": "https://finance.yahoo.com/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SXRV.DE"
       }
     },
     {
@@ -338,12 +338,12 @@
       "note": "1 Anteil = 1 g physisches Gold; Gewinne nach 12 Monaten steuerfrei.",
       "about": "Xetra-Gold: Jeder Anteil verbrieft 1 Gramm physisches Gold, verwahrt bei Clearstream in Frankfurt. Kurse in Euro je Gramm.",
       "chart": "Gold (Xetra-Gold)",
-      "price": null,
+      "price": 108.88,
       "currency": "EUR",
-      "changePct": null,
+      "changePct": -1.5,
       "source": {
-        "name": "Yahoo Finance (automatisch, ab nächstem Lauf)",
-        "url": "https://finance.yahoo.com/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/4GLD.DE"
       }
     },
     {
@@ -354,12 +354,12 @@
       "note": "Physisch besichertes Silber-ETC, TER 0,49 % p. a.",
       "about": "WisdomTree Physical Silver (VZLC): mit physischem Silber besichertes ETC, Kurs in Euro an der Xetra.",
       "chart": "Silber (WisdomTree)",
-      "price": null,
-      "currency": "EUR",
-      "changePct": null,
+      "price": 37.62,
+      "currency": "USD",
+      "changePct": -3.44,
       "source": {
-        "name": "Yahoo Finance (automatisch, ab nächstem Lauf)",
-        "url": "https://finance.yahoo.com/"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/PHAG.L"
       }
     }
   ],
@@ -367,10 +367,10 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 43969.27,
+      "price": 43927.91,
       "currency": "USD",
-      "changePct": -0.6,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.69,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Sorgen vor weiteren Zinserhöhungen belasten; Strategy hält laut Vista rund 853.500 BTC.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -382,10 +382,10 @@
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1350.04,
+      "price": 1349.11,
       "currency": "USD",
-      "changePct": -2.14,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.21,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "note": "Schwächer als der Gesamtmarkt; 24-Stunden-Snapshot, kein Tagesschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -396,10 +396,10 @@
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 54.12,
+      "price": 54.14,
       "currency": "USD",
-      "changePct": -1.36,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.33,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -411,10 +411,10 @@
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.7286,
+      "price": 0.7316,
       "currency": "USD",
-      "changePct": -1.71,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.31,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -731,7 +731,7 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 16.12.2026 22:56 Uhr; 43 Kurse geladen.",
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 16.12.2026 23:11 Uhr; 44 Kurse geladen, ohne Wert: SILVER, Silber.",
     "Dossiers (News-Reiter) sichern Wissen zu Quanten und humanoider Robotik dauerhaft; sie fallen nicht unter die 10-Tage-Regel für News.",
     "Texte (Briefing, Mover, News, Analysten) Stand 16.12. nach US-Schluss aus dpa-AFX, AP, Motley Fool und Investrade. Euro Stoxx 50: nur −1 % ohne Schlussstand in der Meldung; Wert kommt automatisch.",
     "Quanten-Zahlen aus den Unternehmensmitteilungen (SEC) und DatacenterDynamics; Kursziele laut 24/7 Wall St. (2.12.) ohne Namen der Analysten. Quantinuum und Pasqal sind börsennotiert, die Kürzel waren in den Quellen nicht angegeben.",
@@ -778,7 +778,7 @@
       "value": 23448.5,
       "unit": "Pkt.",
       "changePct": 1.48,
-      "period": "live 16.12. 22:56 Uhr",
+      "period": "live 16.12. 23:11 Uhr",
       "chart": "Nasdaq Composite",
       "about": "Alle über 3.000 an der Nasdaq notierten Aktien, sehr technologielastig (Apple, Microsoft, Nvidia, Amazon). Reagiert besonders stark auf Zinsen und KI-Stimmung."
     },
@@ -805,50 +805,50 @@
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 43969.27,
+      "value": 43927.91,
       "currency": "USD",
-      "changePct": -0.6,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.69,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "chart": "Bitcoin",
       "about": "Die erste und größte Kryptowährung; die Menge ist auf 21 Mio. Coins begrenzt. Gehandelt wird rund um die Uhr, die Tagesveränderung zählt hier ab 0 Uhr UTC."
     },
     {
       "label": "Solana",
       "kind": "crypto",
-      "value": 54.12,
+      "value": 54.14,
       "currency": "USD",
-      "changePct": -1.36,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.33,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "chart": "Solana",
       "about": "Schnelle Blockchain für Apps und Zahlungen; plant für März 2027 ein erstes Upgrade gegen Angriffe durch Quantencomputer."
     },
     {
       "label": "XRP",
       "kind": "crypto",
-      "value": 0.7286,
+      "value": 0.7316,
       "currency": "USD",
-      "changePct": -1.71,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.31,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "chart": "XRP",
       "about": "Token des Ripple-Netzwerks für schnelle grenzüberschreitende Zahlungen zwischen Banken und Zahlungsdienstleistern."
     },
     {
       "label": "Gold",
       "kind": "metal",
-      "value": null,
+      "value": 108.88,
       "currency": "EUR",
-      "changePct": null,
-      "period": "ab nächstem Lauf",
+      "changePct": -1.5,
+      "period": "Schluss 16.12. 17:35 Uhr",
       "chart": "Gold (Xetra-Gold)",
       "about": "Xetra-Gold: Jeder Anteil verbrieft 1 Gramm physisches Gold, verwahrt bei Clearstream in Frankfurt. Kurse in Euro je Gramm."
     },
     {
       "label": "Silber",
       "kind": "metal",
-      "value": null,
+      "value": 37.62,
       "currency": "EUR",
-      "changePct": null,
-      "period": "ab nächstem Lauf",
+      "changePct": -3.44,
+      "period": "Schluss 16.12. 17:26 Uhr",
       "chart": "Silber (WisdomTree)",
       "about": "WisdomTree Physical Silver (VZLC): mit physischem Silber besichertes ETC, Kurs in Euro an der Xetra."
     }
@@ -1374,7 +1374,7 @@
         ],
         [
           "2026-12-16",
-          43969.27
+          43927.91
         ]
       ]
     },
@@ -2030,6 +2030,1054 @@
         [
           "2026-12-16",
           70.8
+        ]
+      ]
+    },
+    {
+      "name": "Euro Stoxx 50",
+      "kind": "index",
+      "unit": "Pkt.",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
+      },
+      "points": [
+        [
+          "2026-11-05",
+          6231.54
+        ],
+        [
+          "2026-11-06",
+          6170.49
+        ],
+        [
+          "2026-11-09",
+          6290.45
+        ],
+        [
+          "2026-11-10",
+          6327.87
+        ],
+        [
+          "2026-11-11",
+          6393.39
+        ],
+        [
+          "2026-11-12",
+          6398.98
+        ],
+        [
+          "2026-11-13",
+          6386.86
+        ],
+        [
+          "2026-11-16",
+          6348.35
+        ],
+        [
+          "2026-11-17",
+          6212.11
+        ],
+        [
+          "2026-11-18",
+          6154.39
+        ],
+        [
+          "2026-11-19",
+          6113.86
+        ],
+        [
+          "2026-11-20",
+          5941.95
+        ],
+        [
+          "2026-11-23",
+          6074.47
+        ],
+        [
+          "2026-11-24",
+          6003.76
+        ],
+        [
+          "2026-11-25",
+          5894.46
+        ],
+        [
+          "2026-11-26",
+          6014.74
+        ],
+        [
+          "2026-11-27",
+          6089.2
+        ],
+        [
+          "2026-11-30",
+          6092.09
+        ],
+        [
+          "2026-12-01",
+          6137.36
+        ],
+        [
+          "2026-12-02",
+          6210.59
+        ],
+        [
+          "2026-12-03",
+          6221.01
+        ],
+        [
+          "2026-12-04",
+          6201.54
+        ],
+        [
+          "2026-12-07",
+          6188.39
+        ],
+        [
+          "2026-12-08",
+          6173.87
+        ],
+        [
+          "2026-12-09",
+          6210.3
+        ],
+        [
+          "2026-12-10",
+          6120.96
+        ],
+        [
+          "2026-12-11",
+          6075.43
+        ],
+        [
+          "2026-12-14",
+          6075.15
+        ],
+        [
+          "2026-12-15",
+          6008.3
+        ],
+        [
+          "2026-12-16",
+          5948.72
+        ]
+      ]
+    },
+    {
+      "name": "Dow Jones",
+      "kind": "index",
+      "unit": "Pkt.",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      },
+      "points": [
+        [
+          "2026-11-04",
+          53356.12
+        ],
+        [
+          "2026-11-05",
+          51523.06
+        ],
+        [
+          "2026-11-06",
+          51285.73
+        ],
+        [
+          "2026-11-09",
+          52389.75
+        ],
+        [
+          "2026-11-10",
+          52231.89
+        ],
+        [
+          "2026-11-11",
+          52486.49
+        ],
+        [
+          "2026-11-12",
+          52297.09
+        ],
+        [
+          "2026-11-13",
+          52347.55
+        ],
+        [
+          "2026-11-16",
+          51608.17
+        ],
+        [
+          "2026-11-17",
+          50759.42
+        ],
+        [
+          "2026-11-18",
+          50198.17
+        ],
+        [
+          "2026-11-19",
+          49097.06
+        ],
+        [
+          "2026-11-20",
+          48147.33
+        ],
+        [
+          "2026-11-23",
+          49595.31
+        ],
+        [
+          "2026-11-24",
+          50018.7
+        ],
+        [
+          "2026-11-25",
+          50182.95
+        ],
+        [
+          "2026-11-27",
+          50774.94
+        ],
+        [
+          "2026-11-30",
+          50823.73
+        ],
+        [
+          "2026-12-01",
+          50935.33
+        ],
+        [
+          "2026-12-02",
+          51257.32
+        ],
+        [
+          "2026-12-03",
+          51156.87
+        ],
+        [
+          "2026-12-04",
+          50760.79
+        ],
+        [
+          "2026-12-07",
+          50420.61
+        ],
+        [
+          "2026-12-08",
+          50738.8
+        ],
+        [
+          "2026-12-09",
+          50735.17
+        ],
+        [
+          "2026-12-10",
+          49148.59
+        ],
+        [
+          "2026-12-11",
+          48993.88
+        ],
+        [
+          "2026-12-14",
+          48499.55
+        ],
+        [
+          "2026-12-15",
+          47713.51
+        ],
+        [
+          "2026-12-16",
+          47916.42
+        ]
+      ]
+    },
+    {
+      "name": "FTSE All-World (VWCE)",
+      "kind": "ftse",
+      "unit": "€",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/VWCE.DE"
+      },
+      "points": [
+        [
+          "2026-11-05",
+          165.98
+        ],
+        [
+          "2026-11-06",
+          165.84
+        ],
+        [
+          "2026-11-09",
+          167.42
+        ],
+        [
+          "2026-11-10",
+          167.62
+        ],
+        [
+          "2026-11-11",
+          170.92
+        ],
+        [
+          "2026-11-12",
+          171.42
+        ],
+        [
+          "2026-11-13",
+          169.86
+        ],
+        [
+          "2026-11-16",
+          169.08
+        ],
+        [
+          "2026-11-17",
+          165.28
+        ],
+        [
+          "2026-11-18",
+          165.32
+        ],
+        [
+          "2026-11-19",
+          164.86
+        ],
+        [
+          "2026-11-20",
+          159.34
+        ],
+        [
+          "2026-11-23",
+          165.04
+        ],
+        [
+          "2026-11-24",
+          161.88
+        ],
+        [
+          "2026-11-25",
+          158.72
+        ],
+        [
+          "2026-11-26",
+          163.46
+        ],
+        [
+          "2026-11-27",
+          165.46
+        ],
+        [
+          "2026-11-30",
+          167.84
+        ],
+        [
+          "2026-12-01",
+          169.64
+        ],
+        [
+          "2026-12-02",
+          170.04
+        ],
+        [
+          "2026-12-03",
+          170.78
+        ],
+        [
+          "2026-12-04",
+          168.96
+        ],
+        [
+          "2026-12-07",
+          166.24
+        ],
+        [
+          "2026-12-08",
+          166.04
+        ],
+        [
+          "2026-12-09",
+          167.18
+        ],
+        [
+          "2026-12-10",
+          165.22
+        ],
+        [
+          "2026-12-11",
+          165.0
+        ],
+        [
+          "2026-12-14",
+          164.52
+        ],
+        [
+          "2026-12-15",
+          161.92
+        ],
+        [
+          "2026-12-16",
+          161.68
+        ]
+      ]
+    },
+    {
+      "name": "Solana",
+      "kind": "crypto",
+      "unit": "$",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/SOL-USD"
+      },
+      "points": [
+        [
+          "2026-11-17",
+          75.11
+        ],
+        [
+          "2026-11-18",
+          73.62
+        ],
+        [
+          "2026-11-19",
+          73.07
+        ],
+        [
+          "2026-11-20",
+          68.75
+        ],
+        [
+          "2026-11-21",
+          70.22
+        ],
+        [
+          "2026-11-22",
+          70.57
+        ],
+        [
+          "2026-11-23",
+          71.98
+        ],
+        [
+          "2026-11-24",
+          69.64
+        ],
+        [
+          "2026-11-25",
+          70.39
+        ],
+        [
+          "2026-11-26",
+          70.93
+        ],
+        [
+          "2026-11-27",
+          71.58
+        ],
+        [
+          "2026-11-28",
+          70.46
+        ],
+        [
+          "2026-11-29",
+          71.34
+        ],
+        [
+          "2026-11-30",
+          72.47
+        ],
+        [
+          "2026-12-01",
+          72.41
+        ],
+        [
+          "2026-12-02",
+          70.44
+        ],
+        [
+          "2026-12-03",
+          68.79
+        ],
+        [
+          "2026-12-04",
+          57.58
+        ],
+        [
+          "2026-12-05",
+          56.54
+        ],
+        [
+          "2026-12-06",
+          61.25
+        ],
+        [
+          "2026-12-07",
+          59.25
+        ],
+        [
+          "2026-12-08",
+          59.65
+        ],
+        [
+          "2026-12-09",
+          62.38
+        ],
+        [
+          "2026-12-10",
+          57.88
+        ],
+        [
+          "2026-12-11",
+          57.27
+        ],
+        [
+          "2026-12-12",
+          57.09
+        ],
+        [
+          "2026-12-13",
+          57.47
+        ],
+        [
+          "2026-12-14",
+          55.79
+        ],
+        [
+          "2026-12-15",
+          54.87
+        ],
+        [
+          "2026-12-16",
+          54.14
+        ]
+      ]
+    },
+    {
+      "name": "XRP",
+      "kind": "crypto",
+      "unit": "$",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/XRP-USD"
+      },
+      "points": [
+        [
+          "2026-11-17",
+          0.9829
+        ],
+        [
+          "2026-11-18",
+          0.9686
+        ],
+        [
+          "2026-11-19",
+          0.9598
+        ],
+        [
+          "2026-11-20",
+          0.9097
+        ],
+        [
+          "2026-11-21",
+          0.9314
+        ],
+        [
+          "2026-11-22",
+          0.9274
+        ],
+        [
+          "2026-11-23",
+          0.9396
+        ],
+        [
+          "2026-11-24",
+          0.9244
+        ],
+        [
+          "2026-11-25",
+          0.9369
+        ],
+        [
+          "2026-11-26",
+          0.9429
+        ],
+        [
+          "2026-11-27",
+          0.948
+        ],
+        [
+          "2026-11-28",
+          0.939
+        ],
+        [
+          "2026-11-29",
+          0.939
+        ],
+        [
+          "2026-11-30",
+          0.9421
+        ],
+        [
+          "2026-12-01",
+          0.9465
+        ],
+        [
+          "2026-12-02",
+          0.9261
+        ],
+        [
+          "2026-12-03",
+          0.8507
+        ],
+        [
+          "2026-12-04",
+          0.7342
+        ],
+        [
+          "2026-12-05",
+          0.7364
+        ],
+        [
+          "2026-12-06",
+          0.7701
+        ],
+        [
+          "2026-12-07",
+          0.7879
+        ],
+        [
+          "2026-12-08",
+          0.7889
+        ],
+        [
+          "2026-12-09",
+          0.8157
+        ],
+        [
+          "2026-12-10",
+          0.7805
+        ],
+        [
+          "2026-12-11",
+          0.7747
+        ],
+        [
+          "2026-12-12",
+          0.7775
+        ],
+        [
+          "2026-12-13",
+          0.7859
+        ],
+        [
+          "2026-12-14",
+          0.745
+        ],
+        [
+          "2026-12-15",
+          0.7413
+        ],
+        [
+          "2026-12-16",
+          0.7316
+        ]
+      ]
+    },
+    {
+      "name": "Gold (Xetra-Gold)",
+      "kind": "metal",
+      "unit": "€",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/4GLD.DE"
+      },
+      "points": [
+        [
+          "2026-11-05",
+          117.92
+        ],
+        [
+          "2026-11-06",
+          117.1
+        ],
+        [
+          "2026-11-09",
+          118.19
+        ],
+        [
+          "2026-11-10",
+          116.06
+        ],
+        [
+          "2026-11-11",
+          115.99
+        ],
+        [
+          "2026-11-12",
+          112.48
+        ],
+        [
+          "2026-11-13",
+          113.26
+        ],
+        [
+          "2026-11-16",
+          112.7
+        ],
+        [
+          "2026-11-17",
+          112.97
+        ],
+        [
+          "2026-11-18",
+          109.62
+        ],
+        [
+          "2026-11-19",
+          107.94
+        ],
+        [
+          "2026-11-20",
+          103.78
+        ],
+        [
+          "2026-11-23",
+          108.37
+        ],
+        [
+          "2026-11-24",
+          104.61
+        ],
+        [
+          "2026-11-25",
+          101.43
+        ],
+        [
+          "2026-11-26",
+          104.69
+        ],
+        [
+          "2026-11-27",
+          106.72
+        ],
+        [
+          "2026-11-30",
+          107.42
+        ],
+        [
+          "2026-12-01",
+          106.69
+        ],
+        [
+          "2026-12-02",
+          108.08
+        ],
+        [
+          "2026-12-03",
+          111.41
+        ],
+        [
+          "2026-12-04",
+          111.33
+        ],
+        [
+          "2026-12-07",
+          111.21
+        ],
+        [
+          "2026-12-08",
+          111.73
+        ],
+        [
+          "2026-12-09",
+          111.98
+        ],
+        [
+          "2026-12-10",
+          111.26
+        ],
+        [
+          "2026-12-11",
+          110.63
+        ],
+        [
+          "2026-12-14",
+          109.68
+        ],
+        [
+          "2026-12-15",
+          110.54
+        ],
+        [
+          "2026-12-16",
+          108.88
+        ]
+      ]
+    },
+    {
+      "name": "Rigetti",
+      "kind": "stock",
+      "unit": "$",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/RGTI"
+      },
+      "points": [
+        [
+          "2026-11-04",
+          11.21
+        ],
+        [
+          "2026-11-05",
+          9.85
+        ],
+        [
+          "2026-11-06",
+          11.75
+        ],
+        [
+          "2026-11-09",
+          12.98
+        ],
+        [
+          "2026-11-10",
+          12.15
+        ],
+        [
+          "2026-11-11",
+          11.11
+        ],
+        [
+          "2026-11-12",
+          10.33
+        ],
+        [
+          "2026-11-13",
+          9.62
+        ],
+        [
+          "2026-11-16",
+          9.06
+        ],
+        [
+          "2026-11-17",
+          8.46
+        ],
+        [
+          "2026-11-18",
+          8.33
+        ],
+        [
+          "2026-11-19",
+          8.06
+        ],
+        [
+          "2026-11-20",
+          7.16
+        ],
+        [
+          "2026-11-23",
+          8.095
+        ],
+        [
+          "2026-11-24",
+          7.59
+        ],
+        [
+          "2026-11-25",
+          7.85
+        ],
+        [
+          "2026-11-27",
+          8.53
+        ],
+        [
+          "2026-11-30",
+          8.91
+        ],
+        [
+          "2026-12-01",
+          9.92
+        ],
+        [
+          "2026-12-02",
+          10.36
+        ],
+        [
+          "2026-12-03",
+          12.03
+        ],
+        [
+          "2026-12-04",
+          10.68
+        ],
+        [
+          "2026-12-07",
+          10.88
+        ],
+        [
+          "2026-12-08",
+          10.94
+        ],
+        [
+          "2026-12-09",
+          11.3
+        ],
+        [
+          "2026-12-10",
+          10.66
+        ],
+        [
+          "2026-12-11",
+          10.27
+        ],
+        [
+          "2026-12-14",
+          9.98
+        ],
+        [
+          "2026-12-15",
+          10.69
+        ],
+        [
+          "2026-12-16",
+          10.42
+        ]
+      ]
+    },
+    {
+      "name": "D-Wave",
+      "kind": "stock",
+      "unit": "$",
+      "source": {
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/QBTS"
+      },
+      "points": [
+        [
+          "2026-11-04",
+          10.38
+        ],
+        [
+          "2026-11-05",
+          9.05
+        ],
+        [
+          "2026-11-06",
+          10.68
+        ],
+        [
+          "2026-11-09",
+          11.47
+        ],
+        [
+          "2026-11-10",
+          10.48
+        ],
+        [
+          "2026-11-11",
+          10.65
+        ],
+        [
+          "2026-11-12",
+          9.84
+        ],
+        [
+          "2026-11-13",
+          9.56
+        ],
+        [
+          "2026-11-16",
+          8.67
+        ],
+        [
+          "2026-11-17",
+          8.08
+        ],
+        [
+          "2026-11-18",
+          7.69
+        ],
+        [
+          "2026-11-19",
+          7.31
+        ],
+        [
+          "2026-11-20",
+          6.52
+        ],
+        [
+          "2026-11-23",
+          7.31
+        ],
+        [
+          "2026-11-24",
+          6.74
+        ],
+        [
+          "2026-11-25",
+          7.0
+        ],
+        [
+          "2026-11-27",
+          7.58
+        ],
+        [
+          "2026-11-30",
+          8.12
+        ],
+        [
+          "2026-12-01",
+          8.8
+        ],
+        [
+          "2026-12-02",
+          9.38
+        ],
+        [
+          "2026-12-03",
+          10.64
+        ],
+        [
+          "2026-12-04",
+          9.51
+        ],
+        [
+          "2026-12-07",
+          9.86
+        ],
+        [
+          "2026-12-08",
+          9.72
+        ],
+        [
+          "2026-12-09",
+          9.97
+        ],
+        [
+          "2026-12-10",
+          9.24
+        ],
+        [
+          "2026-12-11",
+          8.64
+        ],
+        [
+          "2026-12-14",
+          8.62
+        ],
+        [
+          "2026-12-15",
+          8.77
+        ],
+        [
+          "2026-12-16",
+          8.69
         ]
       ]
     }
@@ -3438,10 +4486,10 @@
       "theme": "Depot"
     },
     "BTC": {
-      "price": 43969.27,
+      "price": 43927.91,
       "currency": "USD",
-      "changePct": -0.6,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.69,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Zinssorgen; die Fed hat vergangene Woche erneut erhöht.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -3451,10 +4499,10 @@
       "theme": "Depot"
     },
     "XRP": {
-      "price": 0.7286,
+      "price": 0.7316,
       "currency": "USD",
-      "changePct": -1.71,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.31,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -3464,10 +4512,10 @@
       "theme": "Depot"
     },
     "SOL": {
-      "price": 54.12,
+      "price": 54.14,
       "currency": "USD",
-      "changePct": -1.36,
-      "period": "live 16.12. 22:56 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.33,
+      "period": "live 16.12. 23:11 Uhr (seit 0 Uhr UTC)",
       "note": "Post-Quanten-Upgrade für März 2027 geplant; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -3698,14 +4746,14 @@
       "theme": "Humanoide Robotik"
     },
     "GOLD": {
-      "price": null,
+      "price": 108.88,
       "currency": "EUR",
-      "changePct": null,
-      "period": null,
+      "changePct": -1.5,
+      "period": "Schluss 16.12. 17:35 Uhr",
       "note": "1 Anteil = 1 g physisches Gold, verwahrt bei Clearstream in Frankfurt; Gewinne nach 12 Monaten steuerfrei.",
       "source": {
-        "name": "extraETF: Xetra-Gold vs. Euwax Gold",
-        "url": "https://extraetf.com/de/wissen/xetra-gold-vs-euwax-gold"
+        "name": "Yahoo Finance (automatisch)",
+        "url": "https://finance.yahoo.com/quote/4GLD.DE"
       },
       "name": "Xetra-Gold (physisches Gold)",
       "theme": "Edelmetalle"
@@ -3841,5 +4889,5 @@
       ]
     }
   ],
-  "liveUpdatedAt": "2026-12-16T22:56:35+01:00"
+  "liveUpdatedAt": "2026-12-16T23:11:31+01:00"
 }
