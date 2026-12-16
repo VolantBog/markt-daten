@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-16T23:36:11+01:00",
+  "generatedAt": "2026-12-17T00:33:19+01:00",
   "marketDate": "2026-12-16",
   "marketDateLabel": "Mittwoch, 16. Dezember 2026",
   "summary": {
@@ -367,10 +367,10 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 44148.97,
+      "price": 43934.41,
       "currency": "USD",
-      "changePct": -0.19,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.68,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Sorgen vor weiteren Zinserhöhungen belasten; Strategy hält laut Vista rund 853.500 BTC.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -382,10 +382,10 @@
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1357.76,
+      "price": 1353.31,
       "currency": "USD",
-      "changePct": -1.58,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.9,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "note": "Schwächer als der Gesamtmarkt; 24-Stunden-Snapshot, kein Tagesschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -396,10 +396,10 @@
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 54.43,
+      "price": 54.06,
       "currency": "USD",
-      "changePct": -0.8,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.47,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -411,10 +411,10 @@
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.7342,
+      "price": 0.7306,
       "currency": "USD",
-      "changePct": -0.96,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.44,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -731,7 +731,7 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 16.12.2026 23:36 Uhr; 44 Kurse geladen.",
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 17.12.2026 00:33 Uhr; 44 Kurse geladen.",
     "Dossiers (News-Reiter) sichern Wissen zu Quanten und humanoider Robotik dauerhaft; sie fallen nicht unter die 10-Tage-Regel für News.",
     "Texte (Briefing, Mover, News, Analysten) Stand 16.12. nach US-Schluss aus dpa-AFX, AP, Motley Fool und Investrade. Euro Stoxx 50: nur −1 % ohne Schlussstand in der Meldung; Wert kommt automatisch.",
     "Quanten-Zahlen aus den Unternehmensmitteilungen (SEC) und DatacenterDynamics; Kursziele laut 24/7 Wall St. (2.12.) ohne Namen der Analysten. Quantinuum und Pasqal sind börsennotiert, die Kürzel waren in den Quellen nicht angegeben.",
@@ -805,30 +805,30 @@
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 44148.97,
+      "value": 43934.41,
       "currency": "USD",
-      "changePct": -0.19,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.68,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "chart": "Bitcoin",
       "about": "Die erste und größte Kryptowährung; die Menge ist auf 21 Mio. Coins begrenzt. Gehandelt wird rund um die Uhr, die Tagesveränderung zählt hier ab 0 Uhr UTC."
     },
     {
       "label": "Solana",
       "kind": "crypto",
-      "value": 54.43,
+      "value": 54.06,
       "currency": "USD",
-      "changePct": -0.8,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.47,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "chart": "Solana",
       "about": "Schnelle Blockchain für Apps und Zahlungen; plant für März 2027 ein erstes Upgrade gegen Angriffe durch Quantencomputer."
     },
     {
       "label": "XRP",
       "kind": "crypto",
-      "value": 0.7342,
+      "value": 0.7306,
       "currency": "USD",
-      "changePct": -0.96,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.44,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "chart": "XRP",
       "about": "Token des Ripple-Netzwerks für schnelle grenzüberschreitende Zahlungen zwischen Banken und Zahlungsdienstleistern."
     },
@@ -1374,7 +1374,7 @@
         ],
         [
           "2026-12-16",
-          44148.97
+          43934.41
         ]
       ]
     },
@@ -2553,7 +2553,7 @@
         ],
         [
           "2026-12-16",
-          54.43
+          54.06
         ]
       ]
     },
@@ -2684,7 +2684,7 @@
         ],
         [
           "2026-12-16",
-          0.7342
+          0.7306
         ]
       ]
     },
@@ -4565,10 +4565,10 @@
       "theme": "Depot"
     },
     "DRO": {
-      "price": 1.37,
+      "price": 1.35,
       "currency": "AUD",
-      "changePct": -0.0,
-      "period": "Schluss 16.12. 06:10 Uhr",
+      "changePct": -1.46,
+      "period": "live 17.12. 00:13 Uhr",
       "note": "Über 10 % im Plus: Umsatz 2026 laut Präsentation im oberen Teil der Spanne von 250–270 Mio. A$.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4617,10 +4617,10 @@
       "theme": "Depot"
     },
     "BTC": {
-      "price": 44148.97,
+      "price": 43934.41,
       "currency": "USD",
-      "changePct": -0.19,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.68,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Zinssorgen; die Fed hat vergangene Woche erneut erhöht.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4630,10 +4630,10 @@
       "theme": "Depot"
     },
     "XRP": {
-      "price": 0.7342,
+      "price": 0.7306,
       "currency": "USD",
-      "changePct": -0.96,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.44,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4643,10 +4643,10 @@
       "theme": "Depot"
     },
     "SOL": {
-      "price": 54.43,
+      "price": 54.06,
       "currency": "USD",
-      "changePct": -0.8,
-      "period": "live 16.12. 23:36 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.47,
+      "period": "live 17.12. 00:33 Uhr (seit 0 Uhr UTC)",
       "note": "Post-Quanten-Upgrade für März 2027 geplant; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -5020,5 +5020,5 @@
       ]
     }
   ],
-  "liveUpdatedAt": "2026-12-16T23:36:11+01:00"
+  "liveUpdatedAt": "2026-12-17T00:33:19+01:00"
 }
