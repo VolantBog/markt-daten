@@ -12,8 +12,8 @@
       "Micron +7,9 % nach einem Speicherauftrag von Apple über 8,5 Mrd. $ (Zahlen am Donnerstag), AMD +9,3 %, Nvidia +3,4 % auf 123,28 $. Apple gab leicht nach.",
       "US-Konjunktur schwächelt: Einzelhandelsumsatz November ±0,0 %, Industrieproduktion −0,1 %, Einkaufsmanagerindex Dezember 51,3 nach 53,7, Stimmung der Hausbauer auf dem tiefsten Stand seit 15 Jahren.",
       "Die Fed bleibt hart: NY-Fed-Chef Williams erwartet 2027 weitere Zinserhöhungen und das 2-%-Inflationsziel erst 2029. Der Dollar-Index stieg auf ein 21-Monats-Hoch (106,35), Brent +3,6 % auf 86,18 $, Gold fiel (Spot −1,7 % auf 3.673,50 $).",
-      "Quanten: D-Wave hat seinen ersten Kunden für ein Gate-Modell-System gewonnen (17 Qubits, 15 Mio. $). Robotik: Die Schweizer Humanoid-Szene (Embodied AI, Mimic) ist im News-Reiter als Dossier gesichert.",
-      "Donnerstag wird es dicht: EZB-Zinsentscheid (Erhöhung weithin erwartet) und fünf weitere Notenbanken, Micron-Zahlen nach US-Schluss, Handelsminister Lutnick im Senat zu Exportregeln für KI-Chips. Freitag folgt der große Verfallstag."
+      "Quanten: D-Wave hat seinen ersten Kunden für ein Gate-Modell-System gewonnen (17 Qubits, 15 Mio. $). Zugleich haben Insider von IonQ, Rigetti und D-Wave seit 2021 netto rund 900 Mio. $ verkauft (Motley Fool, 15.12.), was die Bewertungsdebatte anheizt. Robotik: Black Forest Labs übernimmt das Zürcher ETH-Spin-off Mimic; die Schweizer Robotik-Finanzierung liegt 2026 bisher 45 % unter dem Vorjahr.",
+      "Donnerstag wird es dicht: Die EZB entscheidet um 14:15 Uhr. Eine Reuters-Umfrage unter 71 Ökonomen erwartet eine Anhebung um 0,25 Punkte auf 2,75 %; die Inflation im Euroraum lag im November bei 3,7 %. Dazu kommen fünf weitere Notenbanken, Micron-Zahlen nach US-Schluss und Handelsminister Lutnick im Senat zu den Exportregeln für KI-Chips. Freitag folgt der große Verfallstag."
     ]
   },
   "indices": [
@@ -500,6 +500,39 @@
   ],
   "news": [
     {
+      "topic": "Quanten",
+      "title": "Insider verkaufen Quanten-Aktien für rund 900 Mio. $ netto",
+      "summary": "Seit Ende 2021 haben Insider bei IonQ, Rigetti und D-Wave netto rund 900 Mio. $ mehr verkauft als gekauft. Der Autor nennt Kurs-Umsatz-Verhältnisse über 30 nicht nachhaltig; Rigetti und D-Wave seien „well into bubble territory“.",
+      "impact": "Belastet IONQ, RGTI und QBTS über die Bewertungsdebatte; Steuerverkäufe aus Aktienvergütung sind laut Autor nicht automatisch negativ.",
+      "date": "2026-12-15",
+      "source": {
+        "name": "The Motley Fool (15.12.)",
+        "url": "https://www.fool.com/investing/2026/12/15/quantum-computing-stocks-ionq-rigetti-and-dwave-send-shockwaves-through-wall-street-with-900-million-warning/"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "Reuters-Umfrage: EZB dürfte erneut erhöhen",
+      "summary": "71 Ökonomen erwarten am Donnerstag eine Anhebung auf 2,75 %; 46 davon sehen darin den Höchststand. Die Eurozone-Inflation sank im November auf 3,7 % (Oktober 4,0 %), die Kerninflation liegt bei 2,1 %.",
+      "impact": "Wichtig für DAX, Euro und Anleihen; eine Erhöhung ist weitgehend eingepreist.",
+      "date": "2026-12-16",
+      "source": {
+        "name": "aktiencheck.de (Reuters-Umfrage)",
+        "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-am-17-dezember-zinserhoehung-auf-275-prozent-im-blick"
+      }
+    },
+    {
+      "topic": "Forschung",
+      "title": "KI-Agenten entwerfen günstigere Quantenschaltungen",
+      "summary": "Google DeepMind und Google Quantum AI zeigen in einem Preprint, dass KI-Agenten Quantenschaltungen günstiger entwerfen; die Kosten einer Fusionssimulation sanken um das 11,8-Fache.",
+      "impact": "Forschungsfortschritt im Quantenbereich; direkte Auswirkung auf börsennotierte Quantenwerte ist offen.",
+      "date": "2026-12-10",
+      "source": {
+        "name": "NewsLantern / Interesting Engineering",
+        "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
+      }
+    },
+    {
       "topic": "Halbleiter",
       "title": "USA öffnen China für mehr Chips",
       "summary": "Nach dem Treffen von Trump und Xi sagte Finanzminister Bessent, Nvidia-Chips bis einschließlich H200 dürften nach China; modernere Chips bleiben gesperrt. Der Halbleiterindex SOX stieg rund 6 %.",
@@ -563,28 +596,6 @@
       "source": {
         "name": "Investrade Market Review (16.12.)",
         "url": "https://investrade.com/market-review-december-16-2026/"
-      }
-    },
-    {
-      "topic": "Makro",
-      "title": "DAX fällt unter die 200-Tage-Linie",
-      "summary": "Der DAX schloss bei 24.823,37 Punkten (−1,27 %); die Stimmung in der Eurozone trübte sich im Dezember unerwartet ein.",
-      "impact": "Die Jahresendrally wird unwahrscheinlicher; DAX-ETFs und Welt-ETFs mit Europa-Anteil leiden.",
-      "date": "2026-12-16",
-      "source": {
-        "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
-      }
-    },
-    {
-      "topic": "Makro",
-      "title": "Erzeugerpreise: Kerninflation über Erwartung",
-      "summary": "Die US-Erzeugerpreise sanken im November um 0,1 %, die Kernrate stieg aber um 0,4 % statt 0,2 % erwartet; Jahresrate 5,7 %. KI-Hardware verteuerte sich laut TheStreet deutlich.",
-      "impact": "Erhöht die Sorge vor weiteren Fed-Zinserhöhungen; belastet Welt-ETFs und den Nasdaq 100.",
-      "date": "2026-12-15",
-      "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
       }
     },
     {
@@ -652,17 +663,6 @@
         "name": "Bloomberg",
         "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing"
       }
-    },
-    {
-      "topic": "Geopolitik",
-      "title": "US-Repräsentantenhaus stimmt über Iran-Krieg ab",
-      "summary": "Die Abstimmung hat den Ölpreis deutlich fallen lassen; Airlines und Kreuzfahrtwerte stiegen.",
-      "impact": "Ölpreis und Luftfahrtwerte reagieren stark auf politische Entscheidungen.",
-      "date": "2026-12-11",
-      "source": {
-        "name": "Investrade Market Review (11.12.)",
-        "url": "https://investrade.com/market-review-december-11-2026/"
-      }
     }
   ],
   "calendar": [
@@ -678,7 +678,7 @@
       "time": "14:15",
       "event": "EZB-Zinsentscheid",
       "detail": "Ratssitzung der Europäischen Zentralbank.",
-      "why": "Eine Erhöhung gilt als weithin erwartet; am Donnerstag entscheiden insgesamt sechs Notenbanken. Wichtig für DAX, Euro und Anleihen."
+      "why": "Reuters-Umfrage: 71 Ökonomen erwarten +0,25 Punkte auf 2,75 %. Wichtig für DAX, Euro und Anleihen."
     },
     {
       "date": "2026-12-17",
@@ -732,10 +732,9 @@
   ],
   "notes": [
     "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 17.12.2026 06:43 Uhr; 44 Kurse geladen.",
-    "Dossiers (News-Reiter) sichern Wissen zu Quanten und humanoider Robotik dauerhaft; sie fallen nicht unter die 10-Tage-Regel für News.",
-    "Texte (Briefing, Mover, News, Analysten) Stand 16.12. nach US-Schluss aus dpa-AFX, AP, Motley Fool und Investrade. Euro Stoxx 50: nur −1 % ohne Schlussstand in der Meldung; Wert kommt automatisch.",
-    "Quanten-Zahlen aus den Unternehmensmitteilungen (SEC) und DatacenterDynamics; Kursziele laut 24/7 Wall St. (2.12.) ohne Namen der Analysten. Quantinuum und Pasqal sind börsennotiert, die Kürzel waren in den Quellen nicht angegeben.",
-    "Gold und Silber: Kostenangaben zu Xetra-Gold schwanken je Quelle (0–0,36 %); Wertentwicklungen sind teils nicht genau datiert."
+    "Gold/Silber: Preisangaben in Quellen sind teils von 11.12.; Kurse im Reiter kommen vom Skript, nicht aus Textquellen.",
+    "CNBC-Strategistenumfrage zum S&P-500-Ausblick 2027 war nicht abrufbar; Ziele nur aus Einzelberichten (J.P. Morgan 7.700, Jefferies 8.200 Punkte, 15.12.).",
+    "Rheinmetall-Analystenkonsens (22 Analysten) stammt aus einer Quelle mit Stand 10.12.; Kurs im Prognose-Eintrag ist der Xetra-Schluss vom 10.12."
   ],
   "tiles": [
     {
@@ -3303,65 +3302,50 @@
       "name": "Rheinmetall",
       "ticker": "RHM",
       "currency": "EUR",
-      "price": 766.2,
-      "priceDate": "2026-12-01",
-      "rating": "6 von 8 Häusern Kaufen",
-      "analysts": 8,
+      "price": 814.0,
+      "priceDate": "2026-12-10",
+      "rating": "Kaufen (Yahoo-Gesamtvotum)",
+      "analysts": 22,
       "target": {
-        "low": 1300,
-        "avg": 1635,
-        "high": 2000
+        "low": 880,
+        "avg": 1147,
+        "high": 1735
       },
       "chances": [
-        "Volle Auftragsbücher, europäischer Aufrüstungszyklus.",
-        "Goldman Sachs führt die Aktie mit 2.300 € auf der European Conviction List."
+        "Volle Auftragsbücher, europäischer Aufrüstungszyklus; Auftragsbestand Ende September 78 Mrd. €.",
+        "Analysten erwarten 2027 einen Gewinn je Aktie von gut 46 €, Kurs-Gewinn-Verhältnis rund 17,5."
       ],
       "risks": [
-        "Charttechnik eingetrübt: Schulter-Kopf-Schulter-Formation und Death Cross.",
-        "KGV von 43,7 für 2026, deutlich über dem Branchenschnitt.",
-        "Mehrere Häuser haben Ziele nach gekappten Mittelfristzielen (Umsatz 2030 nun 33–37 Mrd. €) gesenkt, zuletzt MPCM auf 1.100 €."
+        "Umsatzprognose 2026 zweimal gesenkt, zuletzt auf rund 13,2 Mrd. €.",
+        "JPMorgan (Neutral, 930 €, bestätigt am 8.12.) und Berenberg (Hold, 900 €) sind skeptisch; Deutsche Bank senkte von 1.650 auf 1.350 €."
       ],
       "voices": [
-        {
-          "firm": "MPCM",
-          "analyst": null,
-          "rating": "Buy",
-          "target": 1100,
-          "date": "2026-12-04"
-        },
-        {
-          "firm": "Goldman Sachs",
-          "analyst": null,
-          "rating": "Buy",
-          "target": 2300,
-          "date": null
-        },
-        {
-          "firm": "Deutsche Bank",
-          "analyst": "Christoph Laskawi",
-          "rating": "Buy",
-          "target": 1350,
-          "date": null
-        },
-        {
-          "firm": "UBS",
-          "analyst": null,
-          "rating": "Buy",
-          "target": 1050,
-          "date": null
-        },
         {
           "firm": "JPMorgan",
           "analyst": "David Perry",
           "rating": "Neutral",
           "target": 930,
+          "date": "2026-12-08"
+        },
+        {
+          "firm": "Deutsche Bank",
+          "analyst": null,
+          "rating": "Buy",
+          "target": 1350,
+          "date": "2026-11-30"
+        },
+        {
+          "firm": "Berenberg",
+          "analyst": null,
+          "rating": "Hold",
+          "target": 900,
           "date": null
         }
       ],
-      "note": "Zeitpunkt der einzelnen Zieländerungen in den Quellen nicht genau datiert; Kurs folgt mit dem Agenten.",
+      "note": "Konsens aus 22 Analysten laut aktiencheck (Stand Kurs 10.12.); Spanne 880 bis 1.735 €. Einzelne Termine teils undatiert.",
       "source": {
-        "name": "Börse Express",
-        "url": "https://www.boerse-express.com/analyse/rheinmetall-aktie-kaufen-oder-verkaufen"
+        "name": "aktiencheck.de (Analystenkonsens 2027)",
+        "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-kursziel-2027-analysten-konsens-spanne-jpmorgan-deutsche-bank"
       }
     }
   ],
@@ -4530,7 +4514,7 @@
       "currency": "EUR",
       "changePct": -5.21,
       "period": "Schluss 16.12. 17:39 Uhr",
-      "note": "Größter DAX-Verlierer am 16.12.; laut Citigroup zweifeln Anleger an den gekappten Zielen für 2030.",
+      "note": "Größter DAX-Verlierer am 16.12.; Citigroup zweifelt an den gekappten Zielen für 2030. Konsens für 2027 laut Analysten rund 1.147 €, JPMorgan Neutral (930 €).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/RHM.DE"
@@ -4894,9 +4878,17 @@
     {
       "topic": "Robotik",
       "title": "Humanoide Roboter aus der Schweiz",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "summary": "Lausanne und Zürich sind Zentren der Humanoid-Entwicklung. Die Firmen sind bislang nicht börsennotiert; börsennotierte Werte im Depot-Reiter unter „Humanoide Robotik“.",
       "items": [
+        {
+          "date": "2026-11-06",
+          "text": "Korrektur/Einordnung: Embodied AI nennt 98 % Erfolg im Werkstest (Ziel 90 %) für die bestehende Zweiarm-Zelle, nicht für den AIR selbst; Kundennamen fehlen, kein unabhängiger Bericht. Erste Verträge mit Automobil- und Industrie-OEMs seien unterzeichnet, Namen ausstehend.",
+          "source": {
+            "name": "ingenieur.de (6.11.)",
+            "url": "https://www.ingenieur.de/schweizer-start-up-will-humanoide-roboter-sicher-machen-der-trick-sitzt-in-der-schulter-b1214473-27b7-4f19-921d-0bffd2ebb3e2/"
+          }
+        },
         {
           "date": "2026-11-06",
           "text": "Embodied AI (Lausanne, EPFL-Spin-off von 2023, Chef Francesco Stella) stellt AIR vor: einen Humanoiden auf Rädern mit zwei sehnengetriebenen Armen, der Aufgaben direkt in der Fabrik von Beschäftigten lernt. Verträge mit großen Herstellern laut Firma unterschrieben, CE-Kennzeichnung für 2027 geplant. Finanzierung angeführt von Faber VC, Betrag nicht genannt.",
@@ -4942,9 +4934,25 @@
     {
       "topic": "Quanten",
       "title": "Quantencomputing: Durchbrüche und Branche 2026",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "summary": "Die wichtigsten Forschungsschritte des Jahres; börsennotierte Werte im Depot-Reiter unter „Quanten“.",
       "items": [
+        {
+          "date": "2026-12-15",
+          "text": "Insider haben bei IonQ, Rigetti und D-Wave seit Ende 2021 netto rund 900 Mio. $ verkauft (IonQ 485 Mio. $, Rigetti 83 Mio. $, D-Wave 332 Mio. $); Käufe im selben Zeitraum deutlich kleiner.",
+          "source": {
+            "name": "The Motley Fool (15.12.)",
+            "url": "https://www.fool.com/investing/2026/12/15/quantum-computing-stocks-ionq-rigetti-and-dwave-send-shockwaves-through-wall-street-with-900-million-warning/"
+          }
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Rigetti kündigt eine Minderheitsbeteiligung von 15 Mio. $ an Riverlane an; am selben Tag bewegten Anthropic-Veröffentlichungen zur Post-Quanten-Kryptografie die Quantenwerte.",
+          "source": {
+            "name": "Benzinga (1.12.)",
+            "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63771564/rigetti-leads-quantum-stocks-higher"
+          }
+        },
         {
           "date": "2026-12-16",
           "text": "D-Wave verkauft sein erstes Gate-Modell-System: 17 Qubits für 15 Mio. $.",
