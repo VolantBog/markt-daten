@@ -13,7 +13,7 @@
       "US-Konjunktur schwächelt: Einzelhandelsumsatz November ±0,0 %, Industrieproduktion −0,1 %, Einkaufsmanagerindex Dezember 51,3 nach 53,7, Stimmung der Hausbauer auf dem tiefsten Stand seit 15 Jahren.",
       "Die Fed bleibt hart: NY-Fed-Chef Williams erwartet 2027 weitere Zinserhöhungen und das 2-%-Inflationsziel erst 2029. Der Dollar-Index stieg auf ein 21-Monats-Hoch (106,35), Brent +3,6 % auf 86,18 $, Gold fiel (Spot −1,7 % auf 3.673,50 $).",
       "Quanten: D-Wave hat seinen ersten Kunden für ein Gate-Modell-System gewonnen (17 Qubits, 15 Mio. $). Zugleich haben Insider von IonQ, Rigetti und D-Wave seit 2021 netto rund 900 Mio. $ verkauft (Motley Fool, 15.12.), was die Bewertungsdebatte anheizt. Robotik: Black Forest Labs übernimmt das Zürcher ETH-Spin-off Mimic; die Schweizer Robotik-Finanzierung liegt 2026 bisher 45 % unter dem Vorjahr.",
-      "Donnerstag wird es dicht: Die EZB entscheidet um 14:15 Uhr. Eine Reuters-Umfrage unter 71 Ökonomen erwartet eine Anhebung um 0,25 Punkte auf 2,75 %; die Inflation im Euroraum lag im November bei 3,7 %. Dazu kommen fünf weitere Notenbanken, Micron-Zahlen nach US-Schluss und Handelsminister Lutnick im Senat zu den Exportregeln für KI-Chips. Freitag folgt der große Verfallstag."
+      "Donnerstag, 17.12.: Die EZB entschied um 14:15 Uhr; eine Reuters-Umfrage unter 71 Ökonomen erwartete eine Anhebung um 0,25 Punkte auf 2,75 %, die Inflation im Euroraum lag im November bei 3,7 %. Der Handelsbericht zum 17.12. (Schluss, EZB-Ergebnis, Micron-Zahlen nach US-Schluss) war bei der Recherche nicht belegbar und wird nachgetragen, sobald Quellen vorliegen. Heute, Freitag: Bank-of-Japan-Entscheid und der große Verfallstag."
     ]
   },
   "indices": [
@@ -667,41 +667,6 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-17",
-      "time": "13:00",
-      "event": "Bank-of-England-Zinsentscheid",
-      "detail": "Sitzung der britischen Notenbank.",
-      "why": "Kann Pfund und FTSE 100 bewegen."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "14:15",
-      "event": "EZB-Zinsentscheid",
-      "detail": "Ratssitzung der Europäischen Zentralbank.",
-      "why": "Reuters-Umfrage: 71 Ökonomen erwarten +0,25 Punkte auf 2,75 %. Wichtig für DAX, Euro und Anleihen."
-    },
-    {
-      "date": "2026-12-17",
-      "time": null,
-      "event": "Micron-Zahlen (nach US-Börsenschluss)",
-      "detail": "Quartalszahlen von Micron.",
-      "why": "Richtungsgeber für Speicherchips und KI-Werte."
-    },
-    {
-      "date": "2026-12-17",
-      "time": null,
-      "event": "Handelsminister Lutnick im Senat",
-      "detail": "Anhörung im Bankenausschuss, u. a. zu den Exportbeschränkungen für Nvidia-KI-Chips.",
-      "why": "Kann Nvidia, AMD und Halbleiter-ETFs bewegen."
-    },
-    {
-      "date": "2026-12-17",
-      "time": null,
-      "event": "Weitere US-Zahlen: Accenture, Nike, Cintas, General Mills",
-      "detail": "Auch FactSet, CarMax und BlackBerry berichten.",
-      "why": "Hinweise auf Konsum und IT-Ausgaben."
-    },
-    {
       "date": "2026-12-18",
       "time": null,
       "event": "Zinsentscheid Bank of Japan",
@@ -734,7 +699,8 @@
     "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 18.12.2026 06:42 Uhr; 44 Kurse geladen.",
     "Gold/Silber: Preisangaben in Quellen sind teils von 11.12.; Kurse im Reiter kommen vom Skript, nicht aus Textquellen.",
     "CNBC-Strategistenumfrage zum S&P-500-Ausblick 2027 war nicht abrufbar; Ziele nur aus Einzelberichten (J.P. Morgan 7.700, Jefferies 8.200 Punkte, 15.12.).",
-    "Rheinmetall-Analystenkonsens (22 Analysten) stammt aus einer Quelle mit Stand 10.12.; Kurs im Prognose-Eintrag ist der Xetra-Schluss vom 10.12."
+    "Rheinmetall-Analystenkonsens (22 Analysten) stammt aus einer Quelle mit Stand 10.12.; Kurs im Prognose-Eintrag ist der Xetra-Schluss vom 10.12.",
+    "Marktdatum 16.12.2026: Berichte zum Handel am 17.12. (Schluss, EZB-Entscheid, Micron-Zahlen) waren bei der Recherche am 18.12. nicht belegbar. Die Texte bleiben bis dahin auf dem Stand 16.12.; Kursfelder kommen stündlich vom Skript."
   ],
   "tiles": [
     {
@@ -4878,9 +4844,17 @@
     {
       "topic": "Robotik",
       "title": "Humanoide Roboter aus der Schweiz",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "summary": "Lausanne und Zürich sind Zentren der Humanoid-Entwicklung. Die Firmen sind bislang nicht börsennotiert; börsennotierte Werte im Depot-Reiter unter „Humanoide Robotik“.",
       "items": [
+        {
+          "date": "2026-11-11",
+          "text": "netzwoche berichtet über einen Schweizer Roboter, der seine Aufgaben direkt in der Fabrik lernt (Artikelüberschrift; Inhalt nicht abgerufen).",
+          "source": {
+            "name": "netzwoche (11.11.2026)",
+            "url": "https://www.netzwoche.ch/news/2026-11-11/dieser-schweizer-roboter-lernt-seine-aufgaben-direkt-in-der-fabrik"
+          }
+        },
         {
           "date": "2026-11-06",
           "text": "Korrektur/Einordnung: Embodied AI nennt 98 % Erfolg im Werkstest (Ziel 90 %) für die bestehende Zweiarm-Zelle, nicht für den AIR selbst; Kundennamen fehlen, kein unabhängiger Bericht. Erste Verträge mit Automobil- und Industrie-OEMs seien unterzeichnet, Namen ausstehend.",
