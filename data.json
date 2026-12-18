@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-18T06:42:10+01:00",
+  "generatedAt": "2026-12-18T07:30:00+01:00",
   "marketDate": "2026-12-16",
   "marketDateLabel": "Mittwoch, 16. Dezember 2026",
   "summary": {
@@ -700,7 +700,7 @@
     "Gold/Silber: Preisangaben in Quellen sind teils von 11.12.; Kurse im Reiter kommen vom Skript, nicht aus Textquellen.",
     "CNBC-Strategistenumfrage zum S&P-500-Ausblick 2027 war nicht abrufbar; Ziele nur aus Einzelberichten (J.P. Morgan 7.700, Jefferies 8.200 Punkte, 15.12.).",
     "Rheinmetall-Analystenkonsens (22 Analysten) stammt aus einer Quelle mit Stand 10.12.; Kurs im Prognose-Eintrag ist der Xetra-Schluss vom 10.12.",
-    "Marktdatum 16.12.2026: Berichte zum Handel am 17.12. (Schluss, EZB-Entscheid, Micron-Zahlen) waren bei der Recherche am 18.12. nicht belegbar. Die Texte bleiben bis dahin auf dem Stand 16.12.; Kursfelder kommen stündlich vom Skript."
+    "Stand 18.12.2026 07:30 Uhr (vor Xetra-Eröffnung): Marktdatum bleibt 16.12.2026, da der Handel vom 17.12. nicht belegbar war. Neue Nacht- oder Vorbörsenmeldungen konnten nicht verlässlich abgerufen werden; Kursfelder kommen stündlich vom Skript."
   ],
   "tiles": [
     {
