@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-18T00:31:55+01:00",
+  "generatedAt": "2026-12-18T01:55:09+01:00",
   "marketDate": "2026-12-16",
   "marketDateLabel": "Mittwoch, 16. Dezember 2026",
   "summary": {
@@ -109,13 +109,13 @@
     {
       "name": "Nikkei 225",
       "region": "JP",
-      "value": 59765.96,
-      "changePct": 2.99,
+      "value": 60833.54,
+      "changePct": 4.83,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EN225"
       },
-      "period": "Schluss 17.12. 07:45 Uhr",
+      "period": "live 18.12. 01:40 Uhr",
       "about": "Die 225 führenden Aktien der Börse Tokio, preisgewichtet. Hängt stark am Yen und an der Geldpolitik der Bank of Japan."
     }
   ],
@@ -367,10 +367,10 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 45053.01,
+      "price": 45129.71,
       "currency": "USD",
-      "changePct": 2.42,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.59,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Sorgen vor weiteren Zinserhöhungen belasten; Strategy hält laut Vista rund 853.500 BTC.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -382,10 +382,10 @@
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1448.18,
+      "price": 1447.66,
       "currency": "USD",
-      "changePct": 6.57,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 6.54,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "note": "Schwächer als der Gesamtmarkt; 24-Stunden-Snapshot, kein Tagesschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -396,10 +396,10 @@
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 56.37,
+      "price": 56.35,
       "currency": "USD",
-      "changePct": 4.09,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 4.05,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -411,10 +411,10 @@
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.7662,
+      "price": 0.7711,
       "currency": "USD",
-      "changePct": 4.52,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 5.19,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -731,7 +731,7 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 18.12.2026 00:31 Uhr; 44 Kurse geladen.",
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 18.12.2026 01:55 Uhr; 44 Kurse geladen.",
     "Gold/Silber: Preisangaben in Quellen sind teils von 11.12.; Kurse im Reiter kommen vom Skript, nicht aus Textquellen.",
     "CNBC-Strategistenumfrage zum S&P-500-Ausblick 2027 war nicht abrufbar; Ziele nur aus Einzelberichten (J.P. Morgan 7.700, Jefferies 8.200 Punkte, 15.12.).",
     "Rheinmetall-Analystenkonsens (22 Analysten) stammt aus einer Quelle mit Stand 10.12.; Kurs im Prognose-Eintrag ist der Xetra-Schluss vom 10.12."
@@ -804,30 +804,30 @@
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 45053.01,
+      "value": 45129.71,
       "currency": "USD",
-      "changePct": 2.42,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.59,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "chart": "Bitcoin",
       "about": "Die erste und größte Kryptowährung; die Menge ist auf 21 Mio. Coins begrenzt. Gehandelt wird rund um die Uhr, die Tagesveränderung zählt hier ab 0 Uhr UTC."
     },
     {
       "label": "Solana",
       "kind": "crypto",
-      "value": 56.37,
+      "value": 56.35,
       "currency": "USD",
-      "changePct": 4.09,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 4.05,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "chart": "Solana",
       "about": "Schnelle Blockchain für Apps und Zahlungen; plant für März 2027 ein erstes Upgrade gegen Angriffe durch Quantencomputer."
     },
     {
       "label": "XRP",
       "kind": "crypto",
-      "value": 0.7662,
+      "value": 0.7711,
       "currency": "USD",
-      "changePct": 4.52,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 5.19,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "chart": "XRP",
       "about": "Token des Ripple-Netzwerks für schnelle grenzüberschreitende Zahlungen zwischen Banken und Zahlungsdienstleistern."
     },
@@ -1372,8 +1372,8 @@
           43988.54
         ],
         [
-          "2026-12-17",
-          45053.01
+          "2026-12-18",
+          45129.71
         ]
       ]
     },
@@ -2551,8 +2551,8 @@
           54.15
         ],
         [
-          "2026-12-17",
-          56.37
+          "2026-12-18",
+          56.35
         ]
       ]
     },
@@ -2682,8 +2682,8 @@
           0.7331
         ],
         [
-          "2026-12-17",
-          0.7662
+          "2026-12-18",
+          0.7711
         ]
       ]
     },
@@ -4549,10 +4549,10 @@
       "theme": "Depot"
     },
     "DRO": {
-      "price": 1.37,
+      "price": 1.425,
       "currency": "AUD",
-      "changePct": 3.79,
-      "period": "live 18.12. 00:11 Uhr",
+      "changePct": 7.95,
+      "period": "live 18.12. 01:34 Uhr",
       "note": "Über 10 % im Plus: Umsatz 2026 laut Präsentation im oberen Teil der Spanne von 250–270 Mio. A$.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4601,10 +4601,10 @@
       "theme": "Depot"
     },
     "BTC": {
-      "price": 45053.01,
+      "price": 45129.71,
       "currency": "USD",
-      "changePct": 2.42,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.59,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Zinssorgen; die Fed hat vergangene Woche erneut erhöht.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4614,10 +4614,10 @@
       "theme": "Depot"
     },
     "XRP": {
-      "price": 0.7662,
+      "price": 0.7711,
       "currency": "USD",
-      "changePct": 4.52,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 5.19,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4627,10 +4627,10 @@
       "theme": "Depot"
     },
     "SOL": {
-      "price": 56.37,
+      "price": 56.35,
       "currency": "USD",
-      "changePct": 4.09,
-      "period": "live 18.12. 00:31 Uhr (seit 0 Uhr UTC)",
+      "changePct": 4.05,
+      "period": "live 18.12. 01:55 Uhr (seit 0 Uhr UTC)",
       "note": "Post-Quanten-Upgrade für März 2027 geplant; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4848,10 +4848,10 @@
       "theme": "Humanoide Robotik"
     },
     "SOFTBANK": {
-      "price": 4189.0,
+      "price": 4287.0,
       "currency": "JPY",
-      "changePct": 11.23,
-      "period": "Schluss 17.12. 07:30 Uhr",
+      "changePct": 2.34,
+      "period": "live 18.12. 01:40 Uhr",
       "note": "Übernimmt die Robotiksparte von ABB für 5,375 Mrd. $; damit ist ABB selbst kein Robotik-Wert mehr.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -5028,5 +5028,5 @@
       ]
     }
   ],
-  "liveUpdatedAt": "2026-12-18T00:31:55+01:00"
+  "liveUpdatedAt": "2026-12-18T01:55:09+01:00"
 }
