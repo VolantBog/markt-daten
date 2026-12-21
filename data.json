@@ -1,19 +1,19 @@
 {
   "version": 4,
   "generatedAt": "2026-12-21T06:58:05+01:00",
-  "marketDate": "2026-12-16",
-  "marketDateLabel": "Mittwoch, 16. Dezember 2026",
+  "marketDate": "2026-12-18",
+  "marketDateLabel": "Freitag, 18. Dezember 2026",
   "summary": {
-    "headline": "Chip-Rally rettet die Wall Street, der DAX rutscht unter 25.000 Punkte",
+    "headline": "Chip-Erholung und Wochenplus: DAX schließt Freitag bei 25.464 Punkten, Wall Street mit drittem starken Handelstag in Folge",
     "bullets": [
-      "DAX −1,27 % auf 24.823,37 Punkte, MDAX −0,98 % auf 29.778,89, Euro Stoxx 50 rund −1 %. Der DAX fiel unter seine 200-Tage-Linie, das Jahresplus schrumpft auf 1,4 % (im November-Rekord waren es über 10 %). Belastet haben Sorgen um die Rendite der KI-Investitionen, steigende Zinsen und eine unerwartet schwache Stimmung in der Eurozone.",
-      "Rheinmetall −5,2 % als größter DAX-Verlierer; Citigroup schreibt, Anleger zweifelten weiter an den gekappten Zielen für 2030. TKMS −6,7 % nach gestrichener Kaufempfehlung von Citi, Hella −3,8 % nach gesenkten Margenzielen, Puma −3,6 %. Gewinner: Infineon +1,2 %, Singulus +13,7 % (SpaceX-Fantasie laut Deutsche Bank).",
-      "Wall Street erholt: S&P 500 +1,17 % auf 6.974,08, Nasdaq Composite +1,48 % auf 23.448,50, Dow +0,43 % auf 47.916,42. Auslöser war die Hoffnung auf mehr Chip-Exporte nach China: Laut Finanzminister Bessent dürfen Nvidia-Chips bis einschließlich H200 verkauft werden; der Halbleiterindex SOX stieg rund 6 %.",
-      "Micron +7,9 % nach einem Speicherauftrag von Apple über 8,5 Mrd. $ (Zahlen am Donnerstag), AMD +9,3 %, Nvidia +3,4 % auf 123,28 $. Apple gab leicht nach.",
-      "US-Konjunktur schwächelt: Einzelhandelsumsatz November ±0,0 %, Industrieproduktion −0,1 %, Einkaufsmanagerindex Dezember 51,3 nach 53,7, Stimmung der Hausbauer auf dem tiefsten Stand seit 15 Jahren.",
-      "Die Fed bleibt hart: NY-Fed-Chef Williams erwartet 2027 weitere Zinserhöhungen und das 2-%-Inflationsziel erst 2029. Der Dollar-Index stieg auf ein 21-Monats-Hoch (106,35), Brent +3,6 % auf 86,18 $, Gold fiel (Spot −1,7 % auf 3.673,50 $).",
-      "Quanten: D-Wave hat seinen ersten Kunden für ein Gate-Modell-System gewonnen (17 Qubits, 15 Mio. $). Zugleich haben Insider von IonQ, Rigetti und D-Wave seit 2021 netto rund 900 Mio. $ verkauft (Motley Fool, 15.12.), was die Bewertungsdebatte anheizt. Robotik: Black Forest Labs übernimmt das Zürcher ETH-Spin-off Mimic; die Schweizer Robotik-Finanzierung liegt 2026 bisher 45 % unter dem Vorjahr.",
-      "Donnerstag, 17.12.: Die EZB entschied um 14:15 Uhr; eine Reuters-Umfrage unter 71 Ökonomen erwartete eine Anhebung um 0,25 Punkte auf 2,75 %, die Inflation im Euroraum lag im November bei 3,7 %. Der Handelsbericht zum 17.12. (Schluss, EZB-Ergebnis, Micron-Zahlen nach US-Schluss) war bei der Recherche nicht belegbar und wird nachgetragen, sobald Quellen vorliegen. Heute, Freitag: Bank-of-Japan-Entscheid und der große Verfallstag."
+      "Europa: Der DAX stieg am Freitag um 1,15 % auf 25.464,88 Punkte und schloss die Woche mit +0,6 % ab. Er eroberte am Donnerstag die 200-Tage-Linie zurück und am Freitag die 21-Tage-Linie. MDAX +0,95 % auf 30.217,33 Punkte, Euro Stoxx 50 rund +1,2 %. Ein Marktkommentator sprach von „vorsichtiger Weihnachtsstimmung“.",
+      "Einzelwerte Europa: MTU fiel um 8,8 % auf den tiefsten Stand seit Mitte Juni, im Umfeld von Übernahmespekulationen um Melrose Industries. TKMS gewann 7,5 % nach einer Kaufempfehlung, Infineon 4,3 % (stärkster DAX-Wert), Aixtron 4,7 %. Auto1 verlor rund 1 % nach einer Morgan-Stanley-Studie mit Kursziel 13,50 Euro.",
+      "USA: Die Wall Street schloss am Freitag im Plus. Dow +1,23 % auf 49.575, S&P 500 +1,46 % auf 7.301, Nasdaq Composite +1,92 % auf 24.888. Der S&P 500 legte damit den dritten Tag in Folge um mehr als 1 % zu und kam auf ein Wochenplus von rund 3,3 %.",
+      "Einzelwerte USA: Cisco stieg um 4 % auf ein Rekordhoch. Micron gab nach den Zahlen vom 17.12. nach, obwohl CNBC den Umsatz als mehr als vervierfacht beschreibt; Anleger reagierten auf Kommentare zum NAND-Geschäft. Nike fiel um 3 % nach einem verfehlten Quartal.",
+      "Konjunktur und Zinsen: Die EZB hat am 17.12. den Einlagesatz um 0,25 Punkte auf 2,75 % angehoben. Laut Aktiencheck rechnen Futures mit rund 84 bis 85 % Wahrscheinlichkeit für eine weitere Fed-Erhöhung im Januar. Die US-Einzelhandelsumsätze stagnierten im November, die Industrieproduktion ging leicht zurück; die US-Rendite zehnjähriger Anleihen liegt bei rund 4,98 %.",
+      "Rohstoffe und Dollar: Öl steuert auf einen Wochengewinn von rund 5 % zu (WTI 81,25 $). Gold fiel am Freitag um 1,4 % auf rund 3.641 $ und verlor die zweite Woche in Folge; Silber notierte bei rund 42,76 $. Der Dollar-Index blieb mit etwa 106 nahe seinem Jahreshoch.",
+      "Quanten und Robotik: Quantenwerte erholten sich am Freitag deutlich, nachdem die Debatte über rund 900 Mio. $ netto Insider-Verkäufe seit 2021 die Titel belastet hatte. Im Robotikbereich liegt die Schweizer Finanzierung 2026 laut HumanoidMegaHub bisher 45 % unter dem Vorjahr; die Übernahme von Mimic Robotics durch Black Forest Labs ist bisher nur als Meldungsüberschrift belegt.",
+      "Ausblick: Der Verfall der Quartalsoptionen am 18.12. ist vorbei. Als Nächstes stehen am 23.12. die US-PCE-Inflation (14:30 Uhr) und am 25.12. der Krypto-Optionsverfall bei Deribit an. Die Anleger achten darauf, ob die Jahresendrally trägt."
     ]
   },
   "indices": [
@@ -122,145 +122,89 @@
   "movers": {
     "gainers": [
       {
-        "name": "Micron",
-        "ticker": "MU",
-        "region": "US",
-        "changePct": 7.88,
-        "price": 801.79,
-        "currency": "USD",
-        "reason": "Apple vergibt einen Speicherauftrag über 8,5 Mrd. $ für eigene 5G-Modems; Zahlen am 17.12. nach US-Schluss.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "The Motley Fool (16.12.)",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-        }
-      },
-      {
-        "name": "AMD",
-        "ticker": "AMD",
-        "region": "US",
-        "changePct": 9.3,
-        "price": null,
-        "currency": "USD",
-        "reason": "Teil der breiten Chip-Rally nach Signalen für mehr US-Exporte nach China.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "The Motley Fool (16.12.)",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-        }
-      },
-      {
-        "name": "Nvidia",
-        "ticker": "NVDA",
-        "region": "US",
-        "changePct": 3.4,
-        "price": 123.28,
-        "currency": "USD",
-        "reason": "Erholung mit dem Halbleitersektor; laut Bessent dürfen Chips bis einschließlich H200 nach China.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "The Motley Fool (16.12.)",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-        }
-      },
-      {
-        "name": "Singulus",
-        "ticker": "SNG",
+        "name": "TKMS",
+        "ticker": "TKMS",
         "region": "DE",
-        "changePct": 13.7,
+        "changePct": 7.5,
         "price": null,
         "currency": "EUR",
-        "reason": "Deutsche-Bank-Analyst Michael Kuhn: Jede positive Nachricht zur SpaceX-Partnerschaft kann die Aktie weiter treiben.",
+        "reason": "MDAX-Spitze nach einer Kaufempfehlung (laut dpa-AFX).",
         "tradeRepublic": null,
         "source": {
-          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+          "name": "dpa-AFX / ariva (Schluss 18.12.)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
+        }
+      },
+      {
+        "name": "Aixtron",
+        "ticker": "AIXA",
+        "region": "DE",
+        "changePct": 4.7,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Mit der Chip-Erholung im Plus; im Bericht wird kein eigener Grund genannt.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "dpa-AFX / ariva (Schluss 18.12.)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
         }
       },
       {
         "name": "Infineon",
         "ticker": "IFX",
         "region": "DE",
-        "changePct": 1.2,
+        "changePct": 4.3,
         "price": null,
         "currency": "EUR",
-        "reason": "Stärkster DAX-Wert; positive Branchennachrichten (STMicro/AWS, Samsung-Ausbau in Texas).",
+        "reason": "Stärkster DAX-Wert; im Bericht wird kein eigener Grund genannt.",
         "tradeRepublic": null,
         "source": {
-          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+          "name": "dpa-AFX / ariva (Schluss 18.12.)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
+        }
+      },
+      {
+        "name": "Cisco",
+        "ticker": "CSCO",
+        "region": "US",
+        "changePct": 4.0,
+        "price": null,
+        "currency": "USD",
+        "reason": "Rekordhoch; im Bericht wird kein eigener Grund genannt.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Investrade Market Review (18.12.)",
+          "url": "https://investrade.com/market-review-december-18-2026/"
         }
       }
     ],
     "losers": [
       {
-        "name": "Rheinmetall",
-        "ticker": "RHM",
+        "name": "MTU Aero Engines",
+        "ticker": "MTX",
         "region": "DE",
-        "changePct": -5.2,
+        "changePct": -8.8,
         "price": null,
         "currency": "EUR",
-        "reason": "Größter DAX-Verlierer; laut Citigroup zweifeln Anleger weiter an den gekappten Zielen für 2030.",
+        "reason": "Tiefster Stand seit Mitte Juni; Spekulationen über einen Übernahmekampf um Melrose Industries.",
         "tradeRepublic": null,
         "source": {
-          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+          "name": "dpa-AFX / ariva (Schluss 18.12.)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
         }
       },
       {
-        "name": "TKMS",
-        "ticker": "TKMS",
-        "region": "DE",
-        "changePct": -6.7,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Schwächster MDAX-Wert, nachdem Citi die Kaufempfehlung gestrichen hat.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
-        }
-      },
-      {
-        "name": "Stellantis",
-        "ticker": "STLA",
+        "name": "Nike",
+        "ticker": "NKE",
         "region": "US",
-        "changePct": -9.6,
+        "changePct": -3.0,
         "price": null,
         "currency": "USD",
-        "reason": "Berichte über verzögerte Zahlungen an Zulieferer.",
+        "reason": "Verfehltes Quartal.",
         "tradeRepublic": null,
         "source": {
-          "name": "The Motley Fool (16.12.)",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
-        }
-      },
-      {
-        "name": "Hella",
-        "ticker": "HLE",
-        "region": "DE",
-        "changePct": -3.8,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Senkt die Margenziele.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
-        }
-      },
-      {
-        "name": "Puma",
-        "ticker": "PUM",
-        "region": "DE",
-        "changePct": -3.6,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Dritter Verlusttag nach der Gewinnwarnung; zeitweise tiefster Stand seit über einem Jahr.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
+          "name": "Investrade Market Review (18.12.)",
+          "url": "https://investrade.com/market-review-december-18-2026/"
         }
       }
     ]
@@ -426,51 +370,15 @@
   ],
   "experts": [
     {
-      "name": "Andreas Lipkow",
-      "firm": "CMC Markets",
-      "topic": "DAX",
-      "stance": "bearish",
-      "view": "Der DAX müsse die Hoffnung auf eine Jahresendrally abhaken, nachdem er unter die 200-Tage-Linie gefallen ist.",
-      "date": "2026-12-16",
-      "source": {
-        "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
-      }
-    },
-    {
       "name": null,
       "firm": "Citigroup",
       "topic": "Rüstung (Rheinmetall, TKMS)",
       "stance": "bearish",
-      "view": "Streicht die Kaufempfehlung für TKMS; im Rüstungsausblick 2027 heißt es, Anleger zweifelten an Rheinmetalls Zielen für 2030.",
+      "view": "Streicht die Kaufempfehlung für TKMS; Anleger zweifelten an Rheinmetalls Zielen für 2030.",
       "date": "2026-12-16",
       "source": {
         "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
         "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
-      }
-    },
-    {
-      "name": "Michael Kuhn",
-      "firm": "Deutsche Bank",
-      "topic": "Singulus",
-      "stance": "bullish",
-      "view": "Jede positive Neuigkeit zur SpaceX-Partnerschaft könne die Aktie weiter antreiben.",
-      "date": "2026-12-16",
-      "source": {
-        "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
-      }
-    },
-    {
-      "name": null,
-      "firm": "Morgan Stanley",
-      "topic": "General Dynamics",
-      "stance": "bearish",
-      "view": "Stuft General Dynamics doppelt ab, von Overweight auf Underweight.",
-      "date": "2026-12-16",
-      "source": {
-        "name": "Investrade Market Review (16.12.)",
-        "url": "https://investrade.com/market-review-december-16-2026/"
       }
     },
     {
@@ -496,58 +404,115 @@
         "name": "TheStreet (15.12.)",
         "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
       }
-    }
-  ],
-  "news": [
+    },
     {
-      "topic": "Quanten",
-      "title": "Insider verkaufen Quanten-Aktien für rund 900 Mio. $ netto",
-      "summary": "Seit Ende 2021 haben Insider bei IonQ, Rigetti und D-Wave netto rund 900 Mio. $ mehr verkauft als gekauft. Der Autor nennt Kurs-Umsatz-Verhältnisse über 30 nicht nachhaltig; Rigetti und D-Wave seien „well into bubble territory“.",
-      "impact": "Belastet IONQ, RGTI und QBTS über die Bewertungsdebatte; Steuerverkäufe aus Aktienvergütung sind laut Autor nicht automatisch negativ.",
-      "date": "2026-12-15",
+      "name": "Shaqeal Kirunda",
+      "firm": "Morgan Stanley",
+      "topic": "Auto1",
+      "stance": "neutral",
+      "view": "Studie mit Kursziel 13,50 Euro für Auto1; die Aktie gab nach der Studie rund 1 % nach.",
+      "date": "2026-12-18",
       "source": {
-        "name": "The Motley Fool (15.12.)",
-        "url": "https://www.fool.com/investing/2026/12/15/quantum-computing-stocks-ionq-rigetti-and-dwave-send-shockwaves-through-wall-street-with-900-million-warning/"
+        "name": "dpa-AFX / ariva (Schluss 18.12.)",
+        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
       }
     },
     {
-      "topic": "Makro",
-      "title": "Reuters-Umfrage: EZB dürfte erneut erhöhen",
-      "summary": "71 Ökonomen erwarten am Donnerstag eine Anhebung auf 2,75 %; 46 davon sehen darin den Höchststand. Die Eurozone-Inflation sank im November auf 3,7 % (Oktober 4,0 %), die Kerninflation liegt bei 2,1 %.",
-      "impact": "Wichtig für DAX, Euro und Anleihen; eine Erhöhung ist weitgehend eingepreist.",
-      "date": "2026-12-16",
-      "source": {
-        "name": "aktiencheck.de (Reuters-Umfrage)",
-        "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-am-17-dezember-zinserhoehung-auf-275-prozent-im-blick"
-      }
-    },
-    {
-      "topic": "Forschung",
-      "title": "KI-Agenten entwerfen günstigere Quantenschaltungen",
-      "summary": "Google DeepMind und Google Quantum AI zeigen in einem Preprint, dass KI-Agenten Quantenschaltungen günstiger entwerfen; die Kosten einer Fusionssimulation sanken um das 11,8-Fache.",
-      "impact": "Forschungsfortschritt im Quantenbereich; direkte Auswirkung auf börsennotierte Quantenwerte ist offen.",
-      "date": "2026-12-10",
-      "source": {
-        "name": "NewsLantern / Interesting Engineering",
-        "url": "https://newslantern.com/news/27990/2026-12-10/seven-quantum-computing-breakthroughs-that-defined-2026-from-fault"
-      }
-    },
-    {
-      "topic": "Halbleiter",
-      "title": "USA öffnen China für mehr Chips",
-      "summary": "Nach dem Treffen von Trump und Xi sagte Finanzminister Bessent, Nvidia-Chips bis einschließlich H200 dürften nach China; modernere Chips bleiben gesperrt. Der Halbleiterindex SOX stieg rund 6 %.",
-      "impact": "Stützt Nvidia, AMD, Micron und Halbleiter-ETFs; Handelsminister Lutnick sagt am Donnerstag im Senat zu den Exportregeln aus.",
+      "name": null,
+      "firm": "Morgan Stanley",
+      "topic": "General Dynamics",
+      "stance": "bearish",
+      "view": "Stuft General Dynamics von Overweight auf Underweight ab.",
       "date": "2026-12-16",
       "source": {
         "name": "Investrade Market Review (16.12.)",
         "url": "https://investrade.com/market-review-december-16-2026/"
       }
+    }
+  ],
+  "news": [
+    {
+      "topic": "Quanten",
+      "title": "Quantenwerte erholen sich kräftig, Jahresverluste bleiben hoch",
+      "summary": "Am Freitag stiegen IonQ, Rigetti und D-Wave deutlich; im Jahresverlauf liegen D-Wave rund 61 %, Rigetti rund 42 % und IonQ rund 19 % im Minus (Intraday-Stand).",
+      "impact": "Die Erholung bleibt volatil; IONQ, RGTI und QBTS reagieren stark auf Branchennachrichten und die Insider-Debatte.",
+      "date": "2026-12-18",
+      "source": {
+        "name": "24/7 Wall St. (18.12.)",
+        "url": "https://247wallst.com/investing/2026/12/18/d-wave-quantum-jumps-8-as-quantum-stocks-rally-for-another-session-but-qbts-stock-is-still-down-61-in-2026/"
+      }
+    },
+    {
+      "topic": "Halbleiter",
+      "title": "Micron: Umsatz mehr als vervierfacht, Aktie dennoch schwächer",
+      "summary": "Micron legte Quartalszahlen am 17.12. nach US-Schluss vor. Laut CNBC-Überschrift stieg der Umsatz mehr als auf das Vierfache, die Aktie fiel trotzdem; Kommentare zum NAND-Geschäft belasteten.",
+      "impact": "Wichtig für Speicherchip-Werte und den Nasdaq 100; Apples Speicherauftrag über 8,5 Mrd. $ bleibt ein Stützpunkt.",
+      "date": "2026-12-18",
+      "source": {
+        "name": "CNBC (17.12.)",
+        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "Fed-Erhöhung im Januar weitgehend eingepreist",
+      "summary": "Laut Aktiencheck sehen Futures rund 84 bis 85 % Wahrscheinlichkeit für eine Zinserhöhung im Januar; steigende Realrenditen nach Erzeugerpreisen und Aussagen von NY-Fed-Chef Williams stützen den Dollar.",
+      "impact": "Belastet Gold, Krypto und Wachstumswerte; stützt den Dollar.",
+      "date": "2026-12-18",
+      "source": {
+        "name": "aktiencheck.de (Wochenbilanz Gold, 18.12.)",
+        "url": "https://aktiencheck.de/artikel/goldpreis-zweites-wochenminus-platin-palladium-im-plus-wochenbilanz-18-12-2026"
+      }
+    },
+    {
+      "topic": "Rüstung",
+      "title": "MTU fällt auf tiefsten Stand seit Juni",
+      "summary": "Die MTU-Aktie verlor am Freitag 8,8 %; Anleger spekulieren über einen möglichen Übernahmekampf um Melrose Industries.",
+      "impact": "Belastet MTU und die Luftfahrtzulieferer; der DAX insgesamt zog trotzdem an.",
+      "date": "2026-12-18",
+      "source": {
+        "name": "dpa-AFX / ariva (Schluss 18.12.)",
+        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
+      }
+    },
+    {
+      "topic": "Energie",
+      "title": "Ölpreis mit Wochengewinn von rund 5 %",
+      "summary": "WTI schloss am Freitag bei rund 81,25 $ und lag damit wöchentlich etwa 5 % im Plus.",
+      "impact": "Belastet Airlines, stützt Ölwerte; kann die Inflationssorgen verstärken.",
+      "date": "2026-12-18",
+      "source": {
+        "name": "Investrade Market Review (18.12.)",
+        "url": "https://investrade.com/market-review-december-18-2026/"
+      }
+    },
+    {
+      "topic": "Rüstung",
+      "title": "Rheinmetall: Analysten im Schnitt bei rund 1.151 €",
+      "summary": "Laut Aktiencheck (18.12.) sehen 22 Analysten im Schnitt 1.151 € Kursziel, 16 raten zum Kauf, 6 zum Halten. Die Spanne reicht von 880 bis 1.735 €; die Citigroup zweifelt an den gekappten Zielen für 2030.",
+      "impact": "Hält die Bewertungsdebatte um Rüstungswerte offen; die Analystenmehrheit bleibt positiv.",
+      "date": "2026-12-18",
+      "source": {
+        "name": "aktiencheck.de (18.12.)",
+        "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-smart155-kursziele-880-bis-1735-euro-18-dezember-2026"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "EZB erhöht Leitzins auf 2,75 %",
+      "summary": "Der Einlagesatz steigt um 0,25 Punkte von 2,50 % auf 2,75 %, wirksam ab 23.12.2026.",
+      "impact": "Wirkt auf Euro, Anleihen und Bankwerte; die Erhöhung war laut Umfragen weitgehend erwartet.",
+      "date": "2026-12-17",
+      "source": {
+        "name": "EZB, Geldpolitische Beschlüsse (17.12.)",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.de.html"
+      }
     },
     {
       "topic": "Halbleiter",
       "title": "Apple vergibt 8,5-Mrd.-$-Auftrag an Micron",
-      "summary": "Micron liefert Speicher für Apples eigene 5G-Modems aus dem Werk in Virginia; die Aktie stieg um 7,9 %. Zahlen folgen am Donnerstag, Optionen preisen rund 8 % Bewegung ein.",
-      "impact": "Richtungsweisend für Speicherchips und den Nasdaq 100.",
+      "summary": "Micron liefert Speicher für Apples eigene 5G-Modems aus dem Werk in Virginia; die Aktie stieg am 16.12. um 7,9 %.",
+      "impact": "Richtungsweisend für Speicherchips.",
       "date": "2026-12-16",
       "source": {
         "name": "The Motley Fool (16.12.)",
@@ -555,43 +520,10 @@
       }
     },
     {
-      "topic": "Quanten",
-      "title": "D-Wave verkauft erstes Gate-Modell-System",
-      "summary": "D-Wave hat einen Kaufvertrag über 15 Mio. $ für ein 17-Qubit-Gate-Modell-System abgeschlossen, den ersten Kunden für diese Technik.",
-      "impact": "Kann D-Wave und andere Quantenwerte wie Rigetti und IonQ bewegen; Details im Reiter „Zahlen“.",
-      "date": "2026-12-16",
-      "source": {
-        "name": "Investrade Market Review (16.12.)",
-        "url": "https://investrade.com/market-review-december-16-2026/"
-      }
-    },
-    {
-      "topic": "Makro",
-      "title": "Schwache US-Daten, Fed bleibt hart",
-      "summary": "Einzelhandel ±0,0 %, Industrieproduktion −0,1 %, Einkaufsmanagerindex 51,3. NY-Fed-Chef Williams erwartet 2027 weitere Zinserhöhungen; der Dollar-Index erreichte ein 21-Monats-Hoch.",
-      "impact": "Starker Dollar und hohe Zinsen belasten Gold, Krypto und Wachstumswerte.",
-      "date": "2026-12-16",
-      "source": {
-        "name": "Investrade Market Review (16.12.)",
-        "url": "https://investrade.com/market-review-december-16-2026/"
-      }
-    },
-    {
-      "topic": "Rüstung",
-      "title": "Rheinmetall und TKMS unter Druck",
-      "summary": "Rheinmetall fiel um 5,2 %, TKMS um 6,7 % nach gestrichener Kaufempfehlung von Citi. Die Rheinmetall-Aktie hat sich 2026 etwa halbiert.",
-      "impact": "Belastet Rüstungswerte und europäische Verteidigungs-ETFs.",
-      "date": "2026-12-16",
-      "source": {
-        "name": "dpa-AFX / finanzen.net (Schluss 16.12.)",
-        "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-16121277"
-      }
-    },
-    {
-      "topic": "Energie",
-      "title": "Ölpreise ziehen wieder an",
-      "summary": "WTI schloss bei 78,34 $ (+3,0 %), Brent bei 86,18 $ (+3,6 %); die US-Rohöllager sanken um 2,1 Mio. Barrel.",
-      "impact": "Belastet Airlines, stützt Ölwerte; kann die Inflationssorgen verstärken.",
+      "topic": "Halbleiter",
+      "title": "USA öffnen China für mehr Chips",
+      "summary": "Finanzminister Bessent sagte, Nvidia-Chips bis einschließlich H200 dürften nach China verkauft werden; modernere Chips bleiben gesperrt. Der Halbleiterindex SOX stieg am 16.12. um rund 6 %.",
+      "impact": "Stützt Nvidia, AMD, Micron und Halbleiter-ETFs; Handelsminister Lutnick sagt im Senat zu den Exportregeln aus.",
       "date": "2026-12-16",
       "source": {
         "name": "Investrade Market Review (16.12.)",
@@ -600,10 +532,10 @@
     },
     {
       "topic": "Robotik",
-      "title": "Black Forest Labs kauft Zürcher Humanoid-Spin-off Mimic",
-      "summary": "Das KI-Labor übernimmt das ETH-Spin-off Mimic Robotics aus Zürich in einem neunstelligen Deal.",
-      "impact": "Zeigt das Interesse großer KI-Labore an physischer KI; börsennotierte Humanoid-Werte wie UBTech und Tesla stehen im Fokus.",
-      "date": "2026-12-10",
+      "title": "Schweizer Robotik-Finanzierung 2026 deutlich rückläufig",
+      "summary": "Laut HumanoidMegaHub flossen 2026 bisher 51,2 Mio. $ in 7 Runden in Schweizer Robotikfirmen, 45 % weniger als im Vorjahr.",
+      "impact": "Kapitalmangel bremst Start-ups wie Embodied AI (Lausanne); börsennotierte Humanoid-Werte wie UBTech und Tesla (Optimus) bleiben die Alternative.",
+      "date": "2026-12-16",
       "source": {
         "name": "HumanoidMegaHub (Schweiz-Übersicht)",
         "url": "https://www.humanoidmegahub.com/reports/countries/switzerland"
@@ -623,7 +555,7 @@
     {
       "topic": "Makro",
       "title": "Strategen senken S&P-500-Ziele für 2027",
-      "summary": "J.P. Morgan senkt das Jahresendziel 2027 auf 7.700 Punkte, Jefferies auf 8.200 Punkte. Die Märkte preisen laut Bloomberg-Futures rund 80 bis 85 % Chance auf eine Zinserhöhung im Januar ein.",
+      "summary": "J.P. Morgan senkt das Jahresendziel 2027 auf 7.700 Punkte, Jefferies auf 8.200 Punkte.",
       "impact": "Dämpft die Erwartungen an US-Aktien und Welt-ETFs zum Jahreswechsel.",
       "date": "2026-12-15",
       "source": {
@@ -632,14 +564,14 @@
       }
     },
     {
-      "topic": "Krypto",
-      "title": "Bitcoin unter 46.000 Dollar",
-      "summary": "Bitcoin notierte am Dienstag bei rund 45.357 $ (−2,14 %); starker Dollar und Zinssorgen bremsen den Markt.",
-      "impact": "Belastet Krypto-Werte wie Bitcoin, Ethereum, Solana und XRP.",
+      "topic": "Quanten",
+      "title": "Insider verkaufen Quanten-Aktien für rund 900 Mio. $ netto",
+      "summary": "Seit Ende 2021 haben Insider bei IonQ (485 Mio. $), Rigetti (83 Mio. $) und D-Wave (332 Mio. $) netto verkauft. Der Autor nennt Bewertungen über 30 nicht nachhaltig; Steuerverkäufe aus Aktienvergütung seien nicht automatisch negativ.",
+      "impact": "Belastet IONQ, RGTI und QBTS über die Bewertungsdebatte.",
       "date": "2026-12-15",
       "source": {
-        "name": "Vista Partners (Tagesbericht 15.12.)",
-        "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+        "name": "The Motley Fool (15.12.)",
+        "url": "https://www.fool.com/investing/2026/12/15/quantum-computing-stocks-ionq-rigetti-and-dwave-send-shockwaves-through-wall-street-with-900-million-warning/"
       }
     },
     {
@@ -667,20 +599,6 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-18",
-      "time": null,
-      "event": "Zinsentscheid Bank of Japan",
-      "detail": "Sitzung der japanischen Notenbank.",
-      "why": "Kann Yen und Nikkei bewegen."
-    },
-    {
-      "date": "2026-12-18",
-      "time": null,
-      "event": "Verfall Quartalsoptionen und -futures",
-      "detail": "Großer Verfallstermin (Hexensabbat).",
-      "why": "Kann zu stärkeren Schwankungen führen."
-    },
-    {
       "date": "2026-12-23",
       "time": "14:30",
       "event": "US-PCE-Inflation",
@@ -696,11 +614,14 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 21.12.2026 06:58 Uhr; 44 Kurse geladen.",
-    "Gold/Silber: Preisangaben in Quellen sind teils von 11.12.; Kurse im Reiter kommen vom Skript, nicht aus Textquellen.",
-    "CNBC-Strategistenumfrage zum S&P-500-Ausblick 2027 war nicht abrufbar; Ziele nur aus Einzelberichten (J.P. Morgan 7.700, Jefferies 8.200 Punkte, 15.12.).",
-    "Rheinmetall-Analystenkonsens (22 Analysten) stammt aus einer Quelle mit Stand 10.12.; Kurs im Prognose-Eintrag ist der Xetra-Schluss vom 10.12.",
-    "Stand 18.12.2026 07:30 Uhr (vor Xetra-Eröffnung): Marktdatum bleibt 16.12.2026, da der Handel vom 17.12. nicht belegbar war. Neue Nacht- oder Vorbörsenmeldungen konnten nicht verlässlich abgerufen werden; Kursfelder kommen stündlich vom Skript."
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance; letzter Lauf 21.12.2026 06:58 Uhr.",
+    "Marktdatum 18.12.2026 (Freitag, letzter Handelstag vor dem Wochenende). Die Schlusszahlen der Indizes stammen aus dpa-AFX und Investrade (Drittquellen).",
+    "EZB-Entscheid vom 17.12. (Zinserhöhung auf 2,75 %) ist belegt; die Projektionen für 2027 aus der EZB-Seite wurden nicht verlässlich geprüft und stehen deshalb nicht im Text.",
+    "Micron-Quartalszahlen: Umsatz-, EPS- und Guidance-Details nicht abrufbar; verwendet werden nur die CNBC-Überschrift und Investrade.",
+    "Mimic Robotics: Übernahme durch Black Forest Labs nur als Meldungsüberschrift belegt, nicht im Artikeltext bestätigt.",
+    "Fed-Zinsstand ist in den Quellen widersprüchlich (4,00–4,25 % bzw. 4,25 %); deshalb wird er nicht genannt.",
+    "CNBC-Strategistenumfrage zum S&P-500-Ausblick 2027 nicht abrufbar; Ziele nur aus Einzelberichten (J.P. Morgan 7.700, Jefferies 8.200 Punkte, 15.12.).",
+    "Rheinmetall-Konsens (22 Analysten, Stand 18.12.) laut aktiencheck; namentlich nur 9 Häuser genannt."
   ],
   "tiles": [
     {
@@ -3268,13 +3189,13 @@
       "name": "Rheinmetall",
       "ticker": "RHM",
       "currency": "EUR",
-      "price": 814.0,
-      "priceDate": "2026-12-10",
-      "rating": "Kaufen (Yahoo-Gesamtvotum)",
+      "price": 780.1,
+      "priceDate": "2026-12-18",
+      "rating": "Kaufen (16 Kauf, 6 Halten, 0 Verkauf; aktiencheck)",
       "analysts": 22,
       "target": {
         "low": 880,
-        "avg": 1147,
+        "avg": 1151,
         "high": 1735
       },
       "chances": [
@@ -3287,6 +3208,27 @@
       ],
       "voices": [
         {
+          "firm": "Deutsche Bank Research",
+          "analyst": null,
+          "rating": "Buy",
+          "target": 1350,
+          "date": "2026-11-30"
+        },
+        {
+          "firm": "Goldman Sachs",
+          "analyst": null,
+          "rating": "Buy",
+          "target": 1350,
+          "date": "2026-11-16"
+        },
+        {
+          "firm": "Barclays",
+          "analyst": null,
+          "rating": "Overweight",
+          "target": 1340,
+          "date": "2026-11-24"
+        },
+        {
           "firm": "JPMorgan",
           "analyst": "David Perry",
           "rating": "Neutral",
@@ -3294,24 +3236,17 @@
           "date": "2026-12-08"
         },
         {
-          "firm": "Deutsche Bank",
-          "analyst": null,
-          "rating": "Buy",
-          "target": 1350,
-          "date": "2026-11-30"
-        },
-        {
           "firm": "Berenberg",
           "analyst": null,
           "rating": "Hold",
           "target": 900,
-          "date": null
+          "date": "2026-11-10"
         }
       ],
-      "note": "Konsens aus 22 Analysten laut aktiencheck (Stand Kurs 10.12.); Spanne 880 bis 1.735 €. Einzelne Termine teils undatiert.",
+      "note": "Konsens aus 22 Analysten laut aktiencheck (18.12.); Spanne 880 bis 1.735 €. Die Seite nennt namentlich nur 9 Häuser.",
       "source": {
-        "name": "aktiencheck.de (Analystenkonsens 2027)",
-        "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-kursziel-2027-analysten-konsens-spanne-jpmorgan-deutsche-bank"
+        "name": "aktiencheck.de (18.12.)",
+        "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-smart155-kursziele-880-bis-1735-euro-18-dezember-2026"
       }
     }
   ],
@@ -3757,8 +3692,8 @@
       "historyUnit": "Mio. $",
       "historyNote": "Q3 2026 inklusive SkyWater-Fertigung (83,5 Mio. $).",
       "performance": {
-        "ytd": -30.9,
-        "ytdNote": "31.12.2025: 44,87 $ → 4.12.2026: 30,99 $ (selbst berechnet)",
+        "ytd": -18.9,
+        "ytdNote": "31.12.2025: 44,87 $ → 18.12.2026: ca. 36,40 $ (Intraday, 24/7 Wall St.; selbst berechnet)",
         "consensus": null
       },
       "pros": [
@@ -4064,8 +3999,8 @@
       "historyUnit": "Mio. $",
       "historyNote": "Gewinn je Aktie laut Bilanz (GAAP, verwässert). Q3 2025 durch Bewertung von Optionsscheinen verzerrt. Nach neun Monaten 10,9 Mio. $ Umsatz (Vorjahr 5,2 Mio. $).",
       "performance": {
-        "ytd": -56.8,
-        "ytdNote": "laut 24/7 Wall St. am 2.12.2026 bei 9,57 $",
+        "ytd": -42.0,
+        "ytdNote": "Jahresverlust laut 24/7 Wall St. (18.12.2026, Intraday)",
         "consensus": "Ø-Kursziel 18,99 $ (1× Strong Buy, 8× Buy, 4× Hold; 24/7 Wall St., 2.12.)"
       },
       "pros": [
@@ -4171,8 +4106,8 @@
       "historyUnit": "Mio. $",
       "historyNote": "Gewinn je Aktie laut Bilanz (GAAP). Buchungen nach neun Monaten 37,4 Mio. $ (+611 %).",
       "performance": {
-        "ytd": -67.5,
-        "ytdNote": "laut 24/7 Wall St. am 2.12.2026 bei 8,51 $",
+        "ytd": -61.0,
+        "ytdNote": "Jahresverlust laut 24/7 Wall St. (18.12.2026, Intraday)",
         "consensus": "Ø-Kursziel 23,72 $ (1× Strong Buy, 14× Buy, 2× Hold; 24/7 Wall St., 2.12.)"
       },
       "pros": [
@@ -4454,7 +4389,7 @@
       "currency": "USD",
       "changePct": 2.5,
       "period": "Schluss 18.12. 22:00 Uhr",
-      "note": "Erholt sich mit der Chip-Rally; laut Finanzminister Bessent dürfen Nvidia-Chips bis einschließlich H200 nach China.",
+      "note": "Chip-Erholung am Freitag; laut Finanzminister Bessent dürfen Nvidia-Chips bis einschließlich H200 nach China.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/NVDA"
@@ -4480,7 +4415,7 @@
       "currency": "EUR",
       "changePct": -1.38,
       "period": "Schluss 18.12. 17:37 Uhr",
-      "note": "Größter DAX-Verlierer am 16.12.; Citigroup zweifelt an den gekappten Zielen für 2030. Konsens für 2027 laut Analysten rund 1.147 €, JPMorgan Neutral (930 €).",
+      "note": "Analysten-Konsens im Schnitt bei 1.151 € (22 Analysten, 16 Kaufen); Citigroup zweifelt an den Zielen für 2030.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/RHM.DE"
@@ -4727,7 +4662,7 @@
       "currency": "USD",
       "changePct": -6.22,
       "period": "Schluss 18.12. 22:00 Uhr",
-      "note": "Speicherauftrag von Apple über 8,5 Mrd. $; Quartalszahlen am 17.12. nach US-Schluss.",
+      "note": "Quartalszahlen am 17.12.: Umsatz laut CNBC mehr als vervierfacht, die Aktie reagierte dennoch negativ.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/MU"
@@ -4753,7 +4688,7 @@
       "currency": "USD",
       "changePct": 11.1,
       "period": "Schluss 18.12. 22:00 Uhr",
-      "note": "Q3-Umsatz 173,8 Mio. $ (+336 %), Jahresprognose 505–515 Mio. $; Details im Reiter „Zahlen“.",
+      "note": "Am Freitag kräftige Erholung im Quantensektor; Q3-Zahlen über Erwartung. Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/IONQ"
@@ -4766,7 +4701,7 @@
       "currency": "USD",
       "changePct": 17.42,
       "period": "Schluss 18.12. 22:00 Uhr",
-      "note": "Q3-Umsatz deutlich unter Erwartung; das Jahresziel hängt an der Abnahme eines Systems in Indien. Details im Reiter „Zahlen“.",
+      "note": "Am Freitag kräftige Erholung im Quantensektor; Q3-Umsatz unter Erwartung. Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/RGTI"
@@ -4779,7 +4714,7 @@
       "currency": "USD",
       "changePct": 11.8,
       "period": "Schluss 18.12. 22:00 Uhr",
-      "note": "Erster Kunde für ein Gate-Modell-System: 17 Qubits für 15 Mio. $ (16.12.); Details im Reiter „Zahlen“.",
+      "note": "Am Freitag kräftige Erholung im Quantensektor; der Jahresverlust bleibt hoch. Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/QBTS"
@@ -4881,9 +4816,9 @@
         },
         {
           "date": "2026-12-10",
-          "text": "Das KI-Labor Black Forest Labs übernimmt das ETH-Spin-off Mimic Robotics (Zürich) in einem neunstelligen Deal.",
+          "text": "Meldungsüberschrift (10.12.): Black Forest Labs übernimmt das ETH-Spin-off Mimic Robotics. Im Artikel von Startup-Ticker (datiert 2024, Seed 2,5 Mio. $) nicht belegt; eine zweite Bestätigung fehlt noch.",
           "source": {
-            "name": "HumanoidMegaHub (Schweiz-Übersicht)",
+            "name": "HumanoidMegaHub (Schweiz-Übersicht); Startup-Ticker",
             "url": "https://www.humanoidmegahub.com/reports/countries/switzerland"
           }
         },
@@ -4908,9 +4843,17 @@
     {
       "topic": "Quanten",
       "title": "Quantencomputing: Durchbrüche und Branche 2026",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "summary": "Die wichtigsten Forschungsschritte des Jahres; börsennotierte Werte im Depot-Reiter unter „Quanten“.",
       "items": [
+        {
+          "date": "2026-12-18",
+          "text": "Am Freitag kräftige Erholung im Quantensektor (Intraday: IonQ rund +10 %, Rigetti rund +14 %, D-Wave rund +8 %). Im Jahresverlauf liegen D-Wave rund 61 %, Rigetti rund 42 % und IonQ rund 19 % im Minus.",
+          "source": {
+            "name": "24/7 Wall St. (18.12.)",
+            "url": "https://247wallst.com/investing/2026/12/18/d-wave-quantum-jumps-8-as-quantum-stocks-rally-for-another-session-but-qbts-stock-is-still-down-61-in-2026/"
+          }
+        },
         {
           "date": "2026-12-15",
           "text": "Insider haben bei IonQ, Rigetti und D-Wave seit Ende 2021 netto rund 900 Mio. $ verkauft (IonQ 485 Mio. $, Rigetti 83 Mio. $, D-Wave 332 Mio. $); Käufe im selben Zeitraum deutlich kleiner.",
