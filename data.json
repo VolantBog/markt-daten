@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-21T09:58:08+01:00",
+  "generatedAt": "2026-12-21T10:57:40+01:00",
   "marketDate": "2026-12-18",
   "marketDateLabel": "Freitag, 18. Dezember 2026",
   "summary": {
@@ -20,51 +20,51 @@
     {
       "name": "DAX",
       "region": "DE",
-      "value": 25698.27,
-      "changePct": 0.92,
+      "value": 25674.34,
+      "changePct": 0.82,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EGDAXI"
       },
-      "period": "live 21.12. 09:43 Uhr",
+      "period": "live 21.12. 10:42 Uhr",
       "about": "Die 40 größten börsennotierten Unternehmen Deutschlands, gewichtet nach frei handelbarem Börsenwert. Performance-Index: Dividenden werden eingerechnet. Schwergewichte sind u. a. SAP, Siemens und Allianz.",
       "chart": "DAX"
     },
     {
       "name": "MDAX",
       "region": "DE",
-      "value": 30414.33,
-      "changePct": 0.65,
+      "value": 30460.21,
+      "changePct": 0.8,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EMDAXI"
       },
-      "period": "live 21.12. 09:43 Uhr",
+      "period": "live 21.12. 10:42 Uhr",
       "about": "Die 50 mittelgroßen deutschen Unternehmen direkt unterhalb des DAX; stärker auf Binnenwirtschaft, Industrie und Immobilien ausgerichtet."
     },
     {
       "name": "Euro Stoxx 50",
       "region": "EU",
-      "value": 6158.52,
-      "changePct": 0.62,
+      "value": 6157.46,
+      "changePct": 0.6,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
       },
-      "period": "live 21.12. 09:43 Uhr",
+      "period": "live 21.12. 10:42 Uhr",
       "about": "Die 50 größten Unternehmen der Eurozone, etwa ASML, LVMH, SAP und TotalEnergies. Wichtigster Maßstab für Aktien aus dem Euroraum.",
       "chart": "Euro Stoxx 50"
     },
     {
       "name": "FTSE 100",
       "region": "UK",
-      "value": 10693.21,
-      "changePct": 0.08,
+      "value": 10680.27,
+      "changePct": -0.04,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EFTSE"
       },
-      "period": "live 21.12. 09:43 Uhr",
+      "period": "live 21.12. 10:42 Uhr",
       "about": "Die 100 größten Unternehmen an der Londoner Börse mit viel Rohstoff-, Pharma- und Bankenanteil; reagiert stark auf das Pfund."
     },
     {
@@ -215,9 +215,9 @@
       "ticker": "IWDA / EUNL",
       "category": "MSCI",
       "color": "#2DD4BF",
-      "price": 130.76,
+      "price": 130.69,
       "currency": "EUR",
-      "changePct": 2.39,
+      "changePct": 2.34,
       "note": "Rund 1.300 Unternehmen aus 23 Industrieländern. Schlusskurs 4.12. in Amsterdam.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -231,9 +231,9 @@
       "ticker": "VWCE",
       "category": "FTSE",
       "color": "#F472B6",
-      "price": 170.16,
+      "price": 170.06,
       "currency": "EUR",
-      "changePct": 2.22,
+      "changePct": 2.16,
       "note": "Über 3.500 Aktien aus Industrie- und Schwellenländern. Marktpreis 4.12.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -250,9 +250,9 @@
       "note": "Die 500 größten US-Unternehmen, thesaurierend.",
       "about": "Die 500 größten US-Unternehmen, gewichtet nach Börsenwert. Er steht für rund 80 % des US-Aktienmarkts und ist Basis vieler ETFs; Technologie hat das größte Gewicht.",
       "chart": "S&P 500",
-      "price": 742.5,
+      "price": 741.72,
       "currency": "EUR",
-      "changePct": 2.73,
+      "changePct": 2.62,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/SXR8.DE"
@@ -266,9 +266,9 @@
       "note": "Die 100 größten Nicht-Finanzwerte der Nasdaq, sehr techlastig.",
       "about": "Bildet den Nasdaq 100 ab: die 100 größten Nicht-Finanzunternehmen der Nasdaq, angeführt von Nvidia, Apple, Microsoft und Amazon.",
       "chart": "Nasdaq Composite",
-      "price": 1508.0,
+      "price": 1507.8,
       "currency": "EUR",
-      "changePct": 3.2,
+      "changePct": 3.19,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/SXRV.DE"
@@ -282,9 +282,9 @@
       "note": "1 Anteil = 1 g physisches Gold; Gewinne nach 12 Monaten steuerfrei.",
       "about": "Xetra-Gold: Jeder Anteil verbrieft 1 Gramm physisches Gold, verwahrt bei Clearstream in Frankfurt. Kurse in Euro je Gramm.",
       "chart": "Gold (Xetra-Gold)",
-      "price": 109.63,
+      "price": 109.64,
       "currency": "EUR",
-      "changePct": -0.7,
+      "changePct": -0.69,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/4GLD.DE"
@@ -298,9 +298,9 @@
       "note": "Physisch besichertes Silber-ETC, TER 0,49 % p. a.",
       "about": "WisdomTree Physical Silver: mit physischem Silber besichertes ETC. Der automatische Kurs kommt aus London in US-Dollar (Xetra-Kürzel VZLC liefert dort keinen Kurs).",
       "chart": "Silber (WisdomTree)",
-      "price": 38.76,
+      "price": 38.77,
       "currency": "USD",
-      "changePct": -0.82,
+      "changePct": -0.79,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/PHAG.L"
@@ -311,10 +311,10 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 45429.73,
+      "price": 45302.33,
       "currency": "USD",
-      "changePct": -2.1,
-      "period": "live 21.12. 09:58 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.38,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Sorgen vor weiteren Zinserhöhungen belasten; Strategy hält laut Vista rund 853.500 BTC.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -326,10 +326,10 @@
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1496.21,
+      "price": 1495.67,
       "currency": "USD",
-      "changePct": -2.85,
-      "period": "live 21.12. 09:58 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.89,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "note": "Schwächer als der Gesamtmarkt; 24-Stunden-Snapshot, kein Tagesschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -340,10 +340,10 @@
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 58.06,
+      "price": 58.04,
       "currency": "USD",
-      "changePct": -2.33,
-      "period": "live 21.12. 09:58 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.36,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -355,10 +355,10 @@
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.7615,
+      "price": 0.7625,
       "currency": "USD",
-      "changePct": -2.07,
-      "period": "live 21.12. 09:57 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.94,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -614,7 +614,7 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 21.12.2026 09:58 Uhr; 44 Kurse geladen.",
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 21.12.2026 10:57 Uhr; 44 Kurse geladen.",
     "Marktdatum 18.12.2026 (Freitag, letzter Handelstag vor dem Wochenende). Die Schlusszahlen der Indizes stammen aus dpa-AFX und Investrade (Drittquellen).",
     "EZB-Entscheid vom 17.12. (Zinserhöhung auf 2,75 %) ist belegt; die Projektionen für 2027 aus der EZB-Seite wurden nicht verlässlich geprüft und stehen deshalb nicht im Text.",
     "Micron-Quartalszahlen: Umsatz-, EPS- und Guidance-Details nicht abrufbar; verwendet werden nur die CNBC-Überschrift und Investrade.",
@@ -628,10 +628,10 @@
       "label": "DAX",
       "kind": "index",
       "region": "DE",
-      "value": 25698.27,
+      "value": 25674.34,
       "unit": "Pkt.",
-      "changePct": 0.92,
-      "period": "live 21.12. 09:43 Uhr",
+      "changePct": 0.82,
+      "period": "live 21.12. 10:42 Uhr",
       "chart": "DAX",
       "about": "Die 40 größten börsennotierten Unternehmen Deutschlands, gewichtet nach frei handelbarem Börsenwert. Performance-Index: Dividenden werden eingerechnet. Schwergewichte sind u. a. SAP, Siemens und Allianz."
     },
@@ -639,10 +639,10 @@
       "label": "Euro Stoxx 50",
       "kind": "index",
       "region": "EU",
-      "value": 6158.52,
+      "value": 6157.46,
       "unit": "Pkt.",
-      "changePct": 0.62,
-      "period": "live 21.12. 09:43 Uhr",
+      "changePct": 0.6,
+      "period": "live 21.12. 10:42 Uhr",
       "chart": "Euro Stoxx 50",
       "about": "Die 50 größten Unternehmen der Eurozone, etwa ASML, LVMH, SAP und TotalEnergies. Wichtigster Maßstab für Aktien aus dem Euroraum."
     },
@@ -671,70 +671,70 @@
     {
       "label": "MSCI World",
       "kind": "msci",
-      "value": 130.76,
+      "value": 130.69,
       "currency": "EUR",
-      "changePct": 2.39,
-      "period": "live 21.12. 09:42 Uhr",
+      "changePct": 2.34,
+      "period": "live 21.12. 10:42 Uhr",
       "chart": "MSCI World (EUNL)",
       "about": "iShares Core MSCI World (EUNL/IWDA): rund 1.300 Unternehmen aus 23 Industrieländern, rund 70 % davon aus den USA. Schwellenländer fehlen."
     },
     {
       "label": "FTSE All-World",
       "kind": "ftse",
-      "value": 170.16,
+      "value": 170.06,
       "currency": "EUR",
-      "changePct": 2.22,
-      "period": "live 21.12. 09:42 Uhr",
+      "changePct": 2.16,
+      "period": "live 21.12. 10:42 Uhr",
       "chart": "FTSE All-World (VWCE)",
       "about": "Vanguard FTSE All-World (VWCE): über 3.500 Aktien aus Industrie- und Schwellenländern, thesaurierend."
     },
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 45429.73,
+      "value": 45302.33,
       "currency": "USD",
-      "changePct": -2.1,
-      "period": "live 21.12. 09:58 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.38,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "chart": "Bitcoin",
       "about": "Die erste und größte Kryptowährung; die Menge ist auf 21 Mio. Coins begrenzt. Gehandelt wird rund um die Uhr, die Tagesveränderung zählt hier ab 0 Uhr UTC."
     },
     {
       "label": "Solana",
       "kind": "crypto",
-      "value": 58.06,
+      "value": 58.04,
       "currency": "USD",
-      "changePct": -2.33,
-      "period": "live 21.12. 09:58 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.36,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "chart": "Solana",
       "about": "Schnelle Blockchain für Apps und Zahlungen; plant für März 2027 ein erstes Upgrade gegen Angriffe durch Quantencomputer."
     },
     {
       "label": "XRP",
       "kind": "crypto",
-      "value": 0.7615,
+      "value": 0.7625,
       "currency": "USD",
-      "changePct": -2.07,
-      "period": "live 21.12. 09:57 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.94,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "chart": "XRP",
       "about": "Token des Ripple-Netzwerks für schnelle grenzüberschreitende Zahlungen zwischen Banken und Zahlungsdienstleistern."
     },
     {
       "label": "Gold",
       "kind": "metal",
-      "value": 109.63,
+      "value": 109.64,
       "currency": "EUR",
-      "changePct": -0.7,
-      "period": "live 21.12. 09:42 Uhr",
+      "changePct": -0.69,
+      "period": "live 21.12. 10:36 Uhr",
       "chart": "Gold (Xetra-Gold)",
       "about": "Xetra-Gold: Jeder Anteil verbrieft 1 Gramm physisches Gold, verwahrt bei Clearstream in Frankfurt. Kurse in Euro je Gramm."
     },
     {
       "label": "Silber",
       "kind": "metal",
-      "value": 38.76,
+      "value": 38.77,
       "currency": "USD",
-      "changePct": -0.82,
-      "period": "live 21.12. 09:16 Uhr",
+      "changePct": -0.79,
+      "period": "live 21.12. 10:01 Uhr",
       "chart": "Silber (WisdomTree)",
       "about": "WisdomTree Physical Silver: mit physischem Silber besichertes ETC. Der automatische Kurs kommt aus London in US-Dollar (Xetra-Kürzel VZLC liefert dort keinen Kurs)."
     }
@@ -867,7 +867,7 @@
         ],
         [
           "2026-12-21",
-          25698.27
+          25674.34
         ]
       ]
     },
@@ -1260,7 +1260,7 @@
         ],
         [
           "2026-12-21",
-          45429.73
+          45302.33
         ]
       ]
     },
@@ -1653,7 +1653,7 @@
         ],
         [
           "2026-12-21",
-          130.76
+          130.69
         ]
       ]
     },
@@ -1784,7 +1784,7 @@
         ],
         [
           "2026-12-21",
-          794.8
+          795.6
         ]
       ]
     },
@@ -2046,7 +2046,7 @@
         ],
         [
           "2026-12-21",
-          6158.52
+          6157.46
         ]
       ]
     },
@@ -2308,7 +2308,7 @@
         ],
         [
           "2026-12-21",
-          170.16
+          170.06
         ]
       ]
     },
@@ -2439,7 +2439,7 @@
         ],
         [
           "2026-12-21",
-          58.06
+          58.04
         ]
       ]
     },
@@ -2570,7 +2570,7 @@
         ],
         [
           "2026-12-21",
-          0.7615
+          0.7625
         ]
       ]
     },
@@ -2701,7 +2701,7 @@
         ],
         [
           "2026-12-21",
-          109.63
+          109.64
         ]
       ]
     },
@@ -3094,7 +3094,7 @@
         ],
         [
           "2026-12-21",
-          38.76
+          38.77
         ]
       ]
     }
@@ -4320,10 +4320,10 @@
   ],
   "quotes": {
     "FTSEAW": {
-      "price": 170.16,
+      "price": 170.06,
       "currency": "EUR",
-      "changePct": 2.22,
-      "period": "live 21.12. 09:42 Uhr",
+      "changePct": 2.16,
+      "period": "live 21.12. 10:42 Uhr",
       "note": "Über 3.500 Aktien aus Industrie- und Schwellenländern (Vanguard, Xetra VWCE).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4333,10 +4333,10 @@
       "theme": "Depot"
     },
     "MSCIWORLD": {
-      "price": 130.76,
+      "price": 130.69,
       "currency": "EUR",
-      "changePct": 2.39,
-      "period": "live 21.12. 09:42 Uhr",
+      "changePct": 2.34,
+      "period": "live 21.12. 10:42 Uhr",
       "note": "Rund 1.300 Unternehmen aus 23 Industrieländern (iShares, Xetra EUNL).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4346,10 +4346,10 @@
       "theme": "Depot"
     },
     "SP500": {
-      "price": 742.5,
+      "price": 741.72,
       "currency": "EUR",
-      "changePct": 2.73,
-      "period": "live 21.12. 09:42 Uhr",
+      "changePct": 2.62,
+      "period": "live 21.12. 10:42 Uhr",
       "note": "Die 500 größten US-Unternehmen, thesaurierend (iShares, Xetra SXR8).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4362,7 +4362,7 @@
       "price": 3.678,
       "currency": "GBP",
       "changePct": 1.88,
-      "period": "live 21.12. 09:42 Uhr",
+      "period": "live 21.12. 10:42 Uhr",
       "note": "Welt-ETF inklusive kleiner Unternehmen; der Kurs kommt derzeit aus der Londoner Notierung in Pfund.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4372,10 +4372,10 @@
       "theme": "Depot"
     },
     "NDX": {
-      "price": 1508.0,
+      "price": 1507.8,
       "currency": "EUR",
-      "changePct": 3.2,
-      "period": "live 21.12. 09:41 Uhr",
+      "changePct": 3.19,
+      "period": "live 21.12. 10:40 Uhr",
       "note": "Die 100 größten Nicht-Finanzwerte der Nasdaq, thesaurierend (iShares, Xetra SXRV).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4411,10 +4411,10 @@
       "theme": "Depot"
     },
     "RHM": {
-      "price": 794.8,
+      "price": 795.6,
       "currency": "EUR",
-      "changePct": 2.37,
-      "period": "live 21.12. 09:43 Uhr",
+      "changePct": 2.47,
+      "period": "live 21.12. 10:42 Uhr",
       "note": "Analysten-Konsens im Schnitt bei 1.151 € (22 Analysten, 16 Kaufen); Citigroup zweifelt an den Zielen für 2030.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4489,10 +4489,10 @@
       "theme": "Depot"
     },
     "SILVER": {
-      "price": 38.76,
+      "price": 38.77,
       "currency": "USD",
-      "changePct": -0.82,
-      "period": "live 21.12. 09:16 Uhr",
+      "changePct": -0.79,
+      "period": "live 21.12. 10:01 Uhr",
       "note": "Physisch besichertes Silber-ETC (TER 0,49 % p. a.); Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4502,10 +4502,10 @@
       "theme": "Depot"
     },
     "BTC": {
-      "price": 45429.73,
+      "price": 45302.33,
       "currency": "USD",
-      "changePct": -2.1,
-      "period": "live 21.12. 09:58 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.38,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Zinssorgen; die Fed hat vergangene Woche erneut erhöht.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4515,10 +4515,10 @@
       "theme": "Depot"
     },
     "XRP": {
-      "price": 0.7615,
+      "price": 0.7625,
       "currency": "USD",
-      "changePct": -2.07,
-      "period": "live 21.12. 09:57 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.94,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4528,10 +4528,10 @@
       "theme": "Depot"
     },
     "SOL": {
-      "price": 58.06,
+      "price": 58.04,
       "currency": "USD",
-      "changePct": -2.33,
-      "period": "live 21.12. 09:58 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.36,
+      "period": "live 21.12. 10:57 Uhr (seit 0 Uhr UTC)",
       "note": "Post-Quanten-Upgrade für März 2027 geplant; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4619,10 +4619,10 @@
       "theme": "Große Werte"
     },
     "SAP": {
-      "price": 189.74,
+      "price": 189.06,
       "currency": "EUR",
-      "changePct": 1.36,
-      "period": "live 21.12. 09:42 Uhr",
+      "changePct": 0.99,
+      "period": "live 21.12. 10:42 Uhr",
       "note": "Kein belegter Kurs gefunden.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4632,10 +4632,10 @@
       "theme": "Große Werte"
     },
     "SIE": {
-      "price": 260.5,
+      "price": 260.05,
       "currency": "EUR",
-      "changePct": 1.86,
-      "period": "live 21.12. 09:43 Uhr",
+      "changePct": 1.68,
+      "period": "live 21.12. 10:42 Uhr",
       "note": "Kein belegter Kurs gefunden.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4762,10 +4762,10 @@
       "theme": "Humanoide Robotik"
     },
     "GOLD": {
-      "price": 109.63,
+      "price": 109.64,
       "currency": "EUR",
-      "changePct": -0.7,
-      "period": "live 21.12. 09:42 Uhr",
+      "changePct": -0.69,
+      "period": "live 21.12. 10:36 Uhr",
       "note": "1 Anteil = 1 g physisches Gold, verwahrt bei Clearstream in Frankfurt; Gewinne nach 12 Monaten steuerfrei.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4945,5 +4945,5 @@
       ]
     }
   ],
-  "liveUpdatedAt": "2026-12-21T09:58:08+01:00"
+  "liveUpdatedAt": "2026-12-21T10:57:40+01:00"
 }
