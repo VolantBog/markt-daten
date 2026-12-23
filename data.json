@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-22T22:23:44+01:00",
+  "generatedAt": "2026-12-23T03:07:29+01:00",
   "marketDate": "2026-12-18",
   "marketDateLabel": "Freitag, 18. Dezember 2026",
   "summary": {
@@ -76,7 +76,7 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
       },
-      "period": "Schluss 22.12. 22:20 Uhr",
+      "period": "Schluss 22.12. 22:36 Uhr",
       "about": "Die 500 größten US-Unternehmen, gewichtet nach Börsenwert. Er steht für rund 80 % des US-Aktienmarkts und ist Basis vieler ETFs; Technologie hat das größte Gewicht.",
       "chart": "S&P 500"
     },
@@ -89,7 +89,7 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EIXIC"
       },
-      "period": "Schluss 22.12. 22:23 Uhr",
+      "period": "Schluss 22.12. 23:15 Uhr",
       "about": "Alle über 3.000 an der Nasdaq notierten Aktien, sehr technologielastig (Apple, Microsoft, Nvidia, Amazon). Reagiert besonders stark auf Zinsen und KI-Stimmung.",
       "chart": "Nasdaq Composite"
     },
@@ -102,20 +102,20 @@
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
       },
-      "period": "Schluss 22.12. 22:20 Uhr",
+      "period": "Schluss 22.12. 22:37 Uhr",
       "about": "Der älteste US-Index (seit 1896) mit nur 30 großen Konzernen wie Goldman Sachs, Microsoft und Caterpillar. Er ist preisgewichtet: Aktien mit hohem Kurs zählen mehr, nicht große Firmen.",
       "chart": "Dow Jones"
     },
     {
       "name": "Nikkei 225",
       "region": "JP",
-      "value": 61013.6,
-      "changePct": -0.69,
+      "value": 60477.0,
+      "changePct": -1.57,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EN225"
       },
-      "period": "Schluss 22.12. 07:45 Uhr",
+      "period": "live 23.12. 02:52 Uhr",
       "about": "Die 225 führenden Aktien der Börse Tokio, preisgewichtet. Hängt stark am Yen und an der Geldpolitik der Bank of Japan."
     }
   ],
@@ -311,10 +311,10 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 47569.96,
+      "price": 46815.35,
       "currency": "USD",
-      "changePct": 5.75,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 4.07,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Sorgen vor weiteren Zinserhöhungen belasten; Strategy hält laut Vista rund 853.500 BTC.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -326,10 +326,10 @@
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1531.99,
+      "price": 1508.91,
       "currency": "USD",
-      "changePct": 3.12,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 1.56,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "note": "Schwächer als der Gesamtmarkt; 24-Stunden-Snapshot, kein Tagesschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -340,10 +340,10 @@
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 60.4,
+      "price": 58.27,
       "currency": "USD",
-      "changePct": 4.13,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 0.45,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -355,10 +355,10 @@
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.7768,
+      "price": 0.7627,
       "currency": "USD",
-      "changePct": 3.05,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 1.18,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -614,7 +614,7 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 22.12.2026 22:23 Uhr; 44 Kurse geladen.",
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 23.12.2026 03:07 Uhr; 44 Kurse geladen.",
     "Marktdatum 18.12.2026 (Freitag, letzter Handelstag vor dem Wochenende). Die Schlusszahlen der Indizes stammen aus dpa-AFX und Investrade (Drittquellen).",
     "EZB-Entscheid vom 17.12. (Zinserhöhung auf 2,75 %) ist belegt; die Projektionen für 2027 aus der EZB-Seite wurden nicht verlässlich geprüft und stehen deshalb nicht im Text.",
     "Micron-Quartalszahlen: Umsatz-, EPS- und Guidance-Details nicht abrufbar; verwendet werden nur die CNBC-Überschrift und Investrade.",
@@ -655,7 +655,7 @@
       "value": 7318.07,
       "unit": "Pkt.",
       "changePct": -0.42,
-      "period": "Schluss 22.12. 22:20 Uhr",
+      "period": "Schluss 22.12. 22:36 Uhr",
       "chart": "S&P 500",
       "about": "Die 500 größten US-Unternehmen, gewichtet nach Börsenwert. Er steht für rund 80 % des US-Aktienmarkts und ist Basis vieler ETFs; Technologie hat das größte Gewicht."
     },
@@ -666,7 +666,7 @@
       "value": 24745.98,
       "unit": "Pkt.",
       "changePct": -1.08,
-      "period": "Schluss 22.12. 22:23 Uhr",
+      "period": "Schluss 22.12. 23:15 Uhr",
       "chart": "Nasdaq Composite",
       "about": "Alle über 3.000 an der Nasdaq notierten Aktien, sehr technologielastig (Apple, Microsoft, Nvidia, Amazon). Reagiert besonders stark auf Zinsen und KI-Stimmung."
     },
@@ -693,30 +693,30 @@
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 47569.96,
+      "value": 46815.35,
       "currency": "USD",
-      "changePct": 5.75,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 4.07,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "chart": "Bitcoin",
       "about": "Die erste und größte Kryptowährung; die Menge ist auf 21 Mio. Coins begrenzt. Gehandelt wird rund um die Uhr, die Tagesveränderung zählt hier ab 0 Uhr UTC."
     },
     {
       "label": "Solana",
       "kind": "crypto",
-      "value": 60.4,
+      "value": 58.27,
       "currency": "USD",
-      "changePct": 4.13,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 0.45,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "chart": "Solana",
       "about": "Schnelle Blockchain für Apps und Zahlungen; plant für März 2027 ein erstes Upgrade gegen Angriffe durch Quantencomputer."
     },
     {
       "label": "XRP",
       "kind": "crypto",
-      "value": 0.7768,
+      "value": 0.7627,
       "currency": "USD",
-      "changePct": 3.05,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 1.18,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "chart": "XRP",
       "about": "Token des Ripple-Netzwerks für schnelle grenzüberschreitende Zahlungen zwischen Banken und Zahlungsdienstleistern."
     },
@@ -1261,8 +1261,8 @@
           44984.32
         ],
         [
-          "2026-12-22",
-          47569.96
+          "2026-12-23",
+          46815.35
         ]
       ]
     },
@@ -1800,10 +1800,6 @@
       },
       "points": [
         [
-          "2026-11-11",
-          76.6
-        ],
-        [
           "2026-11-12",
           74.5
         ],
@@ -1918,6 +1914,10 @@
         [
           "2026-12-22",
           76.55
+        ],
+        [
+          "2026-12-23",
+          76.95
         ]
       ]
     },
@@ -2440,8 +2440,8 @@
           58.01
         ],
         [
-          "2026-12-22",
-          60.4
+          "2026-12-23",
+          58.27
         ]
       ]
     },
@@ -2571,8 +2571,8 @@
           0.7538
         ],
         [
-          "2026-12-22",
-          0.7768
+          "2026-12-23",
+          0.7627
         ]
       ]
     },
@@ -4452,10 +4452,10 @@
       "theme": "Depot"
     },
     "DRO": {
-      "price": 1.57,
+      "price": 1.547,
       "currency": "AUD",
-      "changePct": -0.0,
-      "period": "Schluss 22.12. 06:19 Uhr",
+      "changePct": -1.46,
+      "period": "live 23.12. 02:47 Uhr",
       "note": "Über 10 % im Plus: Umsatz 2026 laut Präsentation im oberen Teil der Spanne von 250–270 Mio. A$.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4504,10 +4504,10 @@
       "theme": "Depot"
     },
     "BTC": {
-      "price": 47569.96,
+      "price": 46815.35,
       "currency": "USD",
-      "changePct": 5.75,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 4.07,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Zinssorgen; die Fed hat vergangene Woche erneut erhöht.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4517,10 +4517,10 @@
       "theme": "Depot"
     },
     "XRP": {
-      "price": 0.7768,
+      "price": 0.7627,
       "currency": "USD",
-      "changePct": 3.05,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 1.18,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4530,10 +4530,10 @@
       "theme": "Depot"
     },
     "SOL": {
-      "price": 60.4,
+      "price": 58.27,
       "currency": "USD",
-      "changePct": 4.13,
-      "period": "live 22.12. 22:23 Uhr (seit 0 Uhr UTC)",
+      "changePct": 0.45,
+      "period": "live 23.12. 03:07 Uhr (seit 0 Uhr UTC)",
       "note": "Post-Quanten-Upgrade für März 2027 geplant; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4738,10 +4738,10 @@
       "theme": "Quanten"
     },
     "UBTECH": {
-      "price": 76.55,
+      "price": 76.95,
       "currency": "HKD",
-      "changePct": -2.48,
-      "period": "Schluss 22.12. 09:08 Uhr",
+      "changePct": 0.52,
+      "period": "live 23.12. 02:52 Uhr",
       "note": "Börsennotierter Hersteller humanoider Roboter (Hongkong); Kurs kommt stündlich automatisch.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4751,10 +4751,10 @@
       "theme": "Humanoide Robotik"
     },
     "SOFTBANK": {
-      "price": 4429.0,
+      "price": 4426.0,
       "currency": "JPY",
-      "changePct": -2.01,
-      "period": "Schluss 22.12. 07:30 Uhr",
+      "changePct": -0.07,
+      "period": "live 23.12. 02:52 Uhr",
       "note": "Übernimmt die Robotiksparte von ABB für 5,375 Mrd. $; damit ist ABB selbst kein Robotik-Wert mehr.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4947,5 +4947,5 @@
       ]
     }
   ],
-  "liveUpdatedAt": "2026-12-22T22:23:44+01:00"
+  "liveUpdatedAt": "2026-12-23T03:07:29+01:00"
 }
