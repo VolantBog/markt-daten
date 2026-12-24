@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-23T23:48:50+01:00",
+  "generatedAt": "2026-12-24T04:08:43+01:00",
   "marketDate": "2026-12-22",
   "marketDateLabel": "Dienstag, 22. Dezember 2026",
   "summary": {
@@ -21,7 +21,7 @@
       "name": "DAX",
       "region": "DE",
       "value": 26305.62,
-      "changePct": 2.01,
+      "changePct": 1.41,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EGDAXI"
@@ -34,7 +34,7 @@
       "name": "MDAX",
       "region": "DE",
       "value": 31218.59,
-      "changePct": 2.01,
+      "changePct": 1.25,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EMDAXI"
@@ -46,7 +46,7 @@
       "name": "Euro Stoxx 50",
       "region": "EU",
       "value": 6241.5,
-      "changePct": 1.32,
+      "changePct": 1.11,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
@@ -59,7 +59,7 @@
       "name": "FTSE 100",
       "region": "UK",
       "value": 10907.42,
-      "changePct": 1.43,
+      "changePct": 0.97,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EFTSE"
@@ -71,7 +71,7 @@
       "name": "S&P 500",
       "region": "US",
       "value": 7378.44,
-      "changePct": 0.4,
+      "changePct": 0.82,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -84,7 +84,7 @@
       "name": "Nasdaq Composite",
       "region": "US",
       "value": 25028.96,
-      "changePct": 0.05,
+      "changePct": 1.14,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EIXIC"
@@ -97,7 +97,7 @@
       "name": "Dow Jones",
       "region": "US",
       "value": 50106.46,
-      "changePct": 0.62,
+      "changePct": 0.65,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -109,13 +109,13 @@
     {
       "name": "Nikkei 225",
       "region": "JP",
-      "value": 60196.63,
-      "changePct": -2.02,
+      "value": 60517.11,
+      "changePct": 0.53,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EN225"
       },
-      "period": "Schluss 23.12. 07:45 Uhr",
+      "period": "live 24.12. 03:35 Uhr",
       "about": "Die 225 führenden Aktien der Börse Tokio, preisgewichtet. Hängt stark am Yen und an der Geldpolitik der Bank of Japan."
     }
   ],
@@ -339,10 +339,10 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 47000.01,
+      "price": 47058.35,
       "currency": "USD",
-      "changePct": -2.05,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.93,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Sorgen vor weiteren Zinserhöhungen belasten; Strategy hält laut Vista rund 853.500 BTC.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -354,10 +354,10 @@
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1518.88,
+      "price": 1530.1,
       "currency": "USD",
-      "changePct": -1.69,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.97,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "note": "Schwächer als der Gesamtmarkt; 24-Stunden-Snapshot, kein Tagesschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -368,10 +368,10 @@
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 58.83,
+      "price": 58.97,
       "currency": "USD",
-      "changePct": -2.61,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.38,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -383,10 +383,10 @@
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.7725,
+      "price": 0.7735,
       "currency": "USD",
-      "changePct": -0.89,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.76,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -654,7 +654,7 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 23.12.2026 23:48 Uhr; 44 Kurse geladen.",
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 24.12.2026 04:08 Uhr; 44 Kurse geladen.",
     "Marktdatum 22.12.2026 (Dienstag, letzter Handelstag). Schlusszahlen für DAX und Wall Street aus dpa-AFX/ariva, Eurasia Business News und ceoeconomy (Drittquellen); Montag 21.12. aus Investrade.",
     "Fed-Zinsstand ist in den Quellen widersprüchlich (4,00–4,25 % bzw. 4,25 %); deshalb wird er nicht genannt. Die Januar-Erhöhung wird mit 83 bis 85 % angegeben (verschiedene Quellen).",
     "Strategen-Ziele 2027: Quellen weichen ab (22 bzw. 23 Häuser; Mittel 8.250 bzw. 8.265 Punkte). CNBC-Umfrage nicht abrufbar.",
@@ -671,7 +671,7 @@
       "region": "DE",
       "value": 26305.62,
       "unit": "Pkt.",
-      "changePct": 2.01,
+      "changePct": 1.41,
       "period": "Schluss 23.12. 18:00 Uhr",
       "chart": "DAX",
       "about": "Die 40 größten börsennotierten Unternehmen Deutschlands, gewichtet nach frei handelbarem Börsenwert. Performance-Index: Dividenden werden eingerechnet. Schwergewichte sind u. a. SAP, Siemens und Allianz."
@@ -682,7 +682,7 @@
       "region": "EU",
       "value": 6241.5,
       "unit": "Pkt.",
-      "changePct": 1.32,
+      "changePct": 1.11,
       "period": "Schluss 23.12. 18:00 Uhr",
       "chart": "Euro Stoxx 50",
       "about": "Die 50 größten Unternehmen der Eurozone, etwa ASML, LVMH, SAP und TotalEnergies. Wichtigster Maßstab für Aktien aus dem Euroraum."
@@ -693,7 +693,7 @@
       "region": "US",
       "value": 7378.44,
       "unit": "Pkt.",
-      "changePct": 0.4,
+      "changePct": 0.82,
       "period": "Schluss 23.12. 22:31 Uhr",
       "chart": "S&P 500",
       "about": "Die 500 größten US-Unternehmen, gewichtet nach Börsenwert. Er steht für rund 80 % des US-Aktienmarkts und ist Basis vieler ETFs; Technologie hat das größte Gewicht."
@@ -704,7 +704,7 @@
       "region": "US",
       "value": 25028.96,
       "unit": "Pkt.",
-      "changePct": 0.05,
+      "changePct": 1.14,
       "period": "Schluss 23.12. 23:15 Uhr",
       "chart": "Nasdaq Composite",
       "about": "Alle über 3.000 an der Nasdaq notierten Aktien, sehr technologielastig (Apple, Microsoft, Nvidia, Amazon). Reagiert besonders stark auf Zinsen und KI-Stimmung."
@@ -732,30 +732,30 @@
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 47000.01,
+      "value": 47058.35,
       "currency": "USD",
-      "changePct": -2.05,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.93,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "chart": "Bitcoin",
       "about": "Die erste und größte Kryptowährung; die Menge ist auf 21 Mio. Coins begrenzt. Gehandelt wird rund um die Uhr, die Tagesveränderung zählt hier ab 0 Uhr UTC."
     },
     {
       "label": "Solana",
       "kind": "crypto",
-      "value": 58.83,
+      "value": 58.97,
       "currency": "USD",
-      "changePct": -2.61,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.38,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "chart": "Solana",
       "about": "Schnelle Blockchain für Apps und Zahlungen; plant für März 2027 ein erstes Upgrade gegen Angriffe durch Quantencomputer."
     },
     {
       "label": "XRP",
       "kind": "crypto",
-      "value": 0.7725,
+      "value": 0.7735,
       "currency": "USD",
-      "changePct": -0.89,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.76,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "chart": "XRP",
       "about": "Token des Ripple-Netzwerks für schnelle grenzüberschreitende Zahlungen zwischen Banken und Zahlungsdienstleistern."
     },
@@ -790,10 +790,6 @@
         "url": "https://finance.yahoo.com/quote/%5EGDAXI"
       },
       "points": [
-        [
-          "2026-11-11",
-          26662.77
-        ],
         [
           "2026-11-12",
           26771.88
@@ -907,6 +903,10 @@
           25786.97
         ],
         [
+          "2026-12-22",
+          25939.93
+        ],
+        [
           "2026-12-23",
           26305.62
         ]
@@ -921,10 +921,6 @@
         "url": "https://finance.yahoo.com/quote/%5EIXIC"
       },
       "points": [
-        [
-          "2026-11-10",
-          25065.87
-        ],
         [
           "2026-11-11",
           25466.19
@@ -1038,6 +1034,10 @@
           25017.28
         ],
         [
+          "2026-12-22",
+          24745.98
+        ],
+        [
           "2026-12-23",
           25028.96
         ]
@@ -1052,10 +1052,6 @@
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
       },
       "points": [
-        [
-          "2026-11-10",
-          7520.93
-        ],
         [
           "2026-11-11",
           7619.38
@@ -1167,6 +1163,10 @@
         [
           "2026-12-21",
           7349.16
+        ],
+        [
+          "2026-12-22",
+          7318.07
         ],
         [
           "2026-12-23",
@@ -1300,8 +1300,8 @@
           47983.52
         ],
         [
-          "2026-12-23",
-          47000.01
+          "2026-12-24",
+          47058.35
         ]
       ]
     },
@@ -1314,10 +1314,6 @@
         "url": "https://finance.yahoo.com/quote/NVDA"
       },
       "points": [
-        [
-          "2026-11-10",
-          168.89
-        ],
         [
           "2026-11-11",
           173.73
@@ -1431,6 +1427,10 @@
           141.44
         ],
         [
+          "2026-12-22",
+          134.93
+        ],
+        [
           "2026-12-23",
           140.81
         ]
@@ -1445,10 +1445,6 @@
         "url": "https://finance.yahoo.com/quote/IONQ"
       },
       "points": [
-        [
-          "2026-11-10",
-          34.99
-        ],
         [
           "2026-11-11",
           34.06
@@ -1560,6 +1556,10 @@
         [
           "2026-12-21",
           36.23
+        ],
+        [
+          "2026-12-22",
+          32.7
         ],
         [
           "2026-12-23",
@@ -1839,10 +1839,6 @@
       },
       "points": [
         [
-          "2026-11-12",
-          74.5
-        ],
-        [
           "2026-11-13",
           72.35
         ],
@@ -1957,6 +1953,10 @@
         [
           "2026-12-23",
           73.35
+        ],
+        [
+          "2026-12-24",
+          79.25
         ]
       ]
     },
@@ -1969,10 +1969,6 @@
         "url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
       },
       "points": [
-        [
-          "2026-11-11",
-          6393.39
-        ],
         [
           "2026-11-12",
           6398.98
@@ -2086,6 +2082,10 @@
           6160.26
         ],
         [
+          "2026-12-22",
+          6173.03
+        ],
+        [
           "2026-12-23",
           6241.5
         ]
@@ -2100,10 +2100,6 @@
         "url": "https://finance.yahoo.com/quote/%5EDJI"
       },
       "points": [
-        [
-          "2026-11-10",
-          52231.89
-        ],
         [
           "2026-11-11",
           52486.49
@@ -2215,6 +2211,10 @@
         [
           "2026-12-21",
           49799.83
+        ],
+        [
+          "2026-12-22",
+          49781.23
         ],
         [
           "2026-12-23",
@@ -2479,8 +2479,8 @@
           60.41
         ],
         [
-          "2026-12-23",
-          58.83
+          "2026-12-24",
+          58.97
         ]
       ]
     },
@@ -2610,8 +2610,8 @@
           0.7794
         ],
         [
-          "2026-12-23",
-          0.7725
+          "2026-12-24",
+          0.7735
         ]
       ]
     },
@@ -2756,10 +2756,6 @@
       },
       "points": [
         [
-          "2026-11-10",
-          12.15
-        ],
-        [
           "2026-11-11",
           11.11
         ],
@@ -2872,6 +2868,10 @@
           12.78
         ],
         [
+          "2026-12-22",
+          11.39
+        ],
+        [
           "2026-12-23",
           10.66
         ]
@@ -2886,10 +2886,6 @@
         "url": "https://finance.yahoo.com/quote/QBTS"
       },
       "points": [
-        [
-          "2026-11-10",
-          10.48
-        ],
         [
           "2026-11-11",
           10.65
@@ -3001,6 +2997,10 @@
         [
           "2026-12-21",
           10.49
+        ],
+        [
+          "2026-12-22",
+          9.38
         ],
         [
           "2026-12-23",
@@ -4428,7 +4428,7 @@
     "NVDA": {
       "price": 140.81,
       "currency": "USD",
-      "changePct": -0.45,
+      "changePct": 4.36,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "S&P Global senkt das Kreditrating auf AA− (negativer Ausblick); das Chip-Exportgesetz im Repräsentantenhaus belastet.",
       "source": {
@@ -4467,7 +4467,7 @@
     "AAPL": {
       "price": 342.43,
       "currency": "USD",
-      "changePct": 0.12,
+      "changePct": 0.26,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Vergibt einen Speicherauftrag über 8,5 Mrd. $ an Micron; Aktie am 16.12. leicht im Minus.",
       "source": {
@@ -4480,7 +4480,7 @@
     "PLTR": {
       "price": 207.83,
       "currency": "USD",
-      "changePct": 0.38,
+      "changePct": 1.01,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Hielt sich im Tech-Ausverkauf fast stabil; Bernstein sieht laut Yahoo ein Kursziel von 274 $.",
       "source": {
@@ -4491,10 +4491,10 @@
       "theme": "Depot"
     },
     "DRO": {
-      "price": 1.57,
+      "price": 1.547,
       "currency": "AUD",
-      "changePct": -0.0,
-      "period": "Schluss 23.12. 06:11 Uhr",
+      "changePct": -1.46,
+      "period": "live 24.12. 03:48 Uhr",
       "note": "Über 10 % im Plus: Umsatz 2026 laut Präsentation im oberen Teil der Spanne von 250–270 Mio. A$.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4506,7 +4506,7 @@
     "SPACEX": {
       "price": 154.91,
       "currency": "USD",
-      "changePct": 2.07,
+      "changePct": 3.03,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Syriens Telekom-Regulierer soll eine Starlink-Lizenz genehmigt haben; Spanne seit Börsengang im Juni 104,83–225,64 $.",
       "source": {
@@ -4519,7 +4519,7 @@
     "SMCI": {
       "price": 27.4,
       "currency": "USD",
-      "changePct": 3.59,
+      "changePct": 5.47,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Im KI-Ausverkauf nach dem WSJ-Bericht zu OpenAI stark unter Druck; seit Jahresbeginn −21,5 %.",
       "source": {
@@ -4543,10 +4543,10 @@
       "theme": "Depot"
     },
     "BTC": {
-      "price": 47000.01,
+      "price": 47058.35,
       "currency": "USD",
-      "changePct": -2.05,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -1.93,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Zinssorgen; Märkte preisen eine weitere Fed-Erhöhung im Januar ein.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4556,10 +4556,10 @@
       "theme": "Depot"
     },
     "XRP": {
-      "price": 0.7725,
+      "price": 0.7735,
       "currency": "USD",
-      "changePct": -0.89,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -0.76,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4569,10 +4569,10 @@
       "theme": "Depot"
     },
     "SOL": {
-      "price": 58.83,
+      "price": 58.97,
       "currency": "USD",
-      "changePct": -2.61,
-      "period": "live 23.12. 23:48 Uhr (seit 0 Uhr UTC)",
+      "changePct": -2.38,
+      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
       "note": "Post-Quanten-Upgrade für März 2027 geplant; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4584,7 +4584,7 @@
     "MSFT": {
       "price": 460.21,
       "currency": "USD",
-      "changePct": 0.32,
+      "changePct": 0.28,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Kaum verändert am Dienstag; Zwischenstand, kein Schlusskurs.",
       "source": {
@@ -4597,7 +4597,7 @@
     "AMZN": {
       "price": 273.24,
       "currency": "USD",
-      "changePct": 1.34,
+      "changePct": 0.15,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Kaum verändert am Dienstag; Zwischenstand, kein Schlusskurs.",
       "source": {
@@ -4610,7 +4610,7 @@
     "GOOGL": {
       "price": 289.42,
       "currency": "USD",
-      "changePct": -0.26,
+      "changePct": -0.17,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Quellen widersprechen sich (Vista 262,57 $ gegen Finnhub 265,13 $); daher kein Wert.",
       "source": {
@@ -4623,7 +4623,7 @@
     "TSLA": {
       "price": 394.02,
       "currency": "USD",
-      "changePct": 0.63,
+      "changePct": 0.47,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Im Plus; EU-Regierungen stützen die Zulassung der Fahrassistenz-Software in Europa. Zwischenstand. Mit dem Optimus-Projekt einer der großen börsennotierten Humanoid-Werte.",
       "source": {
@@ -4636,7 +4636,7 @@
     "AVGO": {
       "price": 399.65,
       "currency": "USD",
-      "changePct": -0.04,
+      "changePct": 2.75,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Im Chip-Ausverkauf des Dienstags unter Druck; Zwischenstand.",
       "source": {
@@ -4649,7 +4649,7 @@
     "AMD": {
       "price": 487.62,
       "currency": "USD",
-      "changePct": -3.43,
+      "changePct": 2.52,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Am Dienstag −5,8 % nach dem Chip-Exportgesetz im Repräsentantenhaus.",
       "source": {
@@ -4688,7 +4688,7 @@
     "META": {
       "price": 730.22,
       "currency": "USD",
-      "changePct": 1.07,
+      "changePct": -0.25,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Leicht im Plus am Dienstag; Zwischenstand, kein Schlusskurs.",
       "source": {
@@ -4701,7 +4701,7 @@
     "MU": {
       "price": 771.03,
       "currency": "USD",
-      "changePct": -3.62,
+      "changePct": -0.37,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Quartalszahlen am 17.12.: Umsatz laut CNBC mehr als vervierfacht, die Aktie reagierte dennoch negativ.",
       "source": {
@@ -4714,7 +4714,7 @@
     "ORCL": {
       "price": 117.82,
       "currency": "USD",
-      "changePct": -2.61,
+      "changePct": -0.2,
       "period": "Schluss 23.12. 22:04 Uhr",
       "note": "Nach starken Quartalszahlen (Umsatz +38 %) am 15.12. kräftig gestiegen.",
       "source": {
@@ -4727,7 +4727,7 @@
     "IONQ": {
       "price": 31.21,
       "currency": "USD",
-      "changePct": -13.86,
+      "changePct": -4.56,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Registrierung von Aktien zum Weiterverkauf belastet am Dienstag; Q3-Zahlen waren über Erwartung. Details im Reiter „Zahlen“.",
       "source": {
@@ -4740,7 +4740,7 @@
     "RGTI": {
       "price": 10.66,
       "currency": "USD",
-      "changePct": -16.59,
+      "changePct": -6.41,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Am Dienstag mit dem Chip-Exportthema unter Druck; Q3-Umsatz war unter Erwartung. Details im Reiter „Zahlen“.",
       "source": {
@@ -4753,7 +4753,7 @@
     "QBTS": {
       "price": 8.965,
       "currency": "USD",
-      "changePct": -14.54,
+      "changePct": -4.42,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Am Dienstag mit dem Quantensektor unter Druck; der Jahresverlust bleibt hoch. Details im Reiter „Zahlen“.",
       "source": {
@@ -4766,7 +4766,7 @@
     "IBM": {
       "price": 280.08,
       "currency": "USD",
-      "changePct": -0.48,
+      "changePct": -0.24,
       "period": "Schluss 23.12. 22:00 Uhr",
       "note": "Nighthawk-r2-Chip (78 Qubits) lieferte eine Million Messergebnisse in 22 Sekunden (Preprint, 27.11.).",
       "source": {
@@ -4777,10 +4777,10 @@
       "theme": "Quanten"
     },
     "UBTECH": {
-      "price": 73.35,
+      "price": 79.25,
       "currency": "HKD",
-      "changePct": -4.18,
-      "period": "Schluss 23.12. 09:08 Uhr",
+      "changePct": 8.04,
+      "period": "live 24.12. 03:53 Uhr",
       "note": "Börsennotierter Hersteller humanoider Roboter (Hongkong); Kurs kommt stündlich automatisch.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4790,10 +4790,10 @@
       "theme": "Humanoide Robotik"
     },
     "SOFTBANK": {
-      "price": 4429.0,
+      "price": 4502.0,
       "currency": "JPY",
-      "changePct": 0.0,
-      "period": "Schluss 23.12. 07:30 Uhr",
+      "changePct": 1.65,
+      "period": "live 24.12. 03:30 Uhr",
       "note": "Übernimmt die Robotiksparte von ABB für 5,375 Mrd. $; damit ist ABB selbst kein Robotik-Wert mehr.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4994,5 +4994,5 @@
       ]
     }
   ],
-  "liveUpdatedAt": "2026-12-23T23:48:50+01:00"
+  "liveUpdatedAt": "2026-12-24T04:08:43+01:00"
 }
