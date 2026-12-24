@@ -13,7 +13,7 @@
       "Konjunktur und Zinsen: Die US-Rendite zehnjähriger Anleihen liegt bei rund 5,02 %. Die Märkte rechnen mit einer Zinserhöhung der Fed im Januar mit rund 83 bis 85 % Wahrscheinlichkeit. Am Mittwoch folgt die US-PCE-Inflation für November; der Konsens liegt laut Trading Economics bei rund 3,7 % im Jahresvergleich. Die Verbraucherstimmung fiel stärker als erwartet.",
       "Rohstoffe und Dollar: Brent stieg um 3,7 % auf 93,90 $, nachdem ein Tanker bei Basra angegriffen worden war, und weitere Angriffe am Golf folgten. Gold fiel auf rund 3.600 $ je Unze, den tiefsten Stand seit Ende November, belastet von hohen Realrenditen und Zinserhöhungserwartungen. Silber notierte um 41 $. Der Dollar-Index blieb nahe 106.",
       "Quanten und Robotik: IonQ verlor am Dienstag rund 9,7 %, nachdem der Konzern die Registrierung von 3,45 Mio. Aktien zum Weiterverkauf durch einen bestehenden Aktionär bekanntgegeben hatte; IonQ erhält daraus keinen Erlös. Rigetti und D-Wave verloren mit dem Chip-Thema rund 10 %. Im Robotikbereich liegt die Schweizer Finanzierung 2026 laut HumanoidMegaHub 45 % unter dem Vorjahr; die Übernahme von Mimic Robotics durch Black Forest Labs bleibt unbestätigt.",
-      "Ausblick: Strategen senken ihre S&P-500-Ziele für Ende 2027 (JPMorgan 7.700, Jefferies 8.200, UBS 7.700 Punkte); der Durchschnitt aller erfassten Prognosen liegt bei rund 8.250 Punkten. Heute um 14:30 Uhr folgt die PCE-Inflation, am 25.12. der Krypto-Optionsverfall bei Deribit."
+      "Ausblick: Die US-PCE-Inflation für November (Veröffentlichung 23.12., 8:30 Uhr ET; Konsens laut Dow Jones rund 3,7 % im Jahresvergleich, Kernrate laut Reuters-Umfrage rund 3,3 %) konnte in den Quellen dieses Laufs noch nicht als Ergebnis belegt werden. CME FedWatch sah die Wahrscheinlichkeit einer Fed-Erhöhung am 26./27. Januar 2027 am 20.12. bei knapp 83 %. Strategen senken ihre S&P-500-Ziele für Ende 2027 (JPMorgan 7.700, Jefferies 8.200, UBS 7.700 Punkte); der Durchschnitt aller erfassten Prognosen liegt bei rund 8.250 Punkten. Am 25.12. läuft der Krypto-Quartalsverfall bei Deribit aus."
     ]
   },
   "indices": [
@@ -639,11 +639,11 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-23",
-      "time": "14:30",
-      "event": "US-PCE-Inflation (November)",
-      "detail": "Bevorzugtes Inflationsmaß der Fed. Konsens laut Trading Economics: rund 3,7 % im Jahresvergleich, Kern rund 3,4 %.",
-      "why": "Bestätigt oder widerlegt den Inflationstrend vor dem Jahreswechsel und die Zinserhöhungserwartungen für Januar."
+      "date": "2027-01-26",
+      "time": null,
+      "event": "Fed-Zinsentscheid (Sitzung 26./27. Januar 2027)",
+      "detail": "Nächste Fed-Sitzung. CME FedWatch sah eine Zinserhöhung laut 247wallst am 20.12. bei knapp 83 %.",
+      "why": "Entscheidet über Zinsen, Dollar und Gold; Zinsängste belasten derzeit Gold und Wachstumswerte."
     },
     {
       "date": "2026-12-25",
@@ -662,7 +662,9 @@
     "Mimic Robotics: Übernahme durch Black Forest Labs nur als Meldungsüberschrift belegt, nicht im Artikeltext bestätigt.",
     "Schweizer Robotik: keine neuen, belegbaren Meldungen seit 16.12. gefunden; Embodied AI (EPFL-Spin-off) nur mit Firmenangaben belegt.",
     "Forecast-Kurse Nvidia und Rheinmetall stammen aus den Schlusskursen 22.12.; die Konsensdaten bleiben auf dem Stand ihrer Quellen.",
-    "Gold- und Silberkurse aus Tagesberichten (Kitco-Spot bzw. Terminkontrakte) sind nicht ganz vergleichbar; gerundete Werte im Text."
+    "Gold- und Silberkurse aus Tagesberichten (Kitco-Spot bzw. Terminkontrakte) sind nicht ganz vergleichbar; gerundete Werte im Text.",
+    "Handelstag 23.12.2026: Schlusskurse für DAX und Wall Street sowie das PCE-Ergebnis für November waren in den Quellen dieses Laufs (24.12. morgens) nicht belegt; Marktdatum bleibt deshalb 22.12. Kursfelder aktualisiert das Stundenskript.",
+    "Mimic Robotics: Finanzierung über 16 Mio. $ nur als Meldungsüberschrift gefunden, nicht im Artikel belegt; Übernahme durch Black Forest Labs weiterhin unbestätigt."
   ],
   "tiles": [
     {
@@ -4820,9 +4822,17 @@
     {
       "topic": "Robotik",
       "title": "Humanoide Roboter aus der Schweiz",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "summary": "Lausanne und Zürich sind Zentren der Humanoid-Entwicklung. Die Firmen sind bislang nicht börsennotiert; börsennotierte Werte im Depot-Reiter unter „Humanoide Robotik“.",
       "items": [
+        {
+          "date": "2026-11-23",
+          "text": "Schweizer Robotik-Startup Coprod sammelt 6 Mio. $ Pre-Seed für Baukasten-Hardware zum schnelleren Bau kundenspezifischer Roboter (Meldung vom 23.11.2026).",
+          "source": {
+            "name": "The AI Insider (23.11.2026)",
+            "url": "https://theaiinsider.tech/2026/11/23/swiss-robotics-startup-coprod-raises-6m-in-pre-seed-funding-to-simplify-custom-robot-hardware-development/"
+          }
+        },
         {
           "date": "2026-11-11",
           "text": "netzwoche berichtet über einen Schweizer Roboter, der seine Aufgaben direkt in der Fabrik lernt (Artikelüberschrift; Inhalt nicht abgerufen).",
