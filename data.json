@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "generatedAt": "2026-12-24T04:08:43+01:00",
+  "generatedAt": "2026-12-24T12:21:34+01:00",
   "marketDate": "2026-12-22",
   "marketDateLabel": "Dienstag, 22. Dezember 2026",
   "summary": {
@@ -46,25 +46,25 @@
       "name": "Euro Stoxx 50",
       "region": "EU",
       "value": 6241.5,
-      "changePct": 1.11,
+      "changePct": 0.0,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
       },
-      "period": "Schluss 23.12. 18:00 Uhr",
+      "period": "Schluss 24.12. 12:06 Uhr",
       "about": "Die 50 größten Unternehmen der Eurozone, etwa ASML, LVMH, SAP und TotalEnergies. Wichtigster Maßstab für Aktien aus dem Euroraum.",
       "chart": "Euro Stoxx 50"
     },
     {
       "name": "FTSE 100",
       "region": "UK",
-      "value": 10907.42,
-      "changePct": 0.97,
+      "value": 10946.92,
+      "changePct": 0.36,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EFTSE"
       },
-      "period": "Schluss 23.12. 17:35 Uhr",
+      "period": "live 24.12. 12:06 Uhr",
       "about": "Die 100 größten Unternehmen an der Londoner Börse mit viel Rohstoff-, Pharma- und Bankenanteil; reagiert stark auf das Pfund."
     },
     {
@@ -109,13 +109,13 @@
     {
       "name": "Nikkei 225",
       "region": "JP",
-      "value": 60517.11,
-      "changePct": 0.53,
+      "value": 60615.39,
+      "changePct": 0.7,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/%5EN225"
       },
-      "period": "live 24.12. 03:35 Uhr",
+      "period": "Schluss 24.12. 07:45 Uhr",
       "about": "Die 225 führenden Aktien der Börse Tokio, preisgewichtet. Hängt stark am Yen und an der Geldpolitik der Bank of Japan."
     }
   ],
@@ -326,9 +326,9 @@
       "note": "Physisch besichertes Silber-ETC, TER 0,49 % p. a.",
       "about": "WisdomTree Physical Silver: mit physischem Silber besichertes ETC. Der automatische Kurs kommt aus London in US-Dollar (Xetra-Kürzel VZLC liefert dort keinen Kurs).",
       "chart": "Silber (WisdomTree)",
-      "price": 37.52,
+      "price": 38.6,
       "currency": "USD",
-      "changePct": 0.16,
+      "changePct": 2.88,
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/PHAG.L"
@@ -339,10 +339,10 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 47058.35,
+      "price": 48208.61,
       "currency": "USD",
-      "changePct": -1.93,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.57,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Sorgen vor weiteren Zinserhöhungen belasten; Strategy hält laut Vista rund 853.500 BTC.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -354,10 +354,10 @@
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1530.1,
+      "price": 1562.2,
       "currency": "USD",
-      "changePct": -0.97,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.5,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "note": "Schwächer als der Gesamtmarkt; 24-Stunden-Snapshot, kein Tagesschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -368,10 +368,10 @@
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 58.97,
+      "price": 60.38,
       "currency": "USD",
-      "changePct": -2.38,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.09,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "note": "Solana Foundation sieht Guthaben aktuell als sicher und plant das erste Post-Quanten-Upgrade für März 2027.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -383,10 +383,10 @@
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.7735,
+      "price": 0.7865,
       "currency": "USD",
-      "changePct": -0.76,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 1.54,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; Ripple zieht das Quanten-Sicherheitsziel auf 2027 vor.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -654,7 +654,7 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 24.12.2026 04:08 Uhr; 44 Kurse geladen.",
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 24.12.2026 12:21 Uhr; 44 Kurse geladen.",
     "Marktdatum 22.12.2026 (Dienstag, letzter Handelstag). Schlusszahlen für DAX und Wall Street aus dpa-AFX/ariva, Eurasia Business News und ceoeconomy (Drittquellen); Montag 21.12. aus Investrade.",
     "Fed-Zinsstand ist in den Quellen widersprüchlich (4,00–4,25 % bzw. 4,25 %); deshalb wird er nicht genannt. Die Januar-Erhöhung wird mit 83 bis 85 % angegeben (verschiedene Quellen).",
     "Strategen-Ziele 2027: Quellen weichen ab (22 bzw. 23 Häuser; Mittel 8.250 bzw. 8.265 Punkte). CNBC-Umfrage nicht abrufbar.",
@@ -684,8 +684,8 @@
       "region": "EU",
       "value": 6241.5,
       "unit": "Pkt.",
-      "changePct": 1.11,
-      "period": "Schluss 23.12. 18:00 Uhr",
+      "changePct": 0.0,
+      "period": "Schluss 24.12. 12:06 Uhr",
       "chart": "Euro Stoxx 50",
       "about": "Die 50 größten Unternehmen der Eurozone, etwa ASML, LVMH, SAP und TotalEnergies. Wichtigster Maßstab für Aktien aus dem Euroraum."
     },
@@ -734,30 +734,30 @@
     {
       "label": "Bitcoin",
       "kind": "crypto",
-      "value": 47058.35,
+      "value": 48208.61,
       "currency": "USD",
-      "changePct": -1.93,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.57,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "chart": "Bitcoin",
       "about": "Die erste und größte Kryptowährung; die Menge ist auf 21 Mio. Coins begrenzt. Gehandelt wird rund um die Uhr, die Tagesveränderung zählt hier ab 0 Uhr UTC."
     },
     {
       "label": "Solana",
       "kind": "crypto",
-      "value": 58.97,
+      "value": 60.38,
       "currency": "USD",
-      "changePct": -2.38,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.09,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "chart": "Solana",
       "about": "Schnelle Blockchain für Apps und Zahlungen; plant für März 2027 ein erstes Upgrade gegen Angriffe durch Quantencomputer."
     },
     {
       "label": "XRP",
       "kind": "crypto",
-      "value": 0.7735,
+      "value": 0.7865,
       "currency": "USD",
-      "changePct": -0.76,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 1.54,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "chart": "XRP",
       "about": "Token des Ripple-Netzwerks für schnelle grenzüberschreitende Zahlungen zwischen Banken und Zahlungsdienstleistern."
     },
@@ -774,10 +774,10 @@
     {
       "label": "Silber",
       "kind": "metal",
-      "value": 37.52,
+      "value": 38.6,
       "currency": "USD",
-      "changePct": 0.16,
-      "period": "Schluss 23.12. 17:52 Uhr",
+      "changePct": 2.88,
+      "period": "live 24.12. 11:40 Uhr",
       "chart": "Silber (WisdomTree)",
       "about": "WisdomTree Physical Silver: mit physischem Silber besichertes ETC. Der automatische Kurs kommt aus London in US-Dollar (Xetra-Kürzel VZLC liefert dort keinen Kurs)."
     }
@@ -1186,10 +1186,6 @@
       },
       "points": [
         [
-          "2026-11-24",
-          59747.77
-        ],
-        [
           "2026-11-25",
           60378.2
         ],
@@ -1302,8 +1298,12 @@
           47983.52
         ],
         [
+          "2026-12-23",
+          46998.79
+        ],
+        [
           "2026-12-24",
-          47058.35
+          48208.61
         ]
       ]
     },
@@ -1958,7 +1958,7 @@
         ],
         [
           "2026-12-24",
-          79.25
+          79.1
         ]
       ]
     },
@@ -1971,10 +1971,6 @@
         "url": "https://finance.yahoo.com/quote/%5ESTOXX50E"
       },
       "points": [
-        [
-          "2026-11-12",
-          6398.98
-        ],
         [
           "2026-11-13",
           6386.86
@@ -2089,6 +2085,10 @@
         ],
         [
           "2026-12-23",
+          6241.5
+        ],
+        [
+          "2026-12-24",
           6241.5
         ]
       ]
@@ -2365,10 +2365,6 @@
       },
       "points": [
         [
-          "2026-11-24",
-          69.64
-        ],
-        [
           "2026-11-25",
           70.39
         ],
@@ -2481,8 +2477,12 @@
           60.41
         ],
         [
+          "2026-12-23",
+          59.15
+        ],
+        [
           "2026-12-24",
-          58.97
+          60.38
         ]
       ]
     },
@@ -2495,10 +2495,6 @@
         "url": "https://finance.yahoo.com/quote/XRP-USD"
       },
       "points": [
-        [
-          "2026-11-24",
-          0.9244
-        ],
         [
           "2026-11-25",
           0.9369
@@ -2612,8 +2608,12 @@
           0.7794
         ],
         [
+          "2026-12-23",
+          0.7746
+        ],
+        [
           "2026-12-24",
-          0.7735
+          0.7865
         ]
       ]
     },
@@ -3020,10 +3020,6 @@
       },
       "points": [
         [
-          "2026-11-10",
-          46.6
-        ],
-        [
           "2026-11-11",
           47.36
         ],
@@ -3138,6 +3134,10 @@
         [
           "2026-12-23",
           37.52
+        ],
+        [
+          "2026-12-24",
+          38.6
         ]
       ]
     }
@@ -4402,10 +4402,10 @@
       "theme": "Depot"
     },
     "FTSEGAC": {
-      "price": 3.684,
+      "price": 3.706,
       "currency": "GBP",
-      "changePct": 0.77,
-      "period": "Schluss 23.12. 17:35 Uhr",
+      "changePct": 0.58,
+      "period": "live 24.12. 12:06 Uhr",
       "note": "Welt-ETF inklusive kleiner Unternehmen; der Kurs kommt derzeit aus der Londoner Notierung in Pfund.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4493,10 +4493,10 @@
       "theme": "Depot"
     },
     "DRO": {
-      "price": 1.547,
+      "price": 1.535,
       "currency": "AUD",
-      "changePct": -1.46,
-      "period": "live 24.12. 03:48 Uhr",
+      "changePct": -2.23,
+      "period": "Schluss 24.12. 04:10 Uhr",
       "note": "Über 10 % im Plus: Umsatz 2026 laut Präsentation im oberen Teil der Spanne von 250–270 Mio. A$.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4532,10 +4532,10 @@
       "theme": "Depot"
     },
     "SILVER": {
-      "price": 37.52,
+      "price": 38.6,
       "currency": "USD",
-      "changePct": 0.16,
-      "period": "Schluss 23.12. 17:52 Uhr",
+      "changePct": 2.88,
+      "period": "live 24.12. 11:40 Uhr",
       "note": "Physisch besichertes Silber-ETC (TER 0,49 % p. a.); Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4545,10 +4545,10 @@
       "theme": "Depot"
     },
     "BTC": {
-      "price": 47058.35,
+      "price": 48208.61,
       "currency": "USD",
-      "changePct": -1.93,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.57,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "note": "Starker Dollar und Zinssorgen; Märkte preisen eine weitere Fed-Erhöhung im Januar ein.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4558,10 +4558,10 @@
       "theme": "Depot"
     },
     "XRP": {
-      "price": 0.7735,
+      "price": 0.7865,
       "currency": "USD",
-      "changePct": -0.76,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 1.54,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "note": "Tiefster Stand seit November 2024; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4571,10 +4571,10 @@
       "theme": "Depot"
     },
     "SOL": {
-      "price": 58.97,
+      "price": 60.38,
       "currency": "USD",
-      "changePct": -2.38,
-      "period": "live 24.12. 04:08 Uhr (seit 0 Uhr UTC)",
+      "changePct": 2.09,
+      "period": "live 24.12. 12:21 Uhr (seit 0 Uhr UTC)",
       "note": "Post-Quanten-Upgrade für März 2027 geplant; 24-Stunden-Snapshot, kein Börsenschluss.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4779,10 +4779,10 @@
       "theme": "Quanten"
     },
     "UBTECH": {
-      "price": 79.25,
+      "price": 79.1,
       "currency": "HKD",
-      "changePct": 8.04,
-      "period": "live 24.12. 03:53 Uhr",
+      "changePct": 7.84,
+      "period": "Schluss 24.12. 05:08 Uhr",
       "note": "Börsennotierter Hersteller humanoider Roboter (Hongkong); Kurs kommt stündlich automatisch.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -4792,10 +4792,10 @@
       "theme": "Humanoide Robotik"
     },
     "SOFTBANK": {
-      "price": 4502.0,
+      "price": 4517.0,
       "currency": "JPY",
-      "changePct": 1.65,
-      "period": "live 24.12. 03:30 Uhr",
+      "changePct": 1.99,
+      "period": "Schluss 24.12. 07:30 Uhr",
       "note": "Übernimmt die Robotiksparte von ABB für 5,375 Mrd. $; damit ist ABB selbst kein Robotik-Wert mehr.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
@@ -5004,5 +5004,5 @@
       ]
     }
   ],
-  "liveUpdatedAt": "2026-12-24T04:08:43+01:00"
+  "liveUpdatedAt": "2026-12-24T12:21:34+01:00"
 }
