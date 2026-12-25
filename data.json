@@ -1,19 +1,19 @@
 {
   "version": 4,
   "generatedAt": "2026-12-25T06:43:48+01:00",
-  "marketDate": "2026-12-22",
-  "marketDateLabel": "Dienstag, 22. Dezember 2026",
+  "marketDate": "2026-12-23",
+  "marketDateLabel": "Mittwoch, 23. Dezember 2026",
   "summary": {
-    "headline": "Chip-Exportgesetz belastet Halbleiter: DAX schließt Dienstag im Plus bei 25.940 Punkten, Wall Street schwächer mit Nvidia unter Druck",
+    "headline": "Vor Weihnachten: DAX +1,4 % auf 26.306 Punkte, Wall Street höher – Chipwerte erholen sich nach Exportgesetz-Sorgen",
     "bullets": [
-      "Europa: Der DAX stieg am Dienstag um 0,59 % auf 25.939,93 Punkte, den vierten Gewinntag in Folge; das Hoch seit Mitte November wurde knapp verfehlt. MDAX +0,75 % auf 30.832,00 Punkte, Euro Stoxx 50 +0,21 %, SMI +0,78 %. Der Markt spricht von einer Weihnachtsrally.",
-      "Einzelwerte Europa: Bayer gewann 1,5 % und führte den DAX an. Schlusslicht im DAX war Infineon mit −2,3 %, belastet durch das US-Gesetz gegen Exporte leistungsstarker KI-Chips nach China. Im SDAX verlor PVA Tepla 4,4 %, nachdem das Unternehmen die Gewinnziele für 2026 verfehlt hatte.",
-      "USA: Der S&P 500 verlor am Dienstag 0,42 % auf 7.318,07 Punkte, der Nasdaq Composite 1,08 % auf 24.745,98 und der Dow Jones 0,04 % auf 49.781,23. Der Philadelphia-Halbleiterindex fiel um 4,6 %, der Technologiesektor im S&P um 2,1 %. Am Montag hatten die Indizes vier Gewinntage in Folge verbucht.",
-      "Einzelwerte USA: Nvidia fiel um 4,6 % auf 134,93 $, nachdem S&P Global das langfristige Kreditrating von AA auf AA− gesenkt hatte (negativer Ausblick; genannt werden Governance-Mängel und mögliche Exportkontroll-Verstöße, die untersucht werden). AMD verlor 5,8 %, Lam Research rund 5,8 %. Anthropic fiel um 7,2 % nach einer starken Vorwoche; der Bericht nennt dafür keinen Grund. Chevron gewann knapp 2 % mit dem Ölpreis.",
-      "Konjunktur und Zinsen: Die US-Rendite zehnjähriger Anleihen liegt bei rund 5,02 %. Die Märkte rechnen mit einer Zinserhöhung der Fed im Januar mit rund 83 bis 85 % Wahrscheinlichkeit. Am Mittwoch folgt die US-PCE-Inflation für November; der Konsens liegt laut Trading Economics bei rund 3,7 % im Jahresvergleich. Die Verbraucherstimmung fiel stärker als erwartet.",
-      "Rohstoffe und Dollar: Brent stieg um 3,7 % auf 93,90 $, nachdem ein Tanker bei Basra angegriffen worden war, und weitere Angriffe am Golf folgten. Gold fiel auf rund 3.600 $ je Unze, den tiefsten Stand seit Ende November, belastet von hohen Realrenditen und Zinserhöhungserwartungen. Silber notierte um 41 $. Der Dollar-Index blieb nahe 106.",
-      "Quanten und Robotik: IonQ verlor am Dienstag rund 9,7 %, nachdem der Konzern die Registrierung von 3,45 Mio. Aktien zum Weiterverkauf durch einen bestehenden Aktionär bekanntgegeben hatte; IonQ erhält daraus keinen Erlös. Rigetti und D-Wave verloren mit dem Chip-Thema rund 10 %. Im Robotikbereich liegt die Schweizer Finanzierung 2026 laut HumanoidMegaHub 45 % unter dem Vorjahr; die Übernahme von Mimic Robotics durch Black Forest Labs bleibt unbestätigt.",
-      "Ausblick: Die US-PCE-Inflation für November (Veröffentlichung 23.12., 8:30 Uhr ET; Konsens laut Dow Jones rund 3,7 % im Jahresvergleich, Kernrate laut Reuters-Umfrage rund 3,3 %) konnte in den Quellen dieses Laufs noch nicht als Ergebnis belegt werden. CME FedWatch sah die Wahrscheinlichkeit einer Fed-Erhöhung am 26./27. Januar 2027 am 20.12. bei knapp 83 %. Strategen senken ihre S&P-500-Ziele für Ende 2027 (JPMorgan 7.700, Jefferies 8.200, UBS 7.700 Punkte); der Durchschnitt aller erfassten Prognosen liegt bei rund 8.250 Punkten. Am 25.12. läuft der Krypto-Quartalsverfall bei Deribit aus."
+      "Europa: Der DAX schloss am Mittwoch (23.12.) mit +1,41 % bei 26.305,62 Punkten; laut Börsen-Zeitung ging er mit Gewinnen in die Weihnachtspause, das Jahresplus liegt bei rund 7,5 %. MDAX +1,25 % (Stand 17:50 Uhr), Euro Stoxx 50 +1,11 % auf 6.241,59 Punkte (Stand 17:30 Uhr).",
+      "Einzelwerte Europa: Rheinmetall (+3,6 % auf 824,30 €) und Siemens Energy (+3,1 %) führten den DAX an; bei Siemens Energy nennt die Börsen-Zeitung als Grund die Fortsetzung der Erholung nach Zweifeln am KI-Boom. Schwächster DAX-Wert war Zalando mit −0,3 %. Chipwerte blieben laut Börsen-Zeitung wegen der neuen US-Exportregeln für China unter Druck.",
+      "USA: Der S&P 500 gewann am Mittwoch 0,8 % auf 7.378,44 Punkte, der Dow Jones 0,7 % auf 50.106,46 und der Nasdaq Composite 1,1 % auf 25.028,96. Laut AP erholten sich die Chipwerte, Nvidia vorneweg; sinkende Ölpreise halfen den Airlines.",
+      "Einzelwerte USA: Nvidia legte nach dem Rückschlag vom 22.12. wieder zu; S&P Global hatte dessen Kreditrating am 22.12. auf AA− gesenkt (negativer Ausblick, Exportkontroll-Prüfung läuft, ein Verstoß ist nicht festgestellt). IonQ, Rigetti und D-Wave hatten am 22.12. stark verloren; für den 23.12. fanden sich in den Quellen dieses Laufs keine neuen Quanten-Kursgründe.",
+      "Konjunktur und Zinsen: Die US-PCE-Inflation für November lag laut BEA (veröffentlicht 23.12.) bei 3,8 % im Jahresvergleich, nach 3,9 % im Oktober. Die Kernrate stieg auf 3,4 %, den höchsten Stand seit November 2023. Die Fed hatte den Leitzins am 9.12. auf 4,00 bis 4,25 % angehoben; die nächste Sitzung ist am 26./27.01.2027. Eine Wahrscheinlichkeit für eine weitere Erhöhung nennen die Quellen vom 23.12. nicht; die Angabe von knapp 83 % stammt von 247wallst (20.12.).",
+      "Rohstoffe und Dollar: Gold kostete am 23.12. rund 3.600 $ je Unze (−0,2 %), Silber rund 41,64 $ (−0,8 %). Belastet wurden die Edelmetalle von hohen Realrenditen und Zinserhöhungswetten. Brent war am 22.12. nach einem Tankerangriff bei Basra auf 93,90 $ gestiegen.",
+      "Quanten und Robotik: Die Quantenwerte standen nach der IonQ-Aktienregistrierung (22.12.) unter Druck. Laut Sifted (10.12.) hat Black Forest Labs den ETH-Spin-off Mimic Robotics übernommen; die Summe ist nur als „nine-figure“ genannt, eine zweite Bestätigung fehlt. Die Schweizer Robotik-Finanzierung 2026 liegt laut HumanoidMegaHub 45 % unter dem Vorjahr.",
+      "Ausblick: Der US-Kongress hat das Chip-Exportgesetz laut SCMP verabschiedet; die Unterschrift von Präsident Trump steht noch aus. Das Repräsentantenhaus hatte am 22.12. mit 331:0 zugestimmt. Am 25.12. läuft der Krypto-Quartalsverfall bei Deribit aus; die nächste Fed-Sitzung folgt am 26./27.01.2027."
     ]
   },
   "indices": [
@@ -122,6 +122,34 @@
   "movers": {
     "gainers": [
       {
+        "name": "Rheinmetall",
+        "ticker": "RHM",
+        "region": "DE",
+        "changePct": 3.56,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Stärkster DAX-Wert am 23.12.; im Bericht nur als „besonders gefragt“ genannt, ohne eigenen Grund.",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Münster Aktuell (Stand 17:35 Uhr, 23.12.)",
+          "url": "https://ms-aktuell.de/welt/dax-weihnachtsrally-23-12-2026/"
+        }
+      },
+      {
+        "name": "Siemens Energy",
+        "ticker": "ENR",
+        "region": "DE",
+        "changePct": 3.12,
+        "price": null,
+        "currency": "EUR",
+        "reason": "Erholung nach Zweifeln am KI-Boom im Technologiesektor (Börsen-Zeitung, 23.12.).",
+        "tradeRepublic": null,
+        "source": {
+          "name": "Börsen-Zeitung (Handelsschluss 23.12.)",
+          "url": "https://www.boersen-zeitung.de/kapitalmaerkte/dax-geht-mit-gewinnen-in-die-weihnachtspause"
+        }
+      },
+      {
         "name": "Chevron",
         "ticker": "CVX",
         "region": "US",
@@ -133,20 +161,6 @@
         "source": {
           "name": "Eurasia Business News (US-Schluss 22.12.)",
           "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
-        }
-      },
-      {
-        "name": "Bayer",
-        "ticker": "BAYN",
-        "region": "DE",
-        "changePct": 1.5,
-        "price": null,
-        "currency": "EUR",
-        "reason": "Stärkster DAX-Wert; im Bericht wird kein eigener Grund genannt.",
-        "tradeRepublic": null,
-        "source": {
-          "name": "dpa-AFX / ariva (Schluss 22.12.)",
-          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-12249767"
         }
       }
     ],
@@ -473,8 +487,30 @@
   "news": [
     {
       "topic": "Halbleiter",
+      "title": "Chipwerte erholen sich, Nasdaq +1,1 %",
+      "summary": "Am 23.12. erholten sich die Chipwerte an der Wall Street, Nvidia vorneweg; der Nasdaq Composite schloss bei 25.028,96 Punkten.",
+      "impact": "Stützt Nvidia, Nasdaq-Index-Werte und ETFs mit Chip-Gewichtung; die neuen Exportregeln bleiben ein Risiko für Nvidia, AMD und Infineon.",
+      "date": "2026-12-23",
+      "source": {
+        "name": "AP über ABC News (23.12.)",
+        "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "US-Kerninflation auf höchstem Stand seit November 2023",
+      "summary": "Der PCE-Preisindex stieg im November um 3,8 % zum Vorjahr (nach 3,9 %), die Kernrate um 3,4 %. Die Fed hatte den Leitzins am 9.12. auf 4,00 bis 4,25 % angehoben.",
+      "impact": "Stützt die Zinserhöhungserwartungen für Januar, belastet Gold, Krypto und Wachstumswerte und stützt den Dollar.",
+      "date": "2026-12-23",
+      "source": {
+        "name": "stockanalysis.com (23.12., PCE November 2026)",
+        "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+      }
+    },
+    {
+      "topic": "Halbleiter",
       "title": "Repräsentantenhaus beschließt Exportbeschränkungen für Chips",
-      "summary": "Das Repräsentantenhaus stimmte mit 331:0 für ein Gesetz, das Exporte fortgeschrittener Chips und Fertigungsanlagen an Gegner wie China beschränkt. Der Philadelphia-Halbleiterindex fiel am Dienstag um 4,6 %.",
+      "summary": "Das Repräsentantenhaus stimmte mit 331:0 für ein Gesetz, das Exporte fortgeschrittener Chips und Fertigungsanlagen an Gegner wie China beschränkt. Laut SCMP wartet es auf die Unterschrift des Präsidenten. Der Philadelphia-Halbleiterindex fiel am 22.12. um 4,6 %.",
       "impact": "Belastet Nvidia, AMD, Lam Research und Infineon; die Zulassung für Nvidia-Chips bis H200 wird damit infrage gestellt.",
       "date": "2026-12-22",
       "source": {
@@ -486,7 +522,7 @@
       "topic": "Halbleiter",
       "title": "S&P Global senkt Nvidia-Kreditrating auf AA−",
       "summary": "Die Ratingagentur senkte das langfristige Emittentenrating von AA auf AA− mit negativem Ausblick; genannt werden Governance- und Kontrollmängel sowie mögliche Exportkontroll-Verstöße, die untersucht werden. Die Fundamentaldaten blieben laut Agentur stark.",
-      "impact": "Kein Aktienanalyst-Rating; Nvidia fiel um 4,6 %. Ein Verstoß ist nicht festgestellt.",
+      "impact": "Kein Aktienanalyst-Rating; Nvidia fiel am 22.12. um 4,6 %. Ein Verstoß ist nicht festgestellt.",
       "date": "2026-12-22",
       "source": {
         "name": "ceoeconomy (NYSE-Schluss 22.12.)",
@@ -507,7 +543,7 @@
     {
       "topic": "Makro",
       "title": "Fed-Zinserhöhung im Januar weitgehend eingepreist",
-      "summary": "Die Märkte sehen eine Zinserhöhung im Januar mit rund 83 bis 85 % Wahrscheinlichkeit; die US-Rendite zehnjähriger Anleihen lag bei rund 5,02 %. Die nächste Fed-Sitzung ist am 26./27. Januar 2027.",
+      "summary": "Die Märkte sahen laut Quellen vom 22.12. eine Zinserhöhung im Januar mit rund 83 bis 85 % Wahrscheinlichkeit; die US-Rendite zehnjähriger Anleihen lag bei rund 5,02 %.",
       "impact": "Belastet Gold, Krypto und Wachstumswerte und stützt den Dollar.",
       "date": "2026-12-22",
       "source": {
@@ -518,7 +554,7 @@
     {
       "topic": "Makro",
       "title": "Gold auf Drei-Wochen-Tief",
-      "summary": "Gold notierte am Dienstag bei rund 3.600 $ je Unze, Silber bei rund 41 $. Ursache sind hohe Realrenditen und Zinserhöhungserwartungen.",
+      "summary": "Gold notierte am 22.12. bei rund 3.600 $ je Unze, Silber bei rund 41 $. Am 23.12. blieb Gold nahezu unverändert (usagold). Ursache sind hohe Realrenditen und Zinserhöhungserwartungen.",
       "impact": "Belastet Xetra-Gold und den Silber-ETC; der starke Dollar drückt zusätzlich.",
       "date": "2026-12-22",
       "source": {
@@ -528,8 +564,8 @@
     },
     {
       "topic": "Energie",
-      "title": "Ölpreis steigt um rund 3,7 % nach Tankerangriff",
-      "summary": "Brent stieg auf rund 93,90 $, WTI auf rund 84,34 $. Auslöser waren ein Angriff auf einen Tanker bei Basra und weitere Angriffe am Golf.",
+      "title": "Ölpreis steigt nach Tankerangriff, am 23.12. wieder gesunken",
+      "summary": "Brent stieg am 22.12. auf rund 93,90 $, WTI auf rund 84,34 $, nach einem Angriff auf einen Tanker bei Basra. Am 23.12. halfen sinkende Ölpreise den Airlines an der Wall Street.",
       "impact": "Stützt Ölwerte wie Chevron und Exxon, belastet Airlines und kann die Inflationssorgen verstärken.",
       "date": "2026-12-22",
       "source": {
@@ -540,7 +576,7 @@
     {
       "topic": "KI",
       "title": "Anthropic-Aktie nach starker Vorwoche unter Druck",
-      "summary": "Die Aktie fiel am Dienstag um 7,2 % auf rund 137,85 $, nachdem sie in den Tagen zuvor um über 30 % gestiegen war. Der Bericht nennt keinen Grund.",
+      "summary": "Die Aktie fiel am 22.12. um 7,2 % auf rund 137,85 $, nachdem sie in den Tagen zuvor um über 30 % gestiegen war. Der Bericht nennt keinen Grund.",
       "impact": "Zeigt die Nervosität bei KI-Titeln nach starken Kursgewinnen; Auswirkungen auf andere KI-Werte sind nicht belegt.",
       "date": "2026-12-22",
       "source": {
@@ -551,23 +587,12 @@
     {
       "topic": "Quanten",
       "title": "Quantenwerte erholen sich kräftig, Jahresverluste bleiben hoch",
-      "summary": "Am Freitag stiegen IonQ, Rigetti und D-Wave deutlich; im Jahresverlauf liegen D-Wave rund 61 %, Rigetti rund 42 % und IonQ rund 19 % im Minus (Intraday-Stand).",
+      "summary": "Am 18.12. stiegen IonQ, Rigetti und D-Wave deutlich; im Jahresverlauf liegen D-Wave rund 61 %, Rigetti rund 42 % und IonQ rund 19 % im Minus (Intraday-Stand).",
       "impact": "Die Erholung blieb volatil; die Titel reagieren stark auf Branchennachrichten und die Insider-Debatte.",
       "date": "2026-12-18",
       "source": {
         "name": "24/7 Wall St. (18.12.)",
         "url": "https://247wallst.com/investing/2026/12/18/d-wave-quantum-jumps-8-as-quantum-stocks-rally-for-another-session-but-qbts-stock-is-still-down-61-in-2026/"
-      }
-    },
-    {
-      "topic": "Rüstung",
-      "title": "MTU fällt auf tiefsten Stand seit Juni",
-      "summary": "Die MTU-Aktie verlor am Freitag 8,8 %; Anleger spekulieren über einen möglichen Übernahmekampf um Melrose Industries.",
-      "impact": "Belastet MTU und die Luftfahrtzulieferer.",
-      "date": "2026-12-18",
-      "source": {
-        "name": "dpa-AFX / ariva (Schluss 18.12.)",
-        "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
       }
     },
     {
@@ -624,17 +649,6 @@
         "name": "The Motley Fool (15.12.)",
         "url": "https://www.fool.com/investing/2026/12/15/quantum-computing-stocks-ionq-rigetti-and-dwave-send-shockwaves-through-wall-street-with-900-million-warning/"
       }
-    },
-    {
-      "topic": "Cybersecurity",
-      "title": "Secunet +12 %, Finanzwerte mit Cyber-Sorgen",
-      "summary": "Secunet stieg auf den höchsten Stand seit Sommer 2022; US-Banken verloren auch wegen Sorgen vor Cyberangriffen auf das Finanzsystem.",
-      "impact": "Stützt Sicherheitswerte, belastet Banken-Aktien kurzfristig.",
-      "date": "2026-12-14",
-      "source": {
-        "name": "dpa-AFX / onvista (Schluss 14.12.)",
-        "url": "https://www.onvista.de/news/2026/12-14-roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-zinsentscheidungen-0-10-26592045"
-      }
     }
   ],
   "calendar": [
@@ -654,17 +668,16 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 25.12.2026 06:43 Uhr; 44 Kurse geladen.",
-    "Marktdatum 22.12.2026 (Dienstag, letzter Handelstag). Schlusszahlen für DAX und Wall Street aus dpa-AFX/ariva, Eurasia Business News und ceoeconomy (Drittquellen); Montag 21.12. aus Investrade.",
-    "Fed-Zinsstand ist in den Quellen widersprüchlich (4,00–4,25 % bzw. 4,25 %); deshalb wird er nicht genannt. Die Januar-Erhöhung wird mit 83 bis 85 % angegeben (verschiedene Quellen).",
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance (Stand siehe liveUpdatedAt). Die Zahlenfelder pflegt das Skript, nicht der Agent.",
+    "Marktdatum 23.12.2026 (Mittwoch, letzter Handelstag vor Weihnachten laut Börsen-Zeitung). DAX-Schluss aus Münster Aktuell und Börsen-Zeitung (übereinstimmend rund 26.306 Punkte); MDAX und Euro Stoxx 50 sind Zwischenstände um 17:30/17:50 Uhr. Wall-Street-Schluss aus AP über ABC News.",
+    "Handelstag 24.12.2026 (Wall Street) und 25.12. (Feiertag) sind nicht ausgewertet; die Quellen für den 24.12. waren nicht belegt.",
+    "Fed-Zinsstand 4,00 bis 4,25 % laut stockanalysis (Anhebung am 9.12.). Die Wahrscheinlichkeit einer Januar-Erhöhung nennen die Quellen vom 23.12. nicht; die Angabe von 83 % stammt von 247wallst (20.12.).",
     "Strategen-Ziele 2027: Quellen weichen ab (22 bzw. 23 Häuser; Mittel 8.250 bzw. 8.265 Punkte). CNBC-Umfrage nicht abrufbar.",
     "Nvidia: Die Herabstufung ist ein Kreditrating von S&P Global, kein Aktienanalyst-Rating. Ein Verstoß gegen Exportkontrollen ist nicht festgestellt.",
-    "Mimic Robotics: Übernahme durch Black Forest Labs nur als Meldungsüberschrift belegt, nicht im Artikeltext bestätigt.",
-    "Schweizer Robotik: keine neuen, belegbaren Meldungen seit 16.12. gefunden; Embodied AI (EPFL-Spin-off) nur mit Firmenangaben belegt.",
+    "Mimic Robotics: Laut Sifted (10.12.) hat Black Forest Labs das Unternehmen im Fließtext übernommen; die Summe ist nur als „nine-figure“ genannt, eine zweite Bestätigung fehlt. Mimic-CEO hatte im Swissinfo-Beitrag (11.09.) eine Übernahme noch ausgeschlossen.",
+    "Schweizer Robotik: Swissinfo (11.09.) nennt Gravis Robotics (200 Mio. $ von SoftBank) und Amazons Kauf von RIVR „earlier this year“; Embodied AI wird dort nicht erwähnt.",
     "Forecast-Kurse Nvidia und Rheinmetall stammen aus den Schlusskursen 22.12.; die Konsensdaten bleiben auf dem Stand ihrer Quellen.",
-    "Gold- und Silberkurse aus Tagesberichten (Kitco-Spot bzw. Terminkontrakte) sind nicht ganz vergleichbar; gerundete Werte im Text.",
-    "Handelstag 23.12.2026: Schlusskurse für DAX und Wall Street sowie das PCE-Ergebnis für November waren in den Quellen dieses Laufs (24.12. morgens) nicht belegt; Marktdatum bleibt deshalb 22.12. Kursfelder aktualisiert das Stundenskript.",
-    "Mimic Robotics: Finanzierung über 16 Mio. $ nur als Meldungsüberschrift gefunden, nicht im Artikel belegt; Übernahme durch Black Forest Labs weiterhin unbestätigt."
+    "Gold- und Silberkurse aus Tagesberichten (Kitco-Spot bzw. Terminkontrakte) sind nicht ganz vergleichbar; gerundete Werte im Text."
   ],
   "tiles": [
     {
@@ -4432,7 +4445,7 @@
       "currency": "USD",
       "changePct": 0.72,
       "period": "Schluss 24.12. 19:00 Uhr",
-      "note": "S&P Global senkt das Kreditrating auf AA− (negativer Ausblick); das Chip-Exportgesetz im Repräsentantenhaus belastet.",
+      "note": "Nach dem Rating-Abschlag von S&P Global und dem Chip-Exportgesetz am 23.12. wieder etwas erholt; die Exportkontroll-Prüfung läuft.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/NVDA"
@@ -4458,7 +4471,7 @@
       "currency": "EUR",
       "changePct": 3.56,
       "period": "Schluss 23.12. 17:35 Uhr",
-      "note": "Analysten-Konsens im Schnitt bei 1.151 € (22 Analysten, 16 Kaufen); Citigroup zweifelt an den Zielen für 2030.",
+      "note": "Am 23.12. zu den stärksten DAX-Werten; Analysten-Konsens im Schnitt bei 1.151 € (22 Analysten, 16 Kaufen); Citigroup zweifelt an den Zielen für 2030.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/RHM.DE"
@@ -4653,7 +4666,7 @@
       "currency": "USD",
       "changePct": -1.34,
       "period": "Schluss 24.12. 19:00 Uhr",
-      "note": "Am Dienstag −5,8 % nach dem Chip-Exportgesetz im Repräsentantenhaus.",
+      "note": "Am 22.12. nach dem Chip-Exportgesetz im Repräsentantenhaus unter Druck; am 23.12. Erholung im Chipsektor.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/AMD"
@@ -4731,7 +4744,7 @@
       "currency": "USD",
       "changePct": -0.61,
       "period": "Schluss 24.12. 19:00 Uhr",
-      "note": "Registrierung von Aktien zum Weiterverkauf belastet am Dienstag; Q3-Zahlen waren über Erwartung. Details im Reiter „Zahlen“.",
+      "note": "Am 22.12. nach der Registrierung von Aktien zum Weiterverkauf unter Druck; Q3-Zahlen waren über Erwartung. Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/IONQ"
@@ -4809,7 +4822,7 @@
       "currency": "EUR",
       "changePct": -0.04,
       "period": "Schluss 23.12. 17:35 Uhr",
-      "note": "1 Anteil = 1 g physisches Gold, verwahrt bei Clearstream in Frankfurt; hohe Realrenditen belasten.",
+      "note": "Am 23.12. kaum verändert; hohe Realrenditen und Zinserhöhungswetten belasten.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/4GLD.DE"
@@ -4822,9 +4835,17 @@
     {
       "topic": "Robotik",
       "title": "Humanoide Roboter aus der Schweiz",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "summary": "Lausanne und Zürich sind Zentren der Humanoid-Entwicklung. Die Firmen sind bislang nicht börsennotiert; börsennotierte Werte im Depot-Reiter unter „Humanoide Robotik“.",
       "items": [
+        {
+          "date": "2026-09-11",
+          "text": "Swissinfo nennt Gravis Robotics (Erdbagger und Lader, 200 Mio. $ Finanzierung von SoftBank) und den Kauf des Zürcher Start-ups RIVR durch Amazon „earlier this year“; Mimic Robotics arbeitet mit Audi zusammen.",
+          "source": {
+            "name": "Swissinfo (11.09.2026)",
+            "url": "https://www.swissinfo.ch/eng/research-frontiers/a-new-generation-of-robots-is-taking-shape-in-switzerland/91958634"
+          }
+        },
         {
           "date": "2026-11-23",
           "text": "Schweizer Robotik-Startup Coprod sammelt 6 Mio. $ Pre-Seed für Baukasten-Hardware zum schnelleren Bau kundenspezifischer Roboter (Meldung vom 23.11.2026).",
@@ -4867,10 +4888,10 @@
         },
         {
           "date": "2026-12-10",
-          "text": "Meldungsüberschrift (10.12.): Black Forest Labs übernimmt das ETH-Spin-off Mimic Robotics. Im Artikel von Startup-Ticker (datiert 2024, Seed 2,5 Mio. $) nicht belegt; eine zweite Bestätigung fehlt noch.",
+          "text": "Laut Sifted (10.12.) übernimmt Black Forest Labs das ETH-Spin-off Mimic Robotics; der Text nennt den Deal als Tatsache, die Summe nur als „nine-figure“. Eine zweite Bestätigung fehlt; Herkunft der Information nicht angegeben.",
           "source": {
-            "name": "HumanoidMegaHub (Schweiz-Übersicht); Startup-Ticker",
-            "url": "https://www.humanoidmegahub.com/reports/countries/switzerland"
+            "name": "Sifted (10.12.)",
+            "url": "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/"
           }
         },
         {
