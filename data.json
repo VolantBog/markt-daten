@@ -13,7 +13,7 @@
       "Konjunktur, Zinsen und Rohstoffe: Die US-PCE-Inflation lag für November bei 3,8 %, die Kernrate bei 3,4 % (AktienCheck, 23.12.). Das Verbrauchervertrauen fiel im Dezember auf 92,2 nach 102,4 (Kiplinger, 22.12.). Laut CME FedWatch liegt die Wahrscheinlichkeit einer weiteren Fed-Zinserhöhung im Januar 2027 bei 85 % (XTB, 28.12.). Gold fiel am 28.12. um rund 1 % auf etwa 3.600 $ je Unze, belastet von festerem Dollar und Zinswetten.",
       "Halbleiter, Politik und Geopolitik: Das Chip-Exportgesetz „Export Controls Modernization Act of 2026“ passierte das Repräsentantenhaus mit 331:0. Trump kündigte an, nicht zu unterschreiben; laut AP tritt es am 1.1.2027 dennoch in Kraft und verbietet Nvidia-Blackwell-Verkäufe nach China. Peking erwägt laut Reuters ein Exportverbot für seltene Erden. Nach Medienberichten griff das US-Militär zudem Ziele in Kuba an; die Märkte reagierten nur kurz.",
       "Quanten und Robotik: Die Quantenwerte liegen laut Motley Fool (22.12.) weit unter ihren Höchstständen, bewerten sich aber weiter hoch (Umsatz-Multiples: IonQ rund 40, D-Wave rund 275, Rigetti rund 309). Forschung: Quantinuum meldete am 2.12. Fehlerdecodierung während einer laufenden Rechnung mit Nvidia-GPU auf dem 98-Qubit-System Helios. In der Schweiz stellte Embodied AI (EPFL-Spin-off) den humanoiden Roboter AIR vor (netzwoche, 11.11.); ANYbotics (ETH-Spin-off) erhält laut heise 150 Mio. $.",
-      "Ausblick: Heute, 30.12., veröffentlicht die Fed um 20:00 Uhr MEZ das Protokoll ihrer Sitzung vom 9.12.; Xetra schließt bereits um 14:00 Uhr. Am 31.12. handelt nur die Wall Street, am 1.1. sind die wichtigen Börsen geschlossen. Das Chip-Exportgesetz soll am 1.1. in Kraft treten."
+      "Ausblick: Das Fed-Protokoll der Sitzung vom 9.12. war für den 30.12. angekündigt; sein Inhalt ist hier nicht geprüft. Am 31.12. handelt nur die Wall Street, am 1.1. sind die wichtigen Börsen geschlossen. Das Chip-Exportgesetz soll am 1.1. in Kraft treten."
     ]
   },
   "indices": [
@@ -642,13 +642,6 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-30",
-      "time": "20:00 Uhr MEZ",
-      "event": "Fed-Protokoll der Sitzung vom 9.12.",
-      "detail": "Das Protokoll der letzten Fed-Sitzung wird veröffentlicht; Xetra schließt am 30.12. bereits um 14:00 Uhr.",
-      "why": "Zeigt, wie stark die Fed über Zinserhöhungen diskutiert; wirkt auf Gold, Dollar und Wachstumswerte."
-    },
-    {
       "date": "2026-12-31",
       "time": null,
       "event": "Xetra geschlossen, Wall Street geöffnet",
@@ -684,7 +677,8 @@
     "Keine belegte Meldung der letzten 10 Tage zu Forschung und humanoider Robotik gefunden; die Robotik-Stände stehen im Dossier. Die Cybersecurity-Meldung stammt aus einem KI-generierten Wochendigest (MaxwellCTI) und ist nicht unabhängig geprüft.",
     "Experten und Prognosen: Stände vom 9.12. bis 22.12.; in diesem Lauf nicht neu geprüft.",
     "Chip-Exportgesetz: laut AP tritt es ohne Unterschrift am 1.1.2027 in Kraft (Quelle: Korea Times/AP, 28.12.).",
-    "Fed-Wahrscheinlichkeit von 85 % für eine Zinserhöhung im Januar stammt von CME FedWatch über XTB (28.12.)."
+    "Fed-Wahrscheinlichkeit von 85 % für eine Zinserhöhung im Januar stammt von CME FedWatch über XTB (28.12.).",
+    "Lauf 31.12.2026: Die Kurse im Text stammen weiterhin vom 29.12.; Berichte zum Handelstag 30.12. ließen sich nicht belegt abrufen. Neu belegt: Die Fed hat am 9.12. laut Central Banking um 25 Basispunkte erhöht (einstimmig; Quelle: centralbanking.com, 09.12.2026). Keine neuen belegten Meldungen zu Quanten oder humanoider Robotik gefunden."
   ],
   "tiles": [
     {
