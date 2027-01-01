@@ -1,19 +1,19 @@
 {
   "version": 4,
   "generatedAt": "2027-01-01T01:16:35+01:00",
-  "marketDate": "2026-12-29",
-  "marketDateLabel": "Dienstag, 29. Dezember 2026",
+  "marketDate": "2026-12-30",
+  "marketDateLabel": "Mittwoch, 30. Dezember 2026",
   "summary": {
-    "headline": "Dienstag vor Silvester: DAX +0,15 % auf 26.493,64 Punkte, Nasdaq −0,6 %; Chip-Exportgesetz und US-Angriffe auf Kuba bleiben Thema",
+    "headline": "Mittwoch 30.12.: DAX schließt 2026 mit +8,6 % bei 26.585 Punkten; Fed-Protokoll sieht weitere Zinserhöhungen, Chip-Gesetz tritt am 1.1. in Kraft",
     "bullets": [
-      "Europa: Der DAX schloss am 29.12. laut Yahoo Finance (Live-Auswertung) bei 26.493,64 Punkten (+0,15 %), der Euro Stoxx 50 bei 6.296,88 Punkten (+0,10 %). Am 28.12. hatte der DAX laut aktiencheck bei 26.454,58 Punkten geschlossen. Einen belegten Grund für die Tagesbewegung nennen die geprüften Quellen nicht.",
-      "Einzelwerte Europa: Rheinmetall war am 28.12. mit +3,19 % auf 850,60 € stärkster DAX-Wert; aktiencheck führt das auf Rüstungskäufe nach den US-Angriffen in Kuba zurück, allerdings nur mit Medienberichten als Quelle. Am 29.12. stand die Aktie laut Yahoo bei 861,90 € (+1,33 %). Infineon bleibt wegen des Chip-Gesetzes unter Druck (Stand 22.12.).",
-      "USA: Der S&P 500 schloss am 29.12. laut Yahoo bei 7.393,40 Punkten (−0,34 %), der Nasdaq Composite bei 24.936,33 Punkten (−0,61 %). Am 28.12. hatten die Indizes nach FinanceFeeds zunächst nachgegeben, sich dann aber von den Tiefs erholt; einen breiten Ausverkauf gab es nicht.",
-      "Einzelwerte USA: Nvidia verlor am 29.12. laut Yahoo 1,23 % auf 140,11 $; die Aktie leidet weiter unter der Herabstufung des Kreditratings durch S&P Global (22.12.). Die Quantenwerte erholten sich am 29.12. deutlich (IonQ +8,4 %, Rigetti +3,2 %, D-Wave +3,1 %), ohne belegten Grund. Im Frühhandel am 28.12. gaben Micron (−3,2 %) und Oracle (rund −3 %, FT-Bericht) nach.",
-      "Konjunktur, Zinsen und Rohstoffe: Die US-PCE-Inflation lag für November bei 3,8 %, die Kernrate bei 3,4 % (AktienCheck, 23.12.). Das Verbrauchervertrauen fiel im Dezember auf 92,2 nach 102,4 (Kiplinger, 22.12.). Laut CME FedWatch liegt die Wahrscheinlichkeit einer weiteren Fed-Zinserhöhung im Januar 2027 bei 85 % (XTB, 28.12.). Gold fiel am 28.12. um rund 1 % auf etwa 3.600 $ je Unze, belastet von festerem Dollar und Zinswetten.",
-      "Halbleiter, Politik und Geopolitik: Das Chip-Exportgesetz „Export Controls Modernization Act of 2026“ passierte das Repräsentantenhaus mit 331:0. Trump kündigte an, nicht zu unterschreiben; laut AP tritt es am 1.1.2027 dennoch in Kraft und verbietet Nvidia-Blackwell-Verkäufe nach China. Peking erwägt laut Reuters ein Exportverbot für seltene Erden. Nach Medienberichten griff das US-Militär zudem Ziele in Kuba an; die Märkte reagierten nur kurz.",
-      "Quanten und Robotik: Die Quantenwerte liegen laut Motley Fool (22.12.) weit unter ihren Höchstständen, bewerten sich aber weiter hoch (Umsatz-Multiples: IonQ rund 40, D-Wave rund 275, Rigetti rund 309). Forschung: Quantinuum meldete am 2.12. Fehlerdecodierung während einer laufenden Rechnung mit Nvidia-GPU auf dem 98-Qubit-System Helios. In der Schweiz stellte Embodied AI (EPFL-Spin-off) den humanoiden Roboter AIR vor (netzwoche, 11.11.); ANYbotics (ETH-Spin-off) erhält laut heise 150 Mio. $.",
-      "Ausblick: Das Fed-Protokoll der Sitzung vom 9.12. war für den 30.12. angekündigt; sein Inhalt ist hier nicht geprüft. Am 31.12. handelt nur die Wall Street, am 1.1. sind die wichtigen Börsen geschlossen. Das Chip-Exportgesetz soll am 1.1. in Kraft treten."
+      "Europa: Der DAX schloss am 30.12. laut dpa-AFX bei 26.585,06 Punkten (+0,35 %), dem achten Gewinntag in Folge; im Jahr 2026 ergibt das ein Plus von 8,6 %. Der Xetra-Handel war verkürzt (bis 14 Uhr); als Grund für die ruhige Tendenz nennt der Bericht dünne Umsätze zum Jahresende. Der MDAX lag bei 31.511 Punkten (+2,9 % im Jahr). Einen belegten Schlusskurs des Euro Stoxx 50 für den 30.12. gab es in den Quellen nicht.",
+      "Einzelwerte Europa: Die Jahresbilanz des DAX zeigt starke Gewinner wie Bayer (+51 %), Deutsche Börse (+46 %), RWE (+34 %) und Infineon (+31 %). Am Ende der Liste steht Rheinmetall mit −45 % im Jahr 2026; laut Bericht belasteten Ukraine-Verhandlungen, der Drohnen-Trend und das Aus für die Fregatte F126. Auch VW und Mercedes lagen im Jahresvergleich bei rund −33 bzw. −34 %.",
+      "USA: Für die US-Börsen konnte in diesem Lauf kein belegter Schluss vom 30. oder 31.12. abgerufen werden. Die letzten geprüften Stände sind vom 29.12. (laut Yahoo S&P 500 bei 7.393,40 Punkten, Nasdaq Composite bei 24.936,33 Punkten). Die Angaben zum Handelstag 30.12. werden im nächsten Lauf nachgeholt, sofern Quellen verfügbar sind.",
+      "Einzelwerte USA: Die Quantenwerte zogen am 29.12. im Handelsverlauf kräftig an (IonQ rund +12 bis +14 %, Rigetti +7 bis +9 %, D-Wave +5 bis +7 %; Zwischenstände, keine Schlusskurse). Laut Investing.com wird IonQ vor Handelsstart am 4.1. in den S&P MidCap 400 aufgenommen. Rigetti meldete per SEC-Mitteilung ein 108-Qubit-System in Bengaluru, das der Kunde abgenommen hat; einen Betrag nennt die Meldung nicht.",
+      "Konjunktur, Zinsen und Rohstoffe: Das Fed-Protokoll vom 30.12. zur Sitzung vom 8./9.12. zeigt: Die Fed hob den Leitzins auf 4,00–4,25 %, fast alle Teilnehmer sehen weitere Erhöhungen als wahrscheinlich angemessen; der Median für Ende 2027 liegt bei 4,6 % (September: 4,1 %). Die nächste Zinsentscheidung ist am 27.1.2027. Gold kostete am 29.12. laut aktiencheck (Futures) rund 3.601 $ je Unze (2026: −17 %), Silber rund 42,54 $ (2026: −40,5 %); belastet von Zinserhöhungen, einem starken Dollar und ETF-Abflüssen.",
+      "Halbleiter, Politik und Geopolitik: Das Chip-Exportgesetz tritt laut AP am 1.1.2027 auch ohne Trumps Unterschrift in Kraft und verbietet Nvidia-Blackwell-Verkäufe nach China. Peking erwägt laut Reuters als Antwort ein Exportverbot für seltene Erden. Nach Medienberichten griff das US-Militär zudem Ziele in Kuba an; die Märkte reagierten nur kurz.",
+      "Quanten und Robotik: Die Quantenwerte bleiben laut Motley Fool (22.12.) bewertungsseitig hoch; auf der Forschungsseite meldete Quantinuum am 2.12. Fehlerdecodierung während einer laufenden Rechnung auf dem 98-Qubit-System Helios. In der Schweiz stellte Embodied AI (EPFL-Spin-off) den humanoiden Roboter AIR vor (netzwoche, 11.11.); ANYbotics (ETH-Spin-off) erhielt laut heise 150 Mio. $. Eine neue, belegte Robotik-Meldung der letzten zehn Tage fand dieser Lauf nicht.",
+      "Ausblick: Nach Neujahr folgen am 4.1. die ersten Einkaufsmanagerindizes des Jahres. Das Chip-Gesetz ist ab 1.1. in Kraft; die Fed-Erwartungen (weitere Erhöhungen, nächste Entscheidung am 27.1.) dürften Gold, Wachstums- und Technologiewerte im Januar bestimmen."
     ]
   },
   "indices": [
@@ -486,6 +486,61 @@
   ],
   "news": [
     {
+      "topic": "Makro",
+      "title": "Fed-Protokoll: fast alle sehen weitere Zinserhöhungen",
+      "summary": "Das Protokoll der Sitzung vom 8./9.12. zeigt: Die Fed hob auf 4,00–4,25 %; fast alle Teilnehmer erwarten weitere Erhöhungen, der Fortschritt Richtung 2 % gilt als ins Stocken geraten. Nächste Zinsentscheidung: 27.1.2027.",
+      "impact": "Mögliche Auswirkung auf Gold, Wachstums- und Technologiewerte wie Nvidia, IonQ und Palantir; Banken und Versicherer könnten profitieren.",
+      "date": "2026-12-30",
+      "source": {
+        "name": "stockanalysis.com (Fed-Protokoll, 30.12.2026)",
+        "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "DAX schließt 2026 mit +8,6 %",
+      "summary": "Der DAX schloss am 30.12. bei 26.585,06 Punkten (+0,35 %), dem achten Gewinntag in Folge; Jahreshoch 27.001,67 Punkte. Der Bericht nennt dünne Umsätze zum Jahresende als Grund für die ruhige Tendenz.",
+      "impact": "Der Jahresausblick der Institute für 2027 liegt bei 0,9 bis 1,3 % Wachstum; ob die Rally trägt, zeigt sich laut einem Analysten erst im Januar.",
+      "date": "2026-12-30",
+      "source": {
+        "name": "aktiencheck.de (DAX-Jahresschluss 2026)",
+        "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+      }
+    },
+    {
+      "topic": "Quanten",
+      "title": "Quantenwerte springen am 29.12. an, IonQ vor Indexaufnahme",
+      "summary": "IonQ, Rigetti, D-Wave und QUBT legten am 29.12. im Handelsverlauf deutlich zu. IonQ soll vor Handelsstart am 4.1. in den S&P MidCap 400 aufgenommen werden (laut Investing.com); Rigetti meldete ein installiertes 108-Qubit-System in Bengaluru.",
+      "impact": "Mögliche Auswirkung auf IONQ und RGTI: Indexkäufe und Kundenmeldungen können die Kurse kurzfristig stützen; D-Wave und QUBT nennen keinen eigenen Grund.",
+      "date": "2026-12-29",
+      "source": {
+        "name": "fourweekmba (29.12.2026, Zwischenstände)",
+        "url": "https://fourweekmba.com/quantum-stocks-jump-ionq-rigetti-d-wave-december-29-2026/"
+      }
+    },
+    {
+      "topic": "Makro",
+      "title": "Gold und Silber: 2026 deutlich im Minus",
+      "summary": "Gold kostete am 29.12. (Futures) rund 3.601 $ je Unze, 2026 ein Minus von 17 %; Silber 42,54 $ (2026: −40,5 %). Gründe laut Bericht: Zinserhöhungen, ein starker Dollar nahe dem 21-Monatshoch und ETF-Abflüsse.",
+      "impact": "Gold liegt rund 36 % unter dem Januar-Hoch 2026; weitere Zinserhöhungen würden den Druck auf Edelmetalle erhöhen.",
+      "date": "2026-12-29",
+      "source": {
+        "name": "aktiencheck.de (Jahresbilanz Edelmetalle, 29.12.)",
+        "url": "https://aktiencheck.de/artikel/goldpreis-silberpreis-jahresbilanz-2026-edelmetalle-29-12-2026-14-uhr"
+      }
+    },
+    {
+      "topic": "Halbleiter",
+      "title": "Chip-Exportgesetz tritt ohne Trumps Unterschrift in Kraft",
+      "summary": "Trump erklärte am 27.12., er unterschreibe das Gesetz nicht, lasse es aber ohne Unterschrift in Kraft treten (laut AP am 1.1.2027). Es verlangt Standortprüfungen und verbietet Nvidia-Blackwell-Verkäufe nach China.",
+      "impact": "Belastet Nvidia, ASML, AMD und Applied Materials; die Zulassung für Chips nach China wird enger. Infineon ist als Europäer ebenfalls betroffen.",
+      "date": "2026-12-28",
+      "source": {
+        "name": "AP über Korea Times (27./28.12.)",
+        "url": "https://www.koreatimes.co.kr/world/20261228/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him"
+      }
+    },
+    {
       "topic": "Geopolitik",
       "title": "US-Militärschläge gegen Ziele in Kuba",
       "summary": "Nach Medienberichten griff das US-Militär Ziele in Kuba an; Trump nannte ein Drohnen- und Raketenprogramm als Ziel, Kuba widersprach. Die Indizes erholten sich weitgehend, Reise- und Kreuzfahrtwerte gerieten unter Druck.",
@@ -505,39 +560,6 @@
       "source": {
         "name": "FinanceFeeds (28.12.2026, unter Verweis auf die FT)",
         "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
-      }
-    },
-    {
-      "topic": "Cybersecurity",
-      "title": "Mitel MiCollab: acht Schwachstellen aktiv ausgenutzt",
-      "summary": "Laut einem Wochendigest wurden zwischen dem 18. und 21.12. acht Schwachstellen in Mitel-Systemen (MiCollab, MiVB) aktiv ausgenutzt; Patches stehen bereit (MiCollab 10.3 HF1). Der Digest ist KI-generiert und nicht unabhängig geprüft.",
-      "impact": "Betrifft vor allem Unternehmen mit Mitel-Telefonanlagen; für Cybersecurity-Werte wie Palo Alto (PANW) oder CrowdStrike sind die direkten Auswirkungen gering.",
-      "date": "2026-12-21",
-      "source": {
-        "name": "MaxwellCTI Digest (21.12.2026)",
-        "url": "https://buttondown.com/WiseGuru/archive/maxwellcti-digest-weekly-december-15-21-2026/"
-      }
-    },
-    {
-      "topic": "Halbleiter",
-      "title": "Chip-Exportgesetz tritt ohne Trumps Unterschrift in Kraft",
-      "summary": "Trump erklärte am 27.12., er unterschreibe das Gesetz nicht, lasse es aber ohne Unterschrift in Kraft treten (Inkrafttreten laut AP am 1.1.2027). Es verlangt Standortprüfungen und verbietet Nvidia-Blackwell-Verkäufe nach China.",
-      "impact": "Belastet Nvidia, ASML und Applied Materials; die Zulassung für Chips nach China wird enger.",
-      "date": "2026-12-28",
-      "source": {
-        "name": "AP über Korea Times (27./28.12.) und Stockanalysis (27.12.)",
-        "url": "https://www.koreatimes.co.kr/world/20261228/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him"
-      }
-    },
-    {
-      "topic": "Quanten",
-      "title": "Quantenwerte zum Wochenstart im Minus",
-      "summary": "IonQ fiel am 28.12. um 4,67 % auf 29,57 $, Rigetti um 5,10 % auf 10,23 $ und D-Wave um 5,01 % auf 8,72 $. Eine Begründung nennen die Quellen für diesen Tag nicht.",
-      "impact": "IonQ, Rigetti und D-Wave bleiben Kursschwankungen unterworfen; die Quantenwerte sind weiterhin stark von Stimmung und Bewertung abhängig.",
-      "date": "2026-12-28",
-      "source": {
-        "name": "Yahoo Finance (automatisch, Schluss 28.12.)",
-        "url": "https://finance.yahoo.com/quote/IONQ"
       }
     },
     {
@@ -566,7 +588,7 @@
       "topic": "Rüstung",
       "title": "Rheinmetall liefert Flugabwehr an die Schweizer Armee",
       "summary": "Die armasuisse bestellt acht Flugabwehrsysteme Skyranger 35 bei Rheinmetall. Die Aktie war am 23.12. mit +3,6 % stärkster DAX-Wert.",
-      "impact": "Stützt den Auftragsbestand von Rheinmetall (RHM); Analysten sehen den Kurs zwischen Zielen und Bewertung.",
+      "impact": "Stützt den Auftragsbestand von Rheinmetall (RHM); Analysten sehen den Kurs zwischen Zielen und Bewertung. Im Jahr 2026 liegt die Aktie laut Dow Jones deutlich im Minus.",
       "date": "2026-12-23",
       "source": {
         "name": "Münster Aktuell (23.12., Stand 17:35 Uhr)",
@@ -585,14 +607,36 @@
       }
     },
     {
-      "topic": "Halbleiter",
-      "title": "Repräsentantenhaus beschließt Exportbeschränkungen für Chips",
-      "summary": "Der Kongress hat das Chip-Exportgesetz beschlossen; am 22.12. fielen Nvidia (−4,6 %), AMD (−5,8 %) und der Halbleiterindex (−4,7 %).",
-      "impact": "Nvidia, AMD, Marvell und Coherent gerieten unter Druck; die Unsicherheit über die Unterschrift des Präsidenten bleibt.",
+      "topic": "Energie",
+      "title": "Ölpreis steigt nach Tankerangriff, am 23.12. wieder gesunken",
+      "summary": "Brent war nach einem Tankerangriff bei Basra auf 93,90 $ gestiegen und gab am 23.12. wieder nach.",
+      "impact": "Mögliche Auswirkung auf Öl- und Energiewerte wie Chevron (CVX) und Siemens Energy (ENR).",
       "date": "2026-12-22",
       "source": {
         "name": "Eurasia Business News (US-Schluss 22.12.)",
         "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+      }
+    },
+    {
+      "topic": "Cybersecurity",
+      "title": "Mitel MiCollab: acht Schwachstellen aktiv ausgenutzt",
+      "summary": "Laut einem Wochendigest wurden zwischen dem 18. und 21.12. acht Schwachstellen in Mitel-Systemen (MiCollab, MiVB) aktiv ausgenutzt; Patches stehen bereit (MiCollab 10.3 HF1). Der Digest ist KI-generiert und nicht unabhängig geprüft.",
+      "impact": "Betrifft vor allem Unternehmen mit Mitel-Telefonanlagen; für Cybersecurity-Werte wie Palo Alto (PANW) oder CrowdStrike sind die direkten Auswirkungen gering.",
+      "date": "2026-12-21",
+      "source": {
+        "name": "MaxwellCTI Digest (21.12.2026)",
+        "url": "https://buttondown.com/WiseGuru/archive/maxwellcti-digest-weekly-december-15-21-2026/"
+      }
+    },
+    {
+      "topic": "Robotik",
+      "title": "Noble Machines stellt humanoiden Roboter Moby vor und sammelt Geld ein",
+      "summary": "Der US-Hersteller Noble Machines präsentierte die neueste Version seines humanoiden Roboters Moby und erhielt neue Investorengelder, unter anderem vom Panasonic-Fonds. Diese Meldung liegt älter als zehn Tage, weil im Zeitraum keine neuere belegte Robotik-Meldung gefunden wurde.",
+      "impact": "Keine unmittelbare Wirkung auf börsennotierte Werte; als Vergleich dienen Tesla (Optimus) und UBTech aus dem Depot-Reiter „Humanoide Robotik“.",
+      "date": "2026-12-10",
+      "source": {
+        "name": "The AI Insider (10.12.2026)",
+        "url": "https://theaiinsider.tech/2026/12/10/noble-machines-introduces-latest-moby-humanoid-robot-secures-new-investment/"
       }
     },
     {
@@ -605,62 +649,29 @@
         "name": "Eurasia Business News (US-Schluss 22.12.)",
         "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
       }
-    },
-    {
-      "topic": "Quanten",
-      "title": "IonQ registriert 3,45 Mio. Aktien zum Weiterverkauf",
-      "summary": "Ein bestehender Aktionär will Aktien weiterverkaufen; IonQ erhält daraus keinen Erlös. IonQ verlor am 22.12. 9,7 %, Rigetti 10,9 %, D-Wave rund 10 %.",
-      "impact": "Mögliche Verkaufsdruck-Quelle für IONQ; Insider- und Aktionärsverkäufe sind im Quantensektor ein Thema.",
-      "date": "2026-12-22",
-      "source": {
-        "name": "24/7 Wall St. (22.12.)",
-        "url": "https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks"
-      }
-    },
-    {
-      "topic": "Makro",
-      "title": "Fed-Zinserhöhung im Januar laut CME FedWatch zu 85 % erwartet",
-      "summary": "Laut CME FedWatch liegt die Wahrscheinlichkeit einer weiteren Fed-Zinserhöhung im Januar 2027 bei 85 %. Das Protokoll der letzten Sitzung erscheint am 30.12.",
-      "impact": "Zinserhöhungen würden Gold, Wachstums- und Technologiewerte wie Nvidia und IonQ belasten.",
-      "date": "2026-12-28",
-      "source": {
-        "name": "XTB (28.12.2026)",
-        "url": "https://www.xtb.com/de/Marktanalysen/Trading-News/goldpreis-aktuell-gold-faellt-um-1-silber-fast-2-wie-geht-es-2027-weiter"
-      }
-    },
-    {
-      "topic": "Energie",
-      "title": "Ölpreis steigt nach Tankerangriff, am 23.12. wieder gesunken",
-      "summary": "Brent war nach einem Tankerangriff bei Basra auf 93,90 $ gestiegen und gab am 23.12. wieder nach.",
-      "impact": "Mögliche Auswirkung auf Öl- und Energiewerte wie Chevron (CVX) und Siemens Energy (ENR).",
-      "date": "2026-12-22",
-      "source": {
-        "name": "Eurasia Business News (US-Schluss 22.12.)",
-        "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
-      }
     }
   ],
   "calendar": [
     {
-      "date": "2026-12-31",
-      "time": null,
-      "event": "Xetra geschlossen, Wall Street geöffnet",
-      "detail": "Am Silvestertag handelt nur die US-Börse; der US-Anleihemarkt schließt um 20:00 Uhr.",
-      "why": "Dünner Handel kann für größere Ausschläge bei US-Werten sorgen."
-    },
-    {
       "date": "2027-01-01",
       "time": null,
       "event": "Chip-Exportgesetz tritt in Kraft",
-      "detail": "Trump unterschreibt nicht, lässt das Gesetz aber ohne Unterschrift in Kraft treten (Stand 27./28.12., AP und Stockanalysis).",
+      "detail": "Trump unterschreibt nicht, lässt das Gesetz aber ohne Unterschrift in Kraft treten (laut AP, Stand 27./28.12.).",
       "why": "Verschärft Exportkontrollen für KI-Chips; betrifft Nvidia, AMD, ASML, Applied Materials und Infineon."
     },
     {
       "date": "2027-01-01",
       "time": null,
-      "event": "Neujahr: Börsen weltweit geschlossen",
+      "event": "Neujahr: Börsen geschlossen",
       "detail": "Xetra, NYSE und Nasdaq bleiben am 1.1. geschlossen.",
-      "why": "Erster Handelstag des Jahres 2027 ist der 4.1."
+      "why": "Nach dem Feiertag geht der Handel an den nächsten Börsentagen weiter."
+    },
+    {
+      "date": "2027-01-04",
+      "time": null,
+      "event": "IonQ-Aufnahme in den S&P MidCap 400",
+      "detail": "Laut Investing.com vor Handelsstart am 4.1. (über fourweekmba, 29.12.).",
+      "why": "Indexfonds-Käufe können den Kurs kurzfristig stützen."
     },
     {
       "date": "2027-01-04",
@@ -671,14 +682,15 @@
     }
   ],
   "notes": [
-    "Live-Kurse: automatisch stündlich aus Yahoo Finance, Stand 01.01.2027 01:16 Uhr; 44 Kurse geladen.",
-    "Marktdatum 29.12.2026 (Dienstag). Die Kurse im Text stammen aus der Live-Auswertung; Gründe für die Tagesbewegungen sind nur teilweise belegt.",
-    "Movers: Gründe für 22./23.12. stammen aus Berichten jener Tage; Rheinmetall (28.12.) nennt aktiencheck als Quelle, ohne Konzernmeldung.",
-    "Keine belegte Meldung der letzten 10 Tage zu Forschung und humanoider Robotik gefunden; die Robotik-Stände stehen im Dossier. Die Cybersecurity-Meldung stammt aus einem KI-generierten Wochendigest (MaxwellCTI) und ist nicht unabhängig geprüft.",
-    "Experten und Prognosen: Stände vom 9.12. bis 22.12.; in diesem Lauf nicht neu geprüft.",
-    "Chip-Exportgesetz: laut AP tritt es ohne Unterschrift am 1.1.2027 in Kraft (Quelle: Korea Times/AP, 28.12.).",
-    "Fed-Wahrscheinlichkeit von 85 % für eine Zinserhöhung im Januar stammt von CME FedWatch über XTB (28.12.).",
-    "Lauf 31.12.2026: Die Kurse im Text stammen weiterhin vom 29.12.; Berichte zum Handelstag 30.12. ließen sich nicht belegt abrufen. Neu belegt: Die Fed hat am 9.12. laut Central Banking um 25 Basispunkte erhöht (einstimmig; Quelle: centralbanking.com, 09.12.2026). Keine neuen belegten Meldungen zu Quanten oder humanoider Robotik gefunden."
+    "Live-Kurse: automatisch stündlich aus Yahoo Finance (Stand siehe generatedAt).",
+    "Marktdatum 30.12.2026 (Mittwoch): DAX-Schluss aus dpa-AFX (über aktiencheck und Dow Jones). Belegte US-Schlüsse vom 30. oder 31.12. wurden nicht gefunden; US-Angaben beziehen sich auf den 29.12.",
+    "Gold und Silber: Stände sind Futures vom 29.12. (aktiencheck), keine Schlusskurse vom 30.12.",
+    "Quanten-Bewegungen am 29.12. sind Zwischenstände vom Vormittag (fourweekmba), keine Schlusskurse.",
+    "Movers: in diesem Lauf keine belegten Einzelkurse für den 30.12. gefunden; die Movers bleiben auf dem Stand vom 22./23.12.",
+    "Experten und Prognosen: Stände von Dezember, in diesem Lauf nicht neu geprüft.",
+    "Robotik: die Meldung vom 10.12. liegt über der Zehn-Tage-Grenze, weil keine neuere belegte Meldung gefunden wurde. Das Robotik-Dossier enthält die weiteren Stände.",
+    "Cybersecurity-Meldung stammt aus einem KI-generierten Wochendigest (MaxwellCTI) und ist nicht unabhängig geprüft.",
+    "Chip-Exportgesetz: laut AP tritt es ohne Unterschrift am 1.1.2027 in Kraft (Quelle: Korea Times/AP, 28.12.)."
   ],
   "tiles": [
     {
@@ -4472,7 +4484,7 @@
       "currency": "EUR",
       "changePct": 0.13,
       "period": "Schluss 30.12. 14:08 Uhr",
-      "note": "Am 28.12. stärkster DAX-Wert nach Medienberichten über US-Angriffe in Kuba (aktiencheck); Analysten-Konsens im Schnitt bei 1.151 € (22 Analysten, 16 Kaufen).",
+      "note": "Im Jahr 2026 rund 45 % im Minus (Dow Jones, 30.12.); Analysten-Konsens im Schnitt bei 1.151 € (22 Analysten, 16 Kaufen).",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/RHM.DE"
@@ -4745,7 +4757,7 @@
       "currency": "USD",
       "changePct": -4.22,
       "period": "Schluss 31.12. 22:00 Uhr",
-      "note": "Am 22.12. um rund 10 % gefallen nach der Registrierung von 3,45 Mio. Aktien zum Weiterverkauf durch einen Aktionär. Details im Reiter „Zahlen“.",
+      "note": "Am 29.12. im Handelsverlauf kräftig im Plus; laut Investing.com Aufnahme in den S&P MidCap 400 vor dem 4.1. Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/IONQ"
@@ -4758,7 +4770,7 @@
       "currency": "USD",
       "changePct": -5.44,
       "period": "Schluss 31.12. 22:00 Uhr",
-      "note": "Am 22.12. mit dem Chip-Exportthema und Verkäufen im Quantensektor stark gefallen. Details im Reiter „Zahlen“.",
+      "note": "Am 29.12. im Handelsverlauf im Plus nach einer SEC-Mitteilung über ein installiertes 108-Qubit-System. Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/RGTI"
@@ -4771,7 +4783,7 @@
       "currency": "USD",
       "changePct": -4.09,
       "period": "Schluss 31.12. 22:00 Uhr",
-      "note": "Am 22.12. rund 10 % im Minus mit dem Quantensektor; der Jahresverlust bleibt hoch. Details im Reiter „Zahlen“.",
+      "note": "Am 29.12. im Handelsverlauf deutlich im Plus mit dem Quantensektor; der Jahresverlust bleibt hoch. Details im Reiter „Zahlen“.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/QBTS"
@@ -4823,7 +4835,7 @@
       "currency": "EUR",
       "changePct": -0.46,
       "period": "Schluss 30.12. 14:06 Uhr",
-      "note": "Fiel am 28.12. um rund 1 % (XTB) wegen festerem Dollar und Zinserhöhungswetten; der Goldpreis liegt laut XTB mehr als 35 % unter dem Rekord vom Januar 2026.",
+      "note": "Am 29.12. rund 3.600 $ je Unze (Futures); 2026 rund 17 % im Minus, gut 35 % unter dem Januar-Hoch. Belastet von Zinserhöhungen und starkem Dollar.",
       "source": {
         "name": "Yahoo Finance (automatisch)",
         "url": "https://finance.yahoo.com/quote/4GLD.DE"
@@ -4836,9 +4848,17 @@
     {
       "topic": "Robotik",
       "title": "Humanoide Roboter aus der Schweiz",
-      "updated": "2026-12-30",
+      "updated": "2027-01-01",
       "summary": "Lausanne und Zürich sind Zentren der Humanoid-Entwicklung. Die Firmen sind bislang nicht börsennotiert; börsennotierte Werte im Depot-Reiter unter „Humanoide Robotik“.",
       "items": [
+        {
+          "date": "2026-12-10",
+          "text": "Noble Machines (USA) stellte die neue Version seines humanoiden Roboters Moby vor und erhielt neue Investorengelder, unter anderem vom Panasonic-Fonds.",
+          "source": {
+            "name": "The AI Insider (10.12.2026)",
+            "url": "https://theaiinsider.tech/2026/12/10/noble-machines-introduces-latest-moby-humanoid-robot-secures-new-investment/"
+          }
+        },
         {
           "date": "2026-09-11",
           "text": "Laut Crunchbase flossen im ersten Halbjahr 2026 18,8 Mrd. $ in Robotik-Finanzierungen (2025 insgesamt 15 Mrd. $). Die Swiss Robotics Association zählt 182 KMU im Sektor, viele davon Spin-offs von ETH Zürich und EPFL.",
@@ -4932,9 +4952,17 @@
     {
       "topic": "Quanten",
       "title": "Quantencomputing: Durchbrüche und Branche 2026",
-      "updated": "2026-12-30",
+      "updated": "2027-01-01",
       "summary": "Die wichtigsten Forschungsschritte des Jahres; börsennotierte Werte im Depot-Reiter unter „Quanten“.",
       "items": [
+        {
+          "date": "2026-12-29",
+          "text": "IonQ soll laut Investing.com vor Handelsstart am 4.1.2027 in den S&P MidCap 400 aufgenommen werden. Rigetti meldete per SEC-Mitteilung ein 108-Qubit-System in Bengaluru, das der Kunde abgenommen hat (ohne Betrag).",
+          "source": {
+            "name": "fourweekmba (29.12.2026, unter Verweis auf Investing.com)",
+            "url": "https://fourweekmba.com/quantum-stocks-jump-ionq-rigetti-d-wave-december-29-2026/"
+          }
+        },
         {
           "date": "2026-12-02",
           "text": "Quantinuum Helios (98 Qubits): Fehlerdecodierung während einer laufenden Rechnung mit NVIDIA-GPU; 8 logische Qubits aus 30 physikalischen.",
